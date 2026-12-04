@@ -44,8 +44,9 @@ Estimated duration: **about 1:31** at 2.9 words per second (265 words). This nar
 - **Skill:** how-it-works
 - **Visual style:** Realistic Film
 - **Voice:** Dexter (American English, clear and confident)
-- **Opening clip:** VideoExpress media ve:51561615, “A wide aerial establishing shot tracks forward slowly over t...”
-- **VideoExpress integration:** Connected and media library visible in Videosly.
+- **Opening clip:** VideoExpress media ve:51561615, “A wide aerial establishing shot tracks forward slowly over t...”.
+- **Inserted motion clip:** VideoExpress media ve:51555839, “A slow cinematic wide shot pushes in toward the waiting carg...”, added in Videosly scene 1 at the narration “Its arrival”.
+- **VideoExpress integration:** Connected and media library visible in Videosly. The matching second harbor clip was also placed immediately after the opening clip on VideoExpress track 1; the project save was confirmed.
 - **Generation ID:** LTM3DkSmauMx
 - **Status at last check:** Generating scenes. Narration 6/6 takes complete; pictures 1/6 ready, 0 failed.
 - **Accuracy sources checked:** Port of Los Angeles Pilot Service page and 2026 Mariners Guide; US Coast Guard Vessel Traffic Services directory. Specific statements in the narration are limited to those checked sources.
@@ -140,7 +141,8 @@ Use one image/video prompt pair per scene. Preserve the same stickman guide desi
 - Videosly can now access the connected VideoExpress account and the saved opening ship clip.
 - The user approved the narration, then the 16:9 Videosly composition was submitted.
 - Videosly reports the video ready for preview at 92.6 seconds, with six scenes and no missing pictures.
-- MP4 rendering is still underway (32% at the latest check); the download link is not available yet.
+- The VideoExpress harbor motion clip is now in the opening explanation, following the opening aerial footage. The VideoExpress project also shows both clips in order on track 1 and a successful save.
+- Revised MP4 rendering reached 99% at the latest check; its download link is not available yet.
 - The shorter-than-target 1:33 duration is confirmed. Extending it would require a new approved script and additional production.
 
 ## Update log
