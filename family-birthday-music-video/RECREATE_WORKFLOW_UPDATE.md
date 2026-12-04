@@ -10,11 +10,8 @@ Re-create the family birthday music video with the completed CloneVoice song, a 
 - The final timeline must contain that CloneVoice track as the only audio source.
 
 ## Character and continuity lock
-- Exactly three people throughout:
-  - father, age 46
-  - mother, age 46
-  - their only daughter, age 13
-- Maintain strict consistency in face, hair, age, body proportions, wardrobe, palette, and 3D animated design.
+- Exactly three people throughout: father age 46, mother age 46, and their only daughter age 13.
+- Maintain strict consistency in face, hair, age, body proportions, wardrobe, palette, and original 3D animated design.
 - No extra children, relatives, neighbors, crowds, or background people.
 
 ## Coherent story arc
@@ -26,26 +23,35 @@ Re-create the family birthday music video with the completed CloneVoice song, a 
 6. The daughter’s 13th-birthday celebration and hopeful closing.
 
 ## Production sequence
-1. CloneVoice.ai — locate and reuse **Our Home, Our Forever**; never replace it with generated narration or another song.
+1. CloneVoice.ai — reuse **Our Home, Our Forever**; never replace it with narration or another song.
 2. Artistly.ai — create the 16:9 Music Storyboard from that audio; keep storyboard order and visual continuity.
 3. VideoExpress.ai — import the Artistly storyboard frames through **Import from Artistly**; animate each frame as its matching scene.
-4. Use the storyboard order to shape pacing and emotional progression across the full song.
-5. Add **Our Home, Our Forever** through **Import from CloneVoice.ai → Music/Audio**, then place it on the timeline as the only audio track.
+4. Use storyboard order to shape pacing and emotional progression across the full song.
+5. Add **Our Home, Our Forever** through **Import from CloneVoice.ai → Music**, then place it on track 2 as the only audio.
 6. Align scene cuts and animation movement to the song’s intro, verses, lift, chorus, and final resolution.
 7. Save the redesigned VideoExpress project separately from the earlier family-photo version.
-8. Export a landscape 16:9 Full HD MP4 only after checking that the full audio runs from 00:00 to the final video endpoint.
+8. Export landscape 16:9 Full HD MP4 only after checking the full audio/video endpoints.
 
 ## Animation direction
 - Original 3D animated feature-film look.
-- Animate each Artistly frame with gentle, purposeful camera motion, natural hand gestures, eye focus, breathing, cloth/hair movement, and environmental motion.
-- Keep faces stable and avoid dialogue, lip-sync, singing, mouth deformation, identity drift, extra people, text, logos, and watermarks.
-- Match motion intensity to the song: restrained and intimate during humble beginnings, brighter during the new-home reveal, celebratory during the birthday section, tender on the ending.
+- Animate each Artistly frame with purposeful camera motion, natural hand gestures, eye focus, breathing, cloth/hair movement, and environmental motion.
+- Keep faces stable; no dialogue, lip-sync, singing, mouth deformation, identity drift, extra people, text, logos, or watermarks.
+- Match motion intensity to the song: intimate beginnings, brighter new-home reveal, celebratory birthday section, tender ending.
 
-## Current progress
+## Current progress — 2026-12-04
 - Artistly Music Storyboard completed and filtered.
-- Artistly storyboard frames imported into VideoExpress successfully into the My Artistly Images folder.
-- CloneVoice master audio import is open in VideoExpress and is being selected for the final timeline.
-- Attached family photo is excluded from this redesign.
+- Artistly storyboard frames imported successfully into VideoExpress/My Artistly Images.
+- CloneVoice track **Our Home, Our Forever** imported through the Music category and added to timeline track 2.
+- Four scene animations queued from Artistly frames:
+  - opening humble-family scene
+  - mother supporting daughter
+  - hopeful new-home blessing
+  - birthday celebration
+- VideoExpress project saved as: **Our Home, Our Forever — Artistly Storyboard Redesign**
+- First generated video ID: `e52d4972-b149-4ea8-a76f-72871ace3377`
+- Birthday-scene generated video ID: `b969afc9-17c7-442d-a3ef-0256ac87aa38`
+- Attached family photo remains excluded from the redesign.
+- Final timeline assembly/export remains pending until the generated clips finish and are placed in storyboard order.
 
 ## Persistence
-Keep this file separate from the original workflow. Record the redesigned project ID, imported Artistly frame count/order, CloneVoice audio asset name, timeline placement, save state, and final export ID here as the project advances.
+Keep this file separate from the original workflow. Record additional generated video IDs, final timeline order, endpoint check, save state, and export ID as the project advances.
