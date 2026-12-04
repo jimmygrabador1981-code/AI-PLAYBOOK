@@ -4,7 +4,9 @@
 - Use only the completed CloneVoice audio: **Our Home, Our Forever**.
 - Do not use, upload, or reference the attached family photo.
 - Use only 16:9 Artistly Music Storyboard images imported through VideoExpress.
-- The final timeline contains the CloneVoice track as the only audio.
+- Individual generated video clips must contain no audio.
+- The final assembled video must use exactly one audio source: the full CloneVoice track **Our Home, Our Forever** on timeline track 2.
+- Do not add clip audio, narration, lip-sync audio, sound effects, replacement music, or duplicate audio.
 
 ## Character lock
 - Exactly three original 3D animated characters:
