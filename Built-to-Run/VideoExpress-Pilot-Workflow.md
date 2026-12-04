@@ -18,38 +18,49 @@ Reusable production log for the **Built to Run** channel and its first pilot.
 **Format:** Landscape 16:9  
 **Viewer takeaway:** Ships wait because port operations must coordinate a safe path, an open berth, and enough capacity to move cargo onward.
 
+### Approved Videosly narration
+
+Estimated duration: **about 1:31** at 2.9 words per second (265 words). This narration was approved by the user before generation.
+
+> From shore, a giant container ship can look completely still. Why would a ship wait just outside a busy port?
+>
+> The ship is not simply joining a line at a gate. Its arrival has to fit a moving schedule of vessels, safe routes, people, and an available berth.
+>
+> First, traffic coordinators track ships approaching the harbor. In Los Angeles and Long Beach, the Marine Exchange’s Vessel Traffic Service monitors ship movements and shares traffic information with pilots and operators. That helps crews coordinate when and where a vessel can move.
+>
+> Next, the ship needs a safe path through the harbor entrance and channel. A licensed harbor pilot boards the vessel and brings local knowledge of the port’s routes and conditions. The ship’s captain remains responsible for the vessel, while the pilot advises on navigating the port.
+>
+> Then comes the berth: the specific stretch of dock where the ship will load or unload. If that space is occupied, or the arrival sequence is not ready, the vessel may anchor and wait. The Port of Los Angeles describes anchorage as a place ships can wait for reassignment or an open berth.
+>
+> When the move is cleared, the pilot coordinates the approach. Tugboats can help maneuver the large vessel near the dock, while lines are secured from ship to shore. The ship is finally in position for cargo operations.
+>
+> So a waiting ship is often part of a carefully coordinated system. Traffic must be monitored, a safe movement arranged, and a berth made ready. That pause offshore can help the port bring a very large vessel in safely.
+
+### Videosly composition
+
+- **Title:** Why Do Ships Wait Outside Busy Ports?
+- **Description:** A cargo ship waiting offshore may look idle, but its arrival is being coordinated. Follow the steps that move a vessel from open water to a working berth.
+- **Aspect ratio:** 16:9
+- **Skill:** how-it-works
+- **Visual style:** Realistic Film
+- **Voice:** Dexter (American English, clear and confident)
+- **Opening clip:** VideoExpress media ve:51561615, “A wide aerial establishing shot tracks forward slowly over t...”
+- **VideoExpress integration:** Connected and media library visible in Videosly.
+- **Generation ID:** LTM3DkSmauMx
+- **Status at last check:** Generating scenes. Narration 6/6 takes complete; pictures 1/6 ready, 0 failed.
+- **Accuracy sources checked:** Port of Los Angeles Pilot Service page and 2026 Mariners Guide; US Coast Guard Vessel Traffic Services directory. Specific statements in the narration are limited to those checked sources.
+- **Note:** The final generated duration is set by narration length and narrator speed; the approved draft is roughly 1:31, below the earlier 2–3 minute target. Extend only after reviewing the generated draft and approving additional narration.
+
 ### Short narrative structure
 
-1. **Hook (0:00–0:15):** A ship can be close to port and still wait offshore. Why?
-2. **How entry works (0:15–0:50):** Safe channel access, harbor pilots, tugboats, and an available berth must line up.
-3. **Why queues form (0:50–1:35):** Another ship may occupy the berth; weather, visibility, tides, or channel traffic can limit safe entry. The terminal yard may also be too full to receive more containers.
-4. **Why it matters (1:35–2:10):** A ship delay can affect cranes, truck appointments, rail connections, cargo owners, and schedules further inland.
-5. **Takeaway (2:10–2:40):** Ports work as connected systems. Better arrival information, berth planning, and container movement can reduce avoidable waiting, while safety and weather still set limits.
-6. **CTA (final 5 seconds):** “What big system should we explain next? Tell us below.”
+1. **Hook:** The ship can be close to port and still wait.
+2. **Coordination:** A traffic service monitors and shares movement information.
+3. **Safe passage:** Pilot knowledge guides the harbor approach.
+4. **Berth availability:** The ship may wait until an open berth or sequence is ready.
+5. **Docking:** Tugboats can assist close to the berth; lines secure the vessel.
+6. **Takeaway:** Waiting can be part of coordinating a safe arrival.
 
-### Voiceover draft (about 2–3 minutes)
-
-A cargo ship can be just a few miles from port—and still be told to wait. Why can’t it simply pull in?
-
-Because a port is more than a place to park a ship. It’s a tightly coordinated system.
-
-First, the vessel needs a safe route through the harbor. A trained harbor pilot may guide it through narrow channels, while tugboats help maneuver the ship. The channel must be clear, and the weather and visibility must allow a safe passage.
-
-Then the ship needs an open berth. If another vessel is still unloading, the arriving ship may have to wait offshore until the dock is ready.
-
-And even an empty berth isn’t always enough. Containers move from the ship to cranes, then into a terminal yard, and eventually onto trucks or trains. If the yard is crowded or inland transport is backed up, the terminal may not have room to handle another ship’s cargo efficiently.
-
-That’s why a port queue can form. A delay at one part of the system—channel access, a berth, the yard, or the rail connection—can affect everything behind it.
-
-Ports can reduce avoidable waiting by sharing arrival information early, coordinating berth times, and moving containers out of the yard efficiently. But no schedule can override safety. Strong winds, poor visibility, or heavy channel traffic can still make waiting the right decision.
-
-So the next time you see a ship waiting offshore, remember: it may not be stuck because nothing is happening. It may be waiting for several connected parts of the port to be ready at once.
-
-Port delays are a coordination puzzle—and moving faster only helps when the whole system can keep up.
-
-What big system should we explain next? Tell us below.
-
-### Scene plan and prompts
+### Original VideoExpress scene plan
 
 Use one image/video prompt pair per scene. Preserve the same stickman guide design whenever he appears. Use no logos, watermarks, or fabricated labels/statistics. Keep scenes visually distinct and purposeful.
 
@@ -117,17 +128,19 @@ Use one image/video prompt pair per scene. Preserve the same stickman guide desi
 
 - Video Express prompt-based workflow opened; Landscape 16:9 selected.
 - Original opening frame generated and reviewed: container ship offshore at sunrise, port cranes, and a small stickman/map inset.
-- Opening video generation completed and appeared in My AI Videos: 1920×1080, 8.11 MB, title begins “A wide aerial establishing shot tracks forward slowly over t...”. Generation ID: `a9e3f508-d48b-4eff-b7d7-d67900ca2e42`.
+- Opening video generation completed and appeared in My AI Videos: 1920×1080, 8.11 MB, title begins “A wide aerial establishing shot tracks forward slowly over t...”. Generation ID: a9e3f508-d48b-4eff-b7d7-d67900ca2e42.
 - Public gallery sharing was turned off.
-- Current editor check: preview is black and timeline remains empty. Saving returns “Your project is empty.” The generated file exists in the media library, but it is not attached to the project and playback has not been reviewed.
-- Image type used for the frame is **Human**.
-- **Next:** add the generated clip through the media library’s actual insert action or verified drag-and-drop target; confirm it appears on track 1 and plays, then save. Only after that proceed to the remaining five planned scenes.
+- VideoExpress project was saved after adding the opening clip to track 1; playback/export not yet verified.
+- VideoExpress media library is now connected to Videosly, which can find the opening clip.
+- Approved Videosly composition started generating. Status at last poll: 1 of 6 scene pictures ready; all 6 voice takes ready. See composition and generation ID above.
+- **Next:** wait for Videosly generation to finish, review the video and missing/failed pictures, then decide whether to extend narration toward the 2–3 minute target. Do not publish or export before review.
 
 ## Progress check — 2026-12-04
 
-- Reopened the Video Express editor and confirmed the timeline is still empty and the preview is black.
-- No additional scenes, voiceover, export, or saved project have been completed since the last check.
-- The 2–3 minute script and six-scene prompts are documented in this file; the production bottleneck is inserting the generated clip into the editor timeline.
+- Videosly can now access the connected VideoExpress account and the saved opening ship clip.
+- The user approved the narration, then the 16:9 Videosly composition was submitted.
+- Generation is in progress; 1/6 pictures and 6/6 voice takes were ready at the last status check.
+- Final duration and export availability have not yet been confirmed.
 
 ## Update log
 
