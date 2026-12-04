@@ -142,7 +142,7 @@ Use one image/video prompt pair per scene. Preserve the same stickman guide desi
 - The user approved the narration, then the 16:9 Videosly composition was submitted.
 - Videosly reports the video ready for preview at 92.6 seconds, with six scenes and no missing pictures.
 - The VideoExpress harbor motion clip is now in the opening explanation, following the opening aerial footage. The VideoExpress project also shows both clips in order on track 1 and a successful save.
-- Revised MP4 rendering reached 99% at the latest check; its download link is not available yet.
+- Revised MP4 rendering is complete. Updated Videosly export: https://assets.videosly.ai/videosly/composer/LTM3DkSmauMx/export_1796384945330.mp4
 - The shorter-than-target 1:33 duration is confirmed. Extending it would require a new approved script and additional production.
 
 ## Update log
