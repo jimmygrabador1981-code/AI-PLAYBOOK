@@ -116,12 +116,18 @@ Use one image/video prompt pair per scene. Preserve the same stickman guide desi
 ## Current pilot status — 2026-12-04
 
 - Video Express prompt-based workflow opened; Landscape 16:9 selected.
-- Original opening frame prompt entered and generated: a container ship offshore at sunrise, port cranes behind it, and a small stickman/map inset.
-- Opening video generation completed and is visible in My AI Videos: 1920×1080, 8.11 MB, title begins “A wide aerial establishing shot tracks forward slowly over t...”. Generation ID: `a9e3f508-d48b-4eff-b7d7-d67900ca2e42`.
+- Original opening frame generated and reviewed: container ship offshore at sunrise, port cranes, and a small stickman/map inset.
+- Opening video generation completed and appeared in My AI Videos: 1920×1080, 8.11 MB, title begins “A wide aerial establishing shot tracks forward slowly over t...”. Generation ID: `a9e3f508-d48b-4eff-b7d7-d67900ca2e42`.
 - Public gallery sharing was turned off.
-- The clip has **not** been added to the timeline. A save attempt reported “Your project is empty.” Playback quality has not yet been reviewed.
-- Image type used for the generated frame is **Human**.
-- **Next:** add the generated clip to track 1 using the media library’s insertion method, verify it appears and plays in the timeline, and save. Then build out the remaining five scenes and voiceover from the short plan above.
+- Current editor check: preview is black and timeline remains empty. Saving returns “Your project is empty.” The generated file exists in the media library, but it is not attached to the project and playback has not been reviewed.
+- Image type used for the frame is **Human**.
+- **Next:** add the generated clip through the media library’s actual insert action or verified drag-and-drop target; confirm it appears on track 1 and plays, then save. Only after that proceed to the remaining five planned scenes.
+
+## Progress check — 2026-12-04
+
+- Reopened the Video Express editor and confirmed the timeline is still empty and the preview is black.
+- No additional scenes, voiceover, export, or saved project have been completed since the last check.
+- The 2–3 minute script and six-scene prompts are documented in this file; the production bottleneck is inserting the generated clip into the editor timeline.
 
 ## Update log
 
