@@ -69,14 +69,15 @@ For each scene:
 
 ## Current pilot status — 2026-12-04
 
-- Video Express workspace opened.
-- New prompt-based scene workflow selected.
+- Video Express workspace opened; prompt-based scene workflow selected.
 - Landscape 16:9 selected.
 - Original opening frame prompt entered: dawn container port, ship waiting offshore, restrained hard-hat stickman guide with simple route map.
 - Original opening video/audio prompt entered, including the hook: “A cargo ship can be only a few miles from its destination—and still be told to wait. Why?”
 - Public gallery sharing turned off.
-- Opening frame generation was started. The editor did not yet show a completed frame or exportable video at the last check.
-- Next: return to Video Express, inspect the opening frame when ready, select 3D or Photorealistic/Cinematic image type if available, generate the opening video, then continue with scene-by-scene script and production.
+- **Opening image generated and visibly reviewed:** a container ship offshore at sunrise, port cranes behind it, and a small stickman/map inset. The image is visible in the prompt workflow preview.
+- **Opening video not yet generated:** Create Video is available; the timeline remains empty.
+- Image type remains **Human**. The app exposes 3D and Photorealistic (Cinematic) options; select one before generating additional frames if desired.
+- **Next:** generate the opening video from the approved frame, inspect the clip, save it, then continue with the scene-by-scene script and production.
 
 ## Update log
 
