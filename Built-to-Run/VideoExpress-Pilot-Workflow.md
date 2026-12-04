@@ -74,11 +74,12 @@ For each scene:
 - Original opening frame prompt entered: dawn container port, ship waiting offshore, restrained hard-hat stickman guide with simple route map.
 - Original opening video/audio prompt entered, including the hook: “A cargo ship can be only a few miles from its destination—and still be told to wait. Why?”
 - Public gallery sharing turned off.
-- **Opening image generated and visibly reviewed:** a container ship offshore at sunrise, port cranes behind it, and a small stickman/map inset. The image is visible in the prompt workflow preview.
-- **Opening video generation requested.** Video Express confirmed it will appear in Media Library → My Media when ready. Generation ID: `a9e3f508-d48b-4eff-b7d7-d67900ca2e42`.
-- The video was not yet visible in the media library at the last check; no clip has been confirmed in the timeline.
+- **Opening image generated and visibly reviewed:** a container ship offshore at sunrise, port cranes behind it, and a small stickman/map inset.
+- **Opening video generation completed:** My AI Videos shows the generated 1920×1080 clip (8.11 MB), titled “A wide aerial establishing shot tracks forward slowly over t...”. Generation ID: `a9e3f508-d48b-4eff-b7d7-d67900ca2e42`.
+- The clip has **not** been added to the timeline. A save attempt confirmed: “Your project is empty.” The editor preview is black and the timeline has no clip.
+- The thumbnail is visible in the media library; playback quality has not yet been reviewed.
 - Image type remains **Human**. The app exposes 3D and Photorealistic (Cinematic) options; select one before generating additional frames if desired.
-- **Next:** check Media Library → My Media for the requested clip. When ready, review and add it to the timeline, then continue with the scene-by-scene script and production.
+- **Next:** use Video Express’s media clip insertion method (or drag/drop the My AI Videos thumbnail onto track 1), confirm the clip appears on the timeline and preview, then save the project. Review playback and continue with the scene-by-scene production.
 
 ## Update log
 
