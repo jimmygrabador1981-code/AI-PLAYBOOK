@@ -75,9 +75,10 @@ For each scene:
 - Original opening video/audio prompt entered, including the hook: “A cargo ship can be only a few miles from its destination—and still be told to wait. Why?”
 - Public gallery sharing turned off.
 - **Opening image generated and visibly reviewed:** a container ship offshore at sunrise, port cranes behind it, and a small stickman/map inset. The image is visible in the prompt workflow preview.
-- **Opening video not yet generated:** Create Video is available; the timeline remains empty.
+- **Opening video generation requested.** Video Express confirmed it will appear in Media Library → My Media when ready. Generation ID: `a9e3f508-d48b-4eff-b7d7-d67900ca2e42`.
+- The video was not yet visible in the media library at the last check; no clip has been confirmed in the timeline.
 - Image type remains **Human**. The app exposes 3D and Photorealistic (Cinematic) options; select one before generating additional frames if desired.
-- **Next:** generate the opening video from the approved frame, inspect the clip, save it, then continue with the scene-by-scene script and production.
+- **Next:** check Media Library → My Media for the requested clip. When ready, review and add it to the timeline, then continue with the scene-by-scene script and production.
 
 ## Update log
 
