@@ -132,15 +132,16 @@ Use one image/video prompt pair per scene. Preserve the same stickman guide desi
 - Public gallery sharing was turned off.
 - VideoExpress project was saved after adding the opening clip to track 1; playback/export not yet verified.
 - VideoExpress media library is now connected to Videosly, which can find the opening clip.
-- Approved Videosly composition started generating. Status at last poll: 1 of 6 scene pictures ready; all 6 voice takes ready. See composition and generation ID above.
+- Approved Videosly composition completed. The preview has six scenes and runs 92.6 seconds (about 1:33). Its MP4 render is still processing.
 - **Next:** wait for Videosly generation to finish, review the video and missing/failed pictures, then decide whether to extend narration toward the 2–3 minute target. Do not publish or export before review.
 
 ## Progress check — 2026-12-04
 
 - Videosly can now access the connected VideoExpress account and the saved opening ship clip.
 - The user approved the narration, then the 16:9 Videosly composition was submitted.
-- Generation is in progress; 1/6 pictures and 6/6 voice takes were ready at the last status check.
-- Final duration and export availability have not yet been confirmed.
+- Videosly reports the video ready for preview at 92.6 seconds, with six scenes and no missing pictures.
+- MP4 rendering is still underway (32% at the latest check); the download link is not available yet.
+- The shorter-than-target 1:33 duration is confirmed. Extending it would require a new approved script and additional production.
 
 ## Update log
 
