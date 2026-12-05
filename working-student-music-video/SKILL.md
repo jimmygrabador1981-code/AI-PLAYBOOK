@@ -5,33 +5,39 @@ description: Plan, storyboard, animate, assemble, review, and export music video
 
 # Music Video Production
 
-## Brief and lock
+## 1. Set the project brief
 
-1. Record the story and takeaway, song and lyrics, characters, visual style, setting, tools, aspect ratio, duration, and delivery format.
-2. Mark each item **reuse**, **modify**, or **create**. Keep the project flexible; do not assume any previous project's choices.
-3. Lock approved references, identity traits, wardrobe, props, style, audio, exclusions, and output specs before generating assets.
+Record the story and takeaway, song and lyrics, characters, visual style, setting, tools, aspect ratio, duration, and delivery format. Mark each choice **reuse**, **modify**, or **create**. Keep every new project flexible; do not assume previous project choices apply.
 
-## Map and storyboard
+## 2. Lock references and scene plan
 
-Create a song-ordered scene list. For each scene record its ID, lyric or music beat, story action, approved source image, character reference, setting, wardrobe/props, camera movement, and exclusions. Review storyboard images against the brief and reject unrelated or inconsistent visuals. Keep a simple scene-to-source manifest.
+Before generating, lock approved song/audio, source images, character references, wardrobe, props, style, setting, exclusions, and output specs. Build a simple song-ordered scene list with:
 
-## Animate and assemble
+- Scene ID and lyric or music beat
+- Story action and camera movement
+- Approved source image and character reference
+- Scene-specific wardrobe, props, and exclusions
+- Planned timeline position
+
+Review the storyboard against the brief. Reject unrelated visuals and inconsistent character designs.
+
+## 3. Generate and assemble
 
 1. Generate a moving shot from each approved scene source. Preserve character identity, composition, setting, and selected style; add purposeful character and camera movement.
-2. When the approved soundtrack is one master song, keep scene clips silent and use the song once as one continuous track.
-3. Apply corrections by scene context. For example, remove a bag during restaurant work if requested, while retaining it in a commute scene where the storyboard calls for it.
-4. Label each render by scene ID. Review its beginning, middle, and end for frozen motion, identity drift, prop errors, artifacts, story mismatch, and unwanted sound. Correct failures before placement.
-5. Place clips in song order. Fill the full song with moving, relevant visuals. Remove stale clips and prevent gaps, overlaps, duplicates, and material after the song ends.
+2. When one master song is approved, keep generated clips silent and use the song once as one continuous track.
+3. Label each render with its scene ID and keep a scene-to-source/render/timeline manifest.
+4. Assemble in song order. Cover the full song with relevant motion, remove stale or duplicate clips, close gaps and overlaps, and keep picture within the song boundary.
 
-## Record corrections for reuse
+## 4. Apply and remember corrections
 
-1. Keep a short correction log by scene: user request, affected source/render, and whether the fix was applied and verified.
-2. Apply a correction to every matching shot in the current project, not only the first clip where it was noticed.
-3. Carry recurring production preferences into future work only when they are general (for example, use approved storyboard sources and preserve continuity). Keep character, wardrobe, setting, prop, style, and timing corrections project-specific unless the user explicitly makes them global.
-4. Update the project record with verified render IDs, placements, gaps, review, and export status. Never mark queued renders or unreviewed edits as complete.
+1. Write each correction as **scene + requested change + approved source/render + status**. Keep project-specific corrections separate from general preferences.
+2. Apply a correction to every matching shot in the current project. Use the scene context: for example, remove a backpack from restaurant-work scenes but retain it in commuting or study scenes if the storyboard shows it.
+3. When the error is in the source frame, edit the approved frame itself and regenerate from that corrected frame. Do not substitute unrelated imagery.
+4. Review the replacement render visually before placement. Confirm the requested fix is visible, the action and character remain consistent, and no unintended audio was added.
+5. Carry preferences into future work only when they are general or the user explicitly makes them global. Examples of reusable preferences: use approved storyboard sources, maintain continuity, keep music-video scene clips silent under one master song, and animate rather than make a slideshow. Keep character, wardrobe, prop, location, style, and timing corrections project-specific by default.
 
-## Review and export
+## 5. Review and export
 
-Before export, watch the complete cut and verify lyric/story alignment, motion, continuity, character, location, props, transitions, audio start/end, aspect ratio, and song-length boundary. Fix failures and review the full cut again. Export only after every check passes. Record the confirmed file/location and actual format, dimensions, frame rate, and runtime. Claim renders, placements, review, and export only when the editor confirms them.
+Before export, watch the complete cut and verify story/lyric alignment, motion, continuity, character, location, props, transitions, audio start/end, aspect ratio, and song-length boundary. Fix failures and review again. Export only after the complete review passes. Record confirmed file/location, format, dimensions, frame rate, and runtime. Never report queued renders, unreviewed edits, or unconfirmed exports as complete.
 
-For current One Shift Closer corrections and status, see [MUSIC VIDEO 3D.md](MUSIC%20VIDEO%203D.md). Treat that project as an example, not as defaults for future videos.
+For current One Shift Closer decisions and status, see [MUSIC VIDEO 3D.md](MUSIC%20VIDEO%203D.md). Treat it as one project example, not as defaults for future videos.
