@@ -13,7 +13,7 @@ Use the companion [SKILL.md](SKILL.md) as the reusable workflow. This page recor
 
 ## VideoExpress status — 5 Dec 2026
 
-Saved project: **One Shift Closer — 3D Cartoon Revision**. The corrected restaurant clips are placed and the project saved. An MP4 export was submitted at High quality, FullHD (1920×1080), but completion is not yet confirmed.
+Saved project: **One Shift Closer — 3D Cartoon Revision**. Corrected restaurant clips are placed. VideoExpress created an MP4 review export, ID **833022**; do not treat it as final-approved yet because playback review found a backpack visible in a restaurant/kitchen frame and the full cut has not been watched end-to-end.
 
 ### Confirmed timeline placements
 
@@ -21,7 +21,7 @@ Saved project: **One Shift Closer — 3D Cartoon Revision**. The corrected resta
 |---|---:|---|---|
 | Scene_01 | 00:00 | 51737077 | Placed |
 | Scene_02 | 00:09 | 51737252 | Placed |
-| Scene_03 | 00:18 | 51737376 | Placed |
+| Scene_03 | 00:18 | 51737373 | Placed |
 | Scene_04 | 00:27 | 51737719 | Placed |
 | Scene_05 | 00:36 | 51737878 | Placed; trimmed to meet next shot |
 | Scene_09 | about 01:30 | 51743811 | Corrected replacement placed |
@@ -32,21 +32,29 @@ Saved project: **One Shift Closer — 3D Cartoon Revision**. The corrected resta
 | Scene_17 | about 03:00 | 51741650 | Placed; trimmed to fit remaining song span |
 | Scene_18 | about 03:05 | dc429024-b1a7-4e72-857c-41aef0cf33f2 | Placed; storyboard bag retained |
 
-The master song remains one continuous track. Video content was trimmed to the song boundary and the out-of-song tail was removed. The Scene_09–Scene_11 replacements were generated from edited versions of their approved storyboard frames, removing the unwanted work-scene backpacks while preserving the restaurant action. The Scene_12–Scene_13 commute bag remains.
+The master song remains one continuous track. Video content was trimmed to the song boundary and the out-of-song tail was removed. Replacement clips for Scenes 09–11 were generated from edited versions of their approved storyboard frames. However, the exported review copy still shows a backpack in a restaurant/kitchen shot around 01:44. Verify exact scene-to-render mapping and replace the offending clip with a render that visibly has no bag/straps before a final export.
 
-### Review and export
+### Review export
 
-The editor confirms the latest project save and accepted an export request using **High / FullHD / MP4**. The export is still processing or awaiting confirmation. A full playback review and downloadable export confirmation have not been verified; do not mark the project exported or ready for final delivery until these are observed.
+- VideoExpress output ID: **833022** (available in My Videos; download path: `/download/output/833022`)
+- Format: MP4
+- Resolution: 1920×1080 (FullHD), landscape 16:9
+- Quality setting: High
+- Runtime: 218.337 seconds (3:38)
+- File size shown by VideoExpress: 104.25 MB
 
-### Remaining checks
+Representative playback was sampled at multiple points, including the corrected restaurant portion and late commute. The ending has picture through the observed final-song section. Full uninterrupted playback review remains outstanding, as does fixing the visible restaurant backpack and re-exporting.
 
-- Confirm the MP4 export completed and identify its actual location/runtime.
-- Review playback at the opening, corrected restaurant section, later study section, and final song boundary. Recheck the full cut before calling it final.
-- Confirm there are no black gaps, still-only spans, unwanted bags in restaurant work, or material after the soundtrack.
-- Record only verified review and export details here.
+### Remaining work
+
+1. Identify which placed restaurant clip produces the backpack shot around 01:44.
+2. Regenerate that shot from its approved, edited Artistly source with an explicit no-bag/no-straps constraint; inspect the rendered frame and output playback before placement.
+3. Save, export a new MP4, and check export completion.
+4. Watch the complete final cut. Confirm story/lyric alignment, moving visuals, character continuity, restaurant prop rules, clean audio start/end, and no material after the song.
+5. Replace this review-export metadata only with verified final-export details.
 
 ## Reuse decisions for future projects
 
 Start each music video with its own brief. For story, song, lyrics, characters, style, setting, tools, aspect ratio, duration, and delivery, mark each **reuse**, **modify**, or **create**. Do not carry over Julian, Vietnam, 3D, 16:9, tools, or clip length by default.
 
-Use the companion skill for the short production procedure: brief → lock references and exclusions → map lyrics to scenes → review storyboard → generate silent animated clips when appropriate → assemble over one continuous master track → review the complete cut → export and record only verified results.
+Use the companion skill for the short production procedure: brief → lock references and exclusions → map lyrics to scenes → review storyboard → generate silent animated clips when appropriate → assemble over one continuous master track → verify scene mapping and play back the full cut → export and record only verified results.
