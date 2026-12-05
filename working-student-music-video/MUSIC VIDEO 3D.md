@@ -1,82 +1,80 @@
-# 3D Music Video Workflow — Working Student Project
+# Reusable Music Video Workflow
 
 ## Purpose
-Create a cinematic, emotional music video that follows the song's lyrics and message from opening to final note. Keep the visuals specific to the story, emotionally grounded, and visually consistent.
+Produce a coherent, emotionally clear music video whose visuals serve the song. This workflow is a reusable project playbook: keep selected elements, revise selected elements, or create new ones for each project. The working-student video profile at the end is an example, not a default.
 
-## Approved tools and source assets
-- **CloneVoice.ai:** create or select one approved master song and download the complete audio.
-- **Artistly.ai:** create the character reference and music storyboard.
-- **VideoExpress.ai:** animate approved Artistly storyboard frames and assemble the final video.
-- Use only these three services for this workflow.
-- Every final scene must map to one approved Artistly storyboard scene ID. Do not add unrelated stock, text-to-image inserts, logos, watermarks, or visuals from another project.
-- If a storyboard frame needs a 3D or prop correction, first correct it in Artistly. If that is unavailable, VideoExpress may create a derivative only from that exact approved frame; keep the scene ID, story beat, and composition, and reject any result that changes the story or character.
-- Keep the approved Artistly source frame and its corrected derivative together in the media library. Label or record both with the same scene ID so no asset can be mistaken for another scene.
+## 1. Project choices: reuse, modify, or create
+At kickoff, record a choice for each item. “Reuse” means preserve the approved source; “Modify” means make only the requested changes and obtain approval before locking; “Create” means develop a new source for this project. Do not silently change locked items.
 
-## Project lock
-- **Song:** One Shift Closer — full 3:24 CloneVoice.ai track.
-- **Story:** Julian, a second-year working student in Hanoi, studies at college and works part-time as restaurant service crew to support his education and finish school.
-- **Format:** landscape 16:9.
-- **Visual style:** 3D animated feature-film look in every frame and clip. Reject any 2D, photorealistic, or mixed-style image.
-- **Location:** Hanoi, Vietnam throughout. Use recognizable, coherent urban settings: student room, college, motorbike streets, neighborhood restaurant, and night commute. Do not use countryside, fantasy woods, or unrelated settings.
-- **Audio:** the full master song is the only audio source in the final timeline. All generated clips stay silent.
+| Item | Choice | Source / requested change |
+|---|---|---|
+| Song / master audio | Reuse / Modify / Create | |
+| Lyrics or script | Reuse / Modify / Create | |
+| Story and message | Reuse / Modify / Create | |
+| Characters and relationships | Reuse / Modify / Create | |
+| Visual style and animation approach | Reuse / Modify / Create | |
+| Setting, culture, and locations | Reuse / Modify / Create | |
+| Aspect ratio and delivery specs | Reuse / Modify / Create | |
+| Voice, language, and captions | Reuse / Modify / Create | |
+| Approved tools and services | Reuse / Modify / Create | |
 
-## Character continuity — identity lock
-**Character identity is locked for the entire project.** Before generating scene assets, approve one master Julian reference sheet (consistent face views plus full-body proportions and wardrobe examples) and use that same reference for every image correction and video generation. Do not create alternate versions of Julian or allow a text-only prompt to redefine his appearance.
+Confirm the project brief before generating assets. The brief records chosen values, exclusions, delivery specs, approved tools, and what must remain unchanged. A choice can vary by project; do not assume 3D, a specific animation style, aspect ratio, story, character, location, or tool unless the brief requests it.
 
-Use one approved Artistly character reference for Julian in every scene. Keep his face, age, wavy black hair silhouette, build, skin tone, eye shape, and defining features consistent. His ordinary student outfit and restaurant service uniform may change only when the story requires it; preserve his identity and 3D rendering style.
-- In VideoExpress modes that support a consistent-character reference, reuse the same approved reference image every time.
-- In direct image-to-video modes without a separate character lock, start from the approved, corrected 3D scene frame; repeat Julian's identity and wardrobe constraints in the motion prompt.
-- Do not use another project's characters or reference images. Keep background people limited to story-relevant classmates, restaurant staff, or customers, and do not shift focus away from Julian.
+## 2. Lock the creative brief and continuity
+1. Identify the song's emotional arc, key lyric sections, and intended audience takeaway.
+2. Map each lyric or musical beat to a meaningful story action. Every scene must advance the story, reveal character, or reinforce the song.
+3. Create one approved visual reference for each recurring character. Record stable identity traits (face, hair, build, age range, defining details) separately from changeable wardrobe, role, or emotional state.
+4. Reuse the same approved reference for that character in every scene. Do not redefine identity in text or substitute a lookalike. For a requested redesign, make a new reference and lock it before continuing.
+5. Lock the chosen visual style and rendering language. Apply it consistently to all clips; style changes require an explicit brief revision.
+6. Record scene-specific wardrobe, props, setting, and exclusions. Props must match the character's current role and location; for example, a personal bag should not appear while a character is actively working if the brief excludes it.
 
-## Wardrobe and prop continuity
-- In restaurant work scenes, Julian wears his white rolled-sleeve shirt, charcoal trousers, and plain black service apron. **No backpack, school bag, shoulder bag, satchel, or bag straps may appear while he is on shift.**
-- A backpack is permitted only in storyboarded student travel or commute scenes. It must be removed before Julian enters the restaurant or starts work.
-- Keep props tied to the action and lyric: books and notes for study, a bag only for school travel, and trays or bowls for restaurant service. Do not let props carry over into a scene where they do not belong.
-- Before approving a clip, inspect its opening, middle, and ending frames for role-inappropriate props, wardrobe drift, or accidental bag/strap appearances. Check the whole motion, not just the still frame.
-- If an animated clip contains a wrong prop, correct its exact source frame and regenerate the moving clip from that corrected 3D frame using the same character reference and explicit prop exclusions. Review the replacement before placing it over the faulty timeline clip; do not use an isolated still-image correction as the final fix for an animated scene.
+## 3. Storyboard and asset control
+1. Build a scene map in song order. For each scene include: scene ID and time/lyric beat; story purpose and action; characters and reference IDs; setting; wardrobe and props; framing/camera movement; visual style; source image/asset; and exclusions.
+2. Generate storyboard images only through tools approved in the project brief. Label each image with its scene ID and character reference IDs.
+3. Review every storyboard image against the lyric, story, locked character, style, location, and exclusions. Reject unrelated or inconsistent imagery before animation.
+4. Keep an asset manifest. Each final clip must trace back to an approved storyboard image or a documented, approved derivative of it. Do not add decorative or stock visuals unrelated to the storyboard.
 
-## Lyrics-to-scene plan
-1. **Morning preparation:** Julian ties his shoes, packs books, and leaves his modest Hanoi student room.
-2. **College and effort:** show him attending class, taking notes, and carrying books through a Vietnamese campus.
-3. **“One shift closer”:** move from study to his restaurant shift; show him tying his apron, serving tables, and working with tired but determined energy. Remove his school bag before the shift begins.
-4. **After work:** show a night motorbike ride through Hanoi streets and his quiet return home.
-5. **Late study and fatigue:** he studies under a lamp, briefly nods off, then remembers why he started and returns to his notes.
-6. **Hopeful finish:** show steady progress toward graduation and a hopeful future. Use only images supported by the lyrics and storyboard.
+## 4. Animation and assembly
+1. Animate each approved storyboard scene as a moving shot, with purposeful character action and camera movement. Do not deliver a still-image slideshow when animation is requested.
+2. Keep generated scene clips silent when one master song is the only approved soundtrack. Use that song once as the continuous master audio in the edit; do not duplicate it under individual clips.
+3. Match movement and transitions to the lyrics, phrasing, and emotional build. Maintain the locked character identity, selected style, environment, and scene logic throughout.
+4. Track renders by scene ID. Review the opening, middle, and ending of each render for identity drift, unwanted props, frozen motion, artifacts, or story mismatch. Regenerate from the corrected approved storyboard when needed.
+5. Assemble in the approved narrative and song order. Check full-song coverage, timing, transitions, audio start/end, and that no gaps, duplicated scenes, or unintended overlays remain.
 
-Align scene changes with lyric sections and musical transitions. Do not use an image just to fill time.
+## 5. Review gates and delivery
+Do not move forward with a failed gate.
 
-## Production steps
-1. Confirm the song title, full duration, and approved lyrics in CloneVoice.ai.
-2. Write a brief message and lyric-by-lyric scene map before generating images. Prepare a prompt sheet with scene ID, lyric beat, action, camera movement, location, outfit/props, and exclusions before starting renders; this reduces rework without skipping quality checks.
-3. Create or select Julian's 3D character reference in Artistly.
-4. Generate the 16:9 Music Storyboard in Artistly with the 3D style and Hanoi setting stated explicitly.
-5. Review every storyboard frame in order. Exclude any frame that is not 3D, breaks Julian's identity, leaves Hanoi without a story reason, contradicts the lyrics, or adds unrelated content. Regenerate or replace rejected frames in Artistly before animation. Check wardrobe and props against the scene-specific continuity rules.
-6. Import only approved Artistly frames into VideoExpress. Animate each ordered scene with subtle, story-matched movement and stable character identity. Keep every clip silent.
-7. For each source frame that is not already compliant:
-   - Keep the source scene ID and exact story beat. Do not substitute another image.
-   - Correct only what fails the brief. For a restaurant shift, remove the entire backpack and both straps, and show the plain black apron with the white rolled-sleeve shirt and charcoal trousers.
-   - If using VideoExpress for the correction, use Smart Edit on that exact approved Artistly frame. Set the reference type to 3D, disable automatic prompt enhancement when it risks weakening explicit constraints, and state the same face, setting, composition, required wardrobe, and excluded props.
-   - Apply VideoExpress Stylize Character with the 3D Pixar style to that corrected derivative. Save it with its scene ID. Inspect the full image for unmistakable 3D animation, identity, wardrobe, story relevance, and no bag/straps. Reject and revise any image that remains photorealistic, changes the scene, or introduces unrelated objects.
-   - Use only the passing, scene-matched 3D frame as the animation source.
-8. Animate the passing 3D frame with VideoExpress Image To Video. Set the render type to 3D. Write one continuous, restrained motion that advances the lyric beat; preserve face, hair, outfit, props, and setting. Explicitly request silent output, with no dialogue, sound effects, or generated music. Keep source frames and animation jobs labeled by scene ID.
-9. Where a render is asynchronous, confirm the job was accepted and track it by scene ID. Use render time to prepare the next prompt or inspect the next storyboard frame. Queue the next independent job only after the previous request is visibly accepted; never confuse clip order or bypass review for speed.
-10. Review each generated clip in motion before timeline placement. Verify story beat, 3D style, character identity, wardrobe, props, and scene location at the beginning, middle, and end. If a mismatch appears, regenerate a corrected 3D frame and animation, then replace the faulty clip; do not treat an attempted edit as complete until the replacement is reviewed.
-11. Place the silent clips on the video track in lyric order. Place the complete CloneVoice master song once on the audio track at 00:00. Cover the full audio without gaps, frozen holds, or duplicated audio.
-12. Save the VideoExpress project. Preview the opening, each lyric transition, the middle, and the ending; fix continuity or timing issues.
-13. Export the final 16:9 MP4 only after the review checklist passes. Keep the project and final export for revisions.
+- **Brief gate:** all reuse/modify/create choices and delivery requirements are recorded.
+- **Continuity gate:** approved character references, style lock, wardrobe/prop rules, and scene map are in place.
+- **Storyboard gate:** every image is story- and lyric-relevant and approved before animation.
+- **Clip gate:** every clip is animated, visually coherent, traceable to an approved source, and checked for consistency.
+- **Final cut gate:** watch the complete export from start to finish; verify story/lyrics alignment, motion, visual consistency, audio, transitions, framing, and exclusions.
+- **Export gate:** export only after review passes; confirm requested format, aspect ratio, resolution, frame rate, duration, and audio.
 
-## Final review checklist
-- Every shot maps to an approved Artistly storyboard scene; any correction is a documented derivative of that exact scene.
-- All images and clips use the same 3D animated style; no photorealistic or 2D frames remain.
-- Julian remains recognizably the same student in every scene.
-- Hanoi, Vietnam settings remain coherent across the story.
-- Scenes follow the lyrics: morning, college, restaurant shift, night commute, study fatigue, renewed hope.
-- Wardrobe and props match each role and action; no bag or straps appear during restaurant shifts.
-- Clips are genuinely animated and have been checked in motion for consistency, including key moments throughout each clip.
-- Animation runs from the first frame through the end of the song.
-- Only the full CloneVoice song appears on the audio track; clips are silent.
-- No unrelated images, style changes, black frames, empty gaps, or abrupt character changes.
-- Project is saved and export duration covers the complete song.
+If a gate fails, identify the affected scene IDs, correct the source or clip, then re-review the affected scenes and the full cut. Report the exported file, specs, unresolved limitations, and completed checks accurately.
 
-## Reusable project record
-For each new project, record the song title and duration, story message, character reference, location, aspect ratio, storyboard review result, animation status, final review result, and export status. Record any scene-specific wardrobe or prop exclusions. Do not mark an export complete until the final MP4 has been reviewed.
+## 6. Project record template
+- Project / version:
+- Song and approved master audio:
+- Story message:
+- Reuse / modify / create choices:
+- Character reference IDs:
+- Locked visual style:
+- Setting and location rules:
+- Aspect ratio / delivery specs:
+- Approved tools:
+- Exclusions:
+- Scene map and asset manifest:
+- Review status by gate:
+- Export location / specs:
+- Open issues:
+
+## Example profile: working-student music video
+This profile documents one project only. It does not set defaults for future work.
+
+- Story: Julian, a second-year working student in Vietnam, balances school with part-time restaurant service work to support his education and complete his studies.
+- Style: consistent 3D animated cartoon presentation, cinematic and emotional, as specifically requested for this project.
+- Story priorities: show the effort and fatigue of work, the demands of study, support from others where present in the song, perseverance, and progress toward graduation; align each image and action to the actual lyric or musical beat.
+- Continuity: keep Julian's approved character reference stable across all clips. Maintain role-appropriate wardrobe and props; do not show a bag while he is working in the restaurant.
+- Audio and tools: use only the project-approved master song as the continuous soundtrack. For this project's established toolchain, use CloneVoice.ai for the approved audio, Artistly.ai for storyboard/reference images, and VideoExpress.ai for animation and assembly. A future project must record its own approved tools and may change them only through its brief.
+- Asset rule: include only story-relevant storyboard visuals and approved derivatives; reject unrelated images.
