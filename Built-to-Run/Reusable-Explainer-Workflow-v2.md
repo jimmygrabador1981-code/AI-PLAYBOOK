@@ -50,15 +50,23 @@ Carry forward user corrections such as style, character lock, scene order, audio
 
 ## Port explainer review — 2026-12-05
 
-The current saved VideoExpress project is titled “Built to Run - Why Ships Wait Outside Busy Ports.” The visible timeline has two opening video clips on track 1, with prompt descriptions beginning “A wide aerial establishing shot…” and “A slow cinematic wide shot…”. The preview shows the first clip is photorealistic/live action. The timeline view does not show a narration or music clip, and the visible content covers only about the first 12 seconds. This is not enough to verify the complete explainer or export it as final.
+The saved VideoExpress project is titled “Built to Run - Why Ships Wait Outside Busy Ports.” Its original timeline had two opening photorealistic clips on track 1, with no narration/music clip visible. The timeline view did not show the full explainer; do not treat that saved timeline as the final export.
 
-A separate Videosly version titled “Why Ships Wait Outside Ports” is ready as a 2:34 MP4 with eight scenes. That export is a separate deliverable; it does not fill out the VideoExpress timeline automatically.
+A separate Videosly version titled “Why Ships Wait Outside Ports” is 2:34 with eight narration scenes. It was revised to use the matching silent 2D VideoExpress clips:
+1. scene 1 → BTR_PORTFLOW_B01_S1
+2. scene 2 → BTR_PORTFLOW_B02_S2
+3. scene 3 → BTR_PORTFLOW_B03_S3
+4. scene 4 → BTR_PORTFLOW_B04_S4
+5. scene 5 → BTR_PORTFLOW_B05_S5 (latest available variant)
+6. scene 6 → BTR_PORTFLOW_B06_S6 (latest available variant)
+7. scene 7 → BTR_PORTFLOW_B07R_S7 (user-requested revision)
+8. scene 8 → BTR_PORTFLOW_B08_S8
 
-The attached preview for asset BTR_PORTFLOW_B07R_S7 shows a silent 2D port animation, but the screenshot alone does not confirm that this revised clip is on the saved timeline. Before finalizing the VideoExpress project:
-1. Find and confirm the revised asset in the project media library.
-2. Add or replace it only in its intended scene position, preserving the user's scene order.
-3. Complete the remaining approved scenes and add the approved narration/audio arrangement.
-4. Review the full playback and export, then verify the rendered file.
+The edit preserved the approved narration, scene order, transitions, and captions. Clip audio is set to zero; 10-second sections loop to cover longer narration scenes. Each scene now has one video clip, and the revised S7 is used. The 2D clips came from the connected VideoExpress library, so no new pictures or voiceovers were generated.
+
+The edit initially attempted to remove picture 3 in scene 3 after picture 2; that operation was skipped because the scene had only two pictures by then. The remaining picture 2 was then removed in a separate cleanup edit and verified. **Workflow correction:** after removing or replacing multiple pictures in a scene, reread the scene and use its current picture count/indexes before another removal; indexes shift when a picture is removed.
+
+At the latest confirmed status, the revised Videosly MP4 render is queued. It is not final until rendering completes and the output is reviewed. The older Videosly MP4 is still the previous version until the new render finishes. The VideoExpress source project remains a separate, partially assembled timeline; do not confuse its saved state with the revised Videosly export.
 
 ## Standing corrections for future projects
 
@@ -66,4 +74,6 @@ The attached preview for asset BTR_PORTFLOW_B07R_S7 shows a silent 2D port anima
 - Keep silent clips silent when a single approved audio track is specified.
 - Preserve character and scene continuity; add only storyboard-approved or narration-relevant visuals.
 - Apply requested revisions to the correct scene and timeline position, then verify that replacement visibly appears in playback.
+- In a batch edit, record the exact source asset ID for each scene and confirm the returned per-operation status.
+- Reread a scene after removing pictures; subsequent picture indexes may shift.
 - Keep progress claims tied to observable evidence. If a project is incomplete, say what is missing and what action remains.
