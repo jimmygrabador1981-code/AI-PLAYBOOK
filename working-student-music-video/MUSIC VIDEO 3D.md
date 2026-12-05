@@ -92,3 +92,33 @@ The latest available project record confirms that the 3D working-student work ha
 The connected VideoExpress search lists these as individual generated clips. The current connector does not expose a saved project timeline, and the repository folder contains no separate timeline, storyboard manifest, master audio file, or export record. Therefore their exact scene order, requested replacement ranges (including the previously flagged 00:01–00:42 and 01:23–end sections), and final export status cannot be verified from the accessible records. No completion or export is claimed.
 
 **Next action in VideoExpress:** open the existing working-student timeline; retain the approved master audio as one continuous track; replace the previously flagged ranges with the correct 3D generations from the approved Artistly storyboard; ensure no backpack appears in restaurant work scenes; then review the entire timeline for lyric alignment, continuity, gaps, duplicates, and transitions before export. Record the timeline link/name, final runtime, export specs, and review result here after the assembly is accessible.
+
+
+## Simplified project handoff and reusable corrections (2026-12-05)
+
+### Current VideoExpress project
+- Saved project: **One Shift Closer — 3D Cartoon Revision**.
+- Canvas: 16:9; timeline runtime approximately 3:36.
+- Storyboard: 24 approved Artistly scene images.
+- Audio: one continuous master track, **One-Shift-Closer**. Keep scene clips silent and do not duplicate or replace the song.
+- Timeline currently has 12 3D clips on the video track, storyboard imagery on a lower track, and the continuous song. Coverage is incomplete; older visuals remain in some areas. Do not mark final or exported until the whole timeline has been rebuilt/reviewed and a finished export is confirmed.
+
+### Corrections that carry forward for Julian
+1. The opening **00:01–00:42** must follow the approved 3D direction; replace the old visuals in this span.
+2. The **01:23-to-end** portion must also follow the approved 3D direction; review and replace every uncovered/old section through the end.
+3. The result must be animated moving scenes, not a slideshow. Use each approved Artistly storyboard image as the matching scene source; add no unrelated images or decorative footage.
+4. Keep Julian's established 3D cartoon identity consistent in every shot. Maintain the Vietnam setting and match action to the song/story.
+5. No backpack/bag in restaurant work scenes. Keep wardrobe and props appropriate to whether Julian is studying, commuting, or working.
+6. Generated scene clips have no audio; retain only the single continuous approved song.
+7. Before export, watch from beginning to end and check scene coverage, lyric/story match, animation, character identity, props, transitions, gaps/overlaps, aspect ratio, and audio start/end.
+
+### Short reusable workflow for future music videos
+1. **Brief:** Record what to reuse, modify, or create for story, song, character, style, setting, tools, and delivery. Keep future projects flexible; do not assume Julian's 3D style or specs.
+2. **Lock:** Approve the song, message, character references, style, wardrobe/prop rules, aspect ratio, and exclusions.
+3. **Map:** Give every lyric beat a scene ID, time range, action, approved storyboard source, and continuity notes.
+4. **Make:** Generate one silent animated clip per approved scene source. Label renders by scene ID; correct mismatches before timeline assembly.
+5. **Assemble:** Place clips in song order, use one continuous master song, and verify complete visual coverage.
+6. **Review/export:** Watch the complete cut, fix any failed scene, recheck the whole video, then export and record actual file/specs. Never report generation, placement, review, or export as complete unless it is confirmed in the editor.
+
+### Outstanding status
+The browser-accessible VideoExpress project confirms the project and its current assets, but this work session could not reliably operate the generation controls. The missing coverage above remains outstanding; no new clip generation, timeline replacement, final review, or export is claimed. Resume in the saved VideoExpress project, complete the flagged ranges and any uncovered scenes from the approved 24-image storyboard, then update this record with verified placements and export details.
