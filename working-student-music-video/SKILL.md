@@ -1,44 +1,38 @@
 ---
 name: music-video-production
-description: Plan, storyboard, animate, assemble, review, and export music videos with lyric-aligned storytelling, flexible project choices, consistent characters, approved visual sources, and a continuous master soundtrack. Use when creating or revising a music video, including workflows with Artistly, CloneVoice, and VideoExpress.
+description: Plan and produce lyric-aligned music videos, from storyboard through animation, timeline assembly, review, and export. Use for new music videos or revisions with flexible story, style, tools, characters, and delivery requirements.
 ---
 
 # Music Video Production
 
-## 1. Set the project brief
+## 1. Set this project’s brief
 
-Record the story and takeaway, song and lyrics, characters, visual style, setting, tools, aspect ratio, duration, and delivery format. Mark each choice **reuse**, **modify**, or **create**. Keep every new project flexible; do not assume previous project choices apply.
+Record the story and takeaway, song/lyrics, characters, style, setting, tools, aspect ratio, length, and delivery. Mark each choice **reuse**, **modify**, or **create**. Carry over only preferences the user says are general; do not assume a previous project’s cast, setting, style, props, or specs.
 
-## 2. Lock references and scene plan
+## 2. Lock the story and visual rules
 
-Before generating, lock approved song/audio, source images, character references, wardrobe, props, style, setting, exclusions, and output specs. Build a simple song-ordered scene list with:
+- Approve the master audio, storyboard sources, character references, wardrobe, props, style, and exclusions before production.
+- Map the song from beginning to end in a simple scene list. Give each scene an ID, lyric/beat, action, source image, continuity rules, and planned timeline position.
+- Use only approved source images. Reject unrelated visuals and flag character or style drift.
+- Write corrections as **scene + exact change + scope**. Apply them to every matching shot in this project, and keep scene-specific rules separate from reusable preferences. For example, remove a bag only where the story says it should be absent; retain it in approved commute or study scenes.
 
-- Scene ID and lyric or music beat
-- Story action and camera movement
-- Approved source image and character reference
-- Scene-specific wardrobe, props, and exclusions
-- Planned timeline position
+## 3. Make and assemble the video
 
-Review the storyboard against the brief. Reject unrelated visuals and inconsistent character designs.
+- Generate moving footage from the approved source for each scene. Match the requested style and character; add purposeful camera or character movement.
+- If one master song is approved, keep generated clips silent and place that song once as a continuous track.
+- Label each render by scene ID. Match the source, render, and timeline placement in a simple manifest.
+- Assemble in song order. Cover the song with relevant motion, close gaps, remove stale duplicates, and end picture at the song boundary.
+- After placement, inspect the actual timeline order and layers. Do not trust library thumbnails or drag order alone: still images can cover an animated clip. Preview the assembled footage at each scene change.
 
-## 3. Generate and assemble
+## 4. Apply corrections and review
 
-1. Generate a moving shot from each approved scene source. Preserve character identity, composition, setting, and selected style; add purposeful character and camera movement.
-2. When one master song is approved, keep generated clips silent and use the song once as one continuous track.
-3. Label each render with its scene ID and keep a scene-to-source/render/timeline manifest.
-4. Assemble in song order. Cover the full song with relevant motion, remove stale or duplicate clips, close gaps and overlaps, and keep picture within the song boundary.
-5. After placement, verify the actual timeline scene order and layers. Do not rely on library-card thumbnails or drag order alone; preview the assembled footage so that every render matches its intended scene.
+- If a source frame causes a visual error, edit that approved frame and regenerate from it; do not replace it with unrelated imagery.
+- Preview every replacement before placement and confirm the correction is visible, action and character remain consistent, and no unintended audio was added.
+- Before export, review the assembled cut for story/lyric alignment, motion, continuity, props, transitions, audio start/end, framing, and the song boundary.
+- If any requirement fails, fix it and review the affected section again. Label exports made before full review as **review copies** and note unresolved issues.
 
-## 4. Apply and remember corrections
+## 5. Export and record
 
-1. Write each correction as **scene + requested change + approved source/render + status**. Keep project-specific corrections separate from general preferences.
-2. Apply a correction to every matching shot in the current project. Use the scene context: for example, remove a backpack from restaurant-work scenes but retain it in commuting or study scenes if the storyboard shows it.
-3. When the error is in the source frame, edit the approved frame itself and regenerate from that corrected frame. Do not substitute unrelated imagery.
-4. Review the replacement render visually before placement. Confirm the requested fix is visible, the action and character remain consistent, and no unintended audio was added. Then verify it remains correct in the assembled export.
-5. Carry preferences into future work only when they are general or the user explicitly makes them global. Examples of reusable preferences: use approved storyboard sources, maintain continuity, keep music-video scene clips silent under one master song, and animate rather than make a slideshow. Keep character, wardrobe, prop, location, style, and timing corrections project-specific by default.
+Export after the project’s review checks pass. Record the confirmed file, format, dimensions, frame rate, runtime, and review status. Never describe a queued render, unreviewed edit, or unconfirmed export as finished.
 
-## 5. Review and export
-
-Before export, watch the complete cut and verify story/lyric alignment, motion, continuity, character, location, props, transitions, audio start/end, aspect ratio, and song-length boundary. Fix failures and review again. Export only after the complete review passes. Record confirmed file/location, format, dimensions, frame rate, and runtime. Never report queued renders, unreviewed edits, or unconfirmed exports as complete. If an export was made for review before final checks, label it clearly as a review copy and log its unresolved issues.
-
-For current One Shift Closer decisions and status, see [MUSIC VIDEO 3D.md](MUSIC%20VIDEO%203D.md). Treat it as one project example, not as defaults for future videos.
+For the One Shift Closer project decisions and current export details, see [MUSIC VIDEO 3D.md](MUSIC%20VIDEO%203D.md). Treat those details as one example, not defaults for future projects.
