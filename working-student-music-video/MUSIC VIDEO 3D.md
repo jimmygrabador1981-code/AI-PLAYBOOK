@@ -78,3 +78,17 @@ This profile documents one project only. It does not set defaults for future wor
 - Continuity: keep Julian's approved character reference stable across all clips. Maintain role-appropriate wardrobe and props; do not show a bag while he is working in the restaurant.
 - Audio and tools: use only the project-approved master song as the continuous soundtrack. For this project's established toolchain, use CloneVoice.ai for the approved audio, Artistly.ai for storyboard/reference images, and VideoExpress.ai for animation and assembly. A future project must record its own approved tools and may change them only through its brief.
 - Asset rule: include only story-relevant storyboard visuals and approved derivatives; reject unrelated images.
+
+## Current continuation log — 5 Dec 2026
+The latest available project record confirms that the 3D working-student work has progressed to multiple VideoExpress generations. The Videosly-connected VideoExpress library includes:
+
+- `ve:51706912` — 3D cartoon medium shot; generated 2026-12-05 (approx. 08:29 UTC).
+- `ve:51706145` — 3D cartoon medium shot; generated 2026-12-05 (approx. 08:24 UTC).
+- `ve:51707270` — 3D cartoon medium shot; generated 2026-12-05 (approx. 08:33 UTC).
+- `ve:51707511` — 3D cartoon shot featuring Julian; generated 2026-12-05 (approx. 08:34 UTC).
+- `ve:51676521` — 3D animated medium shot featuring Julian; generated 2026-12-05 (approx. 03:39 UTC).
+- `ve:51677136`, `ve:51673740`, `ve:51677655`, `ve:51668101`, `ve:51666950`, `ve:51701557`, `ve:51668626`, `ve:51677548`, `ve:51668854`, `ve:51666589`, and `ve:51666493` — additional 3D cartoon generations associated by their VideoExpress descriptions with Julian or this working-student sequence.
+
+The connected VideoExpress search lists these as individual generated clips. The current connector does not expose a saved project timeline, and the repository folder contains no separate timeline, storyboard manifest, master audio file, or export record. Therefore their exact scene order, requested replacement ranges (including the previously flagged 00:01–00:42 and 01:23–end sections), and final export status cannot be verified from the accessible records. No completion or export is claimed.
+
+**Next action in VideoExpress:** open the existing working-student timeline; retain the approved master audio as one continuous track; replace the previously flagged ranges with the correct 3D generations from the approved Artistly storyboard; ensure no backpack appears in restaurant work scenes; then review the entire timeline for lyric alignment, continuity, gaps, duplicates, and transitions before export. Record the timeline link/name, final runtime, export specs, and review result here after the assembly is accessible.
