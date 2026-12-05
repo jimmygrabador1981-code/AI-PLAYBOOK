@@ -23,6 +23,13 @@ Create a song-ordered scene list. For each scene record its ID, lyric or music b
 4. Label each render by scene ID. Review its beginning, middle, and end for frozen motion, identity drift, prop errors, artifacts, story mismatch, and unwanted sound. Correct failures before placement.
 5. Place clips in song order. Fill the full song with moving, relevant visuals. Remove stale clips and prevent gaps, overlaps, duplicates, and material after the song ends.
 
+## Record corrections for reuse
+
+1. Keep a short correction log by scene: user request, affected source/render, and whether the fix was applied and verified.
+2. Apply a correction to every matching shot in the current project, not only the first clip where it was noticed.
+3. Carry recurring production preferences into future work only when they are general (for example, use approved storyboard sources and preserve continuity). Keep character, wardrobe, setting, prop, style, and timing corrections project-specific unless the user explicitly makes them global.
+4. Update the project record with verified render IDs, placements, gaps, review, and export status. Never mark queued renders or unreviewed edits as complete.
+
 ## Review and export
 
 Before export, watch the complete cut and verify lyric/story alignment, motion, continuity, character, location, props, transitions, audio start/end, aspect ratio, and song-length boundary. Fix failures and review the full cut again. Export only after every check passes. Record the confirmed file/location and actual format, dimensions, frame rate, and runtime. Claim renders, placements, review, and export only when the editor confirms them.
