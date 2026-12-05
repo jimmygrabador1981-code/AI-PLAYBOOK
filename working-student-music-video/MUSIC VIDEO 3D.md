@@ -20,8 +20,10 @@ Create a cinematic, emotional music video that follows the song's lyrics and mes
 - **Location:** Hanoi, Vietnam throughout. Use recognizable, coherent urban settings: student room, college, motorbike streets, neighborhood restaurant, and night commute. Do not use countryside, fantasy woods, or unrelated settings.
 - **Audio:** the full master song is the only audio source in the final timeline. All generated clips stay silent.
 
-## Character continuity
-Use one approved Artistly character reference for Julian in every scene. Keep his face, age, wavy black hair, build, skin tone, and defining features consistent. His ordinary student outfit and restaurant service uniform may change only when the story requires it; preserve his identity and 3D rendering style.
+## Character continuity — identity lock
+**Character identity is locked for the entire project.** Before generating scene assets, approve one master Julian reference sheet (consistent face views plus full-body proportions and wardrobe examples) and use that same reference for every image correction and video generation. Do not create alternate versions of Julian or allow a text-only prompt to redefine his appearance.
+
+Use one approved Artistly character reference for Julian in every scene. Keep his face, age, wavy black hair silhouette, build, skin tone, eye shape, and defining features consistent. His ordinary student outfit and restaurant service uniform may change only when the story requires it; preserve his identity and 3D rendering style. Keep his face, age, wavy black hair, build, skin tone, and defining features consistent. His ordinary student outfit and restaurant service uniform may change only when the story requires it; preserve his identity and 3D rendering style.
 - In VideoExpress modes that support a consistent-character reference, reuse the same approved reference image every time.
 - In direct image-to-video modes without a separate character lock, start from the approved, corrected 3D scene frame; repeat Julian's identity and wardrobe constraints in the motion prompt.
 - Do not use another project's characters or reference images. Keep background people limited to story-relevant classmates, restaurant staff, or customers, and do not shift focus away from Julian.
