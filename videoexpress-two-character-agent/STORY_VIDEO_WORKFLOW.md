@@ -10,14 +10,16 @@ Assign each supplied character reference a stable identity tag and note visible 
 
 For a Pixar-like request, describe the look as polished 3D feature animation without implying affiliation with Pixar.
 
-## 2. Plan story and continuity
+## 2. Plan story, image relevance, and continuity
 
 Plan enough scenes to exceed the requested minimum after transitions and trims. For a 30-second minimum, aim for 34–36 seconds before editing, then confirm the actual measured runtime.
 
 | Scene | Story beat | Location/time | Opening pose and screen sides | Camera/framing | Key light | Ending state/transition |
 |---|---|---|---|---|---|---|
 
-Give every scene a clear job: setup, obstacle, effort, support, or payoff. Fix each location layout by placing landmarks (window, door, table, tools) consistently. Keep the camera on one side of the action line within a location. Track screen sides, gaze, hands, props, and emotional change.
+Give every scene a clear job: setup, obstacle, effort, support, or payoff. Every image, character, prop, and background detail must directly establish the setting or support a character, action, or emotional beat. Remove decorative stock inserts and unrelated images, people, places, objects, and text. Incidental background life is allowed only when it plausibly belongs to the setting and does not distract from the story.
+
+Fix each location layout by placing landmarks (window, door, table, tools) consistently. Keep the camera on one side of the action line within a location. Track screen sides, gaze, hands, props, and emotional change.
 
 Plan every join: match on action, camera-move bridge, exit/entry, or short dissolve for a clear time/place jump. End and begin clips in states that support the chosen transition.
 
@@ -76,7 +78,7 @@ For every scene:
 
 1. Confirm the project and dialog both show the requested ratio (16:9 here), 3D style, correct character references in the correct order, and the intended privacy settings.
 2. Generate the starting image and inspect it at full frame.
-3. Check identity, character count, anatomy, screen sides, gaze, props, camera angle, lighting, and crop.
+3. Check identity, character count, anatomy, screen sides, gaze, props, camera angle, lighting, crop, and that every visible element supports the story.
 4. Correct a visibly flawed still before spending a video render on it.
 5. Submit the video only after the still passes review. Record its visible job or asset name and status.
 6. Prepare the next scene image while earlier renders run, respecting visible concurrency limits.
@@ -87,15 +89,15 @@ For every scene:
 1. Use a clean project set to the requested ratio.
 2. Add selected clips in story order and verify each addition.
 3. Make every clip fill the canvas consistently, without bars or accidental crops.
-4. Review opening, middle, and ending frames of each clip for motion, face visibility, lighting, continuity, black/frozen frames, and unwanted morphs.
+4. Review opening, middle, and ending frames of each clip for motion, face visibility, lighting, continuity, black/frozen frames, unwanted morphs, and unrelated visuals.
 5. Apply planned transitions. Use dissolves only for intentional time/place jumps.
 6. Trim only visibly unstable frames at joins, then Auto Align each populated track.
 7. Check measured runtime after all edits. Keep it above the user's minimum; confirm no gaps, overlaps, duplicates, or unintended audio.
-8. Save with a descriptive title that includes the actual measured duration.
+8. Save with a descriptive title that includes the actual measured duration; never label a 30-second export as 40 seconds.
 
 ## 7. Final review, export, and report
 
-Watch the assembled video end-to-end when playback is available. Confirm the story reads clearly; character identities stay consistent; requested story elements appear; camera direction and angles feel intentional; faces remain well lit; joins do not jump in position, scale, or light; no black frames, freezes, bad crops, or unplanned text appear; and runtime and ratio meet the brief.
+Watch the assembled video end-to-end when playback is available. Confirm the story reads clearly; character identities stay consistent; requested story elements appear; all imagery is story-connected; camera direction and angles feel intentional; faces remain well lit; joins do not jump in position, scale, or light; no black frames, freezes, bad crops, or unplanned text appear; and runtime and ratio meet the brief.
 
 Fix clear failures and recheck the affected section. Do not claim checks that could not be completed.
 
