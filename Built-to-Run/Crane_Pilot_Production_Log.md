@@ -63,3 +63,13 @@ Apply these standards to every future Built to Run project and check them before
 - Both generations use 2D reference mode, fixed side camera, consistent lighting, constrained motion prompts, and no unrelated objects.
 - Project was saved after the second lift was started.
 - Resume point: wait for both generated clips, review their geometry and continuity, then add the replay, solution explanation, CTA middle-container challenge, and final export review.
+
+
+## Latest status — 2026-12-06
+
+- VideoExpress reported the second controlled lift generation as completed.
+- The first and second controlled-lift generations are now available for review.
+- The project remains saved as **Built to Run - Crane Pilot**.
+- Current verified timeline state: voice track and three approved storyboard plates are present. Insertion of the completed generated clips still needs confirmation.
+- Next production step: place and trim both generated clips, then review crane/container geometry, continuity, camera lock, lighting, transitions, and narration sync.
+- Remaining scenes: replay beat, solution explanation, and CTA challenge (“Which container should move first?”), followed by final export review.
