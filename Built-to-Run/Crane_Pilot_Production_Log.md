@@ -50,3 +50,16 @@ Apply these standards to every future Built to Run project and check them before
 - Approved crane plates uploaded to VideoExpress.
 - Voice track and three storyboard plates placed in the saved project `Built to Run - Crane Pilot`.
 - Camera, lighting, transition, continuity, and motion checks remain required during the animation pass.
+
+
+### Session checkpoint — December 6, 2026
+
+- VideoExpress project: `Built to Run - Crane Pilot`.
+- Completed CloneVoice take: `Built_to_Run_Crane_Pilot_Voice_Test.wav`, approximately 60 seconds.
+- Voice track is on the VideoExpress timeline.
+- Three approved storyboard plates are on the timeline in sequence.
+- First controlled lift generation started from the base plate to the staged navy-container state.
+- Second controlled lift generation started from the middle-lift plate to the exposed orange-target state.
+- Both generations use 2D reference mode, fixed side camera, consistent lighting, constrained motion prompts, and no unrelated objects.
+- Project was saved after the second lift was started.
+- Resume point: wait for both generated clips, review their geometry and continuity, then add the replay, solution explanation, CTA middle-container challenge, and final export review.
