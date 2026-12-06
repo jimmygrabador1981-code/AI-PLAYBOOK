@@ -1,6 +1,6 @@
 # Reusable VideoExpress + Videosly Explainer Workflow
 
-Revision date: 2026-12-05  
+Revision date: 2026-12-06  
 Use this checklist for future Built to Run explainers and adapt it to other channels, scripts, aspect ratios, and visual styles.
 
 ## 1. Lock the brief before production
@@ -88,3 +88,18 @@ The post was not created. Videosly returned INSUFFICIENT_SCOPE because this conn
 - In a batch edit, record the exact source asset ID for each scene and confirm each returned operation status.
 - Reread a scene after removing pictures; subsequent picture indexes may shift.
 - Keep progress claims tied to observable evidence. If incomplete, name the missing step.
+
+## 6 December 2026 revision for Who Invented the First Ship?
+
+The original Videosly export combined illustrated scenes with two silent VideoExpress clips. The viewer requested more visible motion in the middle. The revised delivery adds 49 seconds of original 2D motion graphics over the existing 5:00 cut.
+
+| Final timeline | Motion graphic | Narration cue |
+| --- | --- | --- |
+| 1:27–1:46 | A split view shows one canoe settling into peat and exposed wood breaking down | Why surviving boats give us an incomplete record |
+| 2:01–2:18 | A small craft and dotted path move across water gaps on a schematic Sahul map | Early water crossings and the uncertain route |
+| 3:49–4:02 | Upward arrows show buoyancy, then cargo lowers and tilts the hull | How weight and load placement change the waterline |
+
+- Treat each mid-scene animation as a demonstration of the action the viewer hears. Preview each insertion in motion at full size, including its entry and exit.
+- Align replacement windows against the approved narration in the exported cut. Keep captions readable. A visual-only revision can copy the original audio stream directly.
+- Check the exported runtime, aspect ratio, captions, audio, and ending. Where audio was copied directly, compare the input and output stream hashes.
+- This revision was composited after the Videosly export. The original Videosly composition remains the editable source for the narrated cut. Use the revised 5:00, 1920 × 1080 MP4 for manual upload.
