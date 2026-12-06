@@ -73,3 +73,12 @@ Apply these standards to every future Built to Run project and check them before
 - Current verified timeline state: voice track and three approved storyboard plates are present. Insertion of the completed generated clips still needs confirmation.
 - Next production step: place and trim both generated clips, then review crane/container geometry, continuity, camera lock, lighting, transitions, and narration sync.
 - Remaining scenes: replay beat, solution explanation, and CTA challenge (“Which container should move first?”), followed by final export review.
+
+
+## Export checkpoint — 2026-12-06
+
+- CTA text animation added to the timeline: “Which container should move first? Subscribe for more port-system explainers.”
+- Project saved successfully in VideoExpress.
+- Final export started as **High-quality FullHD MP4**.
+- VideoExpress reported the export queue position as **#5**; processing continues in the background.
+- Next review: inspect the exported MP4 for timing, narration sync, CTA visibility, crane/container continuity, and unwanted visual artifacts before publishing.
