@@ -103,5 +103,30 @@ The original Videosly export combined illustrated scenes with two silent VideoEx
 - Align replacement windows against the approved narration in the exported cut. Keep captions readable. A visual-only revision can copy the original audio stream directly.
 - Check the exported runtime, aspect ratio, captions, audio, and ending. Where audio was copied directly, compare the input and output stream hashes.
 - This revision was composited after the Videosly export. The original Videosly composition remains the editable source for the narrated cut. Use the revised 5:00, 1920 × 1080 MP4 for manual upload.
-
 - When the viewer points to a specific shot, animate that shot’s existing artwork where possible. For the Sahul close-up, label the route as illustrative and keep the animated marker above the caption area.
+
+## 6 December 2026 update — CEOzoned reference and crane movement video
+
+Use the user-provided CEOzoned channel/video as a packaging reference for Built to Run. Borrow broad editorial principles—one obvious subject, concise headline, bold type, high contrast, and documentary/explainer framing—while creating original artwork, wording, and layout. Do not reproduce a reference thumbnail or imply endorsement.
+
+### Thumbnail workflow
+
+- Start from the episode’s single clearest visual idea and its viewer question.
+- Use a 16:9 landscape canvas and a readable focal subject that remains clear at small mobile size.
+- Keep headline copy short (ideally 2–5 words); use strong contrast, clean hierarchy, and restrained brand colors. Avoid clutter, tiny labels, and competing focal points.
+- If graphic arrows or labels help teach the mechanism, make them few, accurate, and visually distinct from the real machine.
+- Keep the thumbnail’s promise aligned with the actual video. Do not guarantee virality; use the reference as a design cue, not as evidence of likely performance.
+- Save the thumbnail separately from the video export. Before publishing, check whether the publishing integration supports a custom thumbnail; if not, tell the user and provide the image for manual upload.
+
+### YouTube metadata example — port crane movements
+
+**Title:** How Port Cranes Move Containers in 3 Directions
+
+**Description:** How does one giant port crane lift and position containers with such precision? See how it moves them up and down, side to side, and along the dock—helping keep cargo moving through busy ports.
+
+Subscribe to **Built to Run** for more clear, visual explainers about the machines and systems behind everyday life.
+
+**20 SEO tags (comma-separated):** port crane, container crane, how port cranes work, crane movement, shipping containers, container terminal, port operations, cargo handling, maritime logistics, gantry crane, ship to shore crane, container loading, container unloading, port equipment, harbor machinery, global shipping, cargo ships, crane technology, industrial machines, Built to Run
+
+**Thumbnail concept:** “3 MOVES / ONE CRANE” with a single container crane and container as the focal point, plus simple directional arrows. Use the orange-and-navy Built to Run palette and bold explainer typography.
+
