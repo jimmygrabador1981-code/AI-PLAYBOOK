@@ -31,3 +31,22 @@ Show two upper containers being moved aside before the target is lifted onto the
 - [CloneVoice getting started and editing capabilities](https://clonevoice.ai/knowledge-base/getting-started/)
 - [Artistly tutorials](https://artistly.ai/tutorials2/)
 - [VideoExpress tutorials and integrations](https://videoexpress.ai/tutorials/)
+
+
+### Reusable visual quality standards
+
+Apply these standards to every future Built to Run project and check them before export.
+
+- **Camera angle:** Lock a primary side or three-quarter view for the main explanation. Use a brief overhead or cutaway view only when it clarifies layout, routing, or hidden movement. Keep the same framing when replaying a comparison.
+- **Lighting:** Keep exposure and direction consistent across matching shots. Use the channel palette of navy, cream, and safety orange. Reserve the strongest highlight for the object viewers must track. Avoid dramatic lighting changes that make consecutive plates look like different locations.
+- **Transitions:** Use clean cuts for cause-and-effect actions, short dissolves for time or location changes, and one clearly motivated rewind transition for comparisons. Avoid decorative transitions, excessive zooms, and effects that compete with the explanation.
+- **Continuity check:** Confirm object count, colors, crane position, truck connection, staging positions, shadows, and target-container visibility from shot to shot. Reject any generated plate that introduces unrelated objects or changes the yard geometry.
+- **Motion check:** Animate only movements described by the narration. Verify that the spreader connects, the load clears the stack, each staged container lands in an open position, and the counter changes after a completed move.
+- **Final review:** Watch once with narration and once muted. The story should remain understandable from the visuals, and every transition should support a change in information.
+
+### Current pilot status
+
+- CloneVoice voice-change test completed as `Built_to_Run_Crane_Pilot_Voice_Test.wav`.
+- Approved crane plates uploaded to VideoExpress.
+- Voice track and three storyboard plates placed in the saved project `Built to Run - Crane Pilot`.
+- Camera, lighting, transition, continuity, and motion checks remain required during the animation pass.
