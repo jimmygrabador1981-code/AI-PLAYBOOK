@@ -110,3 +110,11 @@ Never describe a queued render as a finished export. If the export cannot be ope
 - The CTA template renders on a black background; keep it as a short intentional final card, not as an overlay across dam footage.
 - Previous High-quality FullHD MP4 export was queued before this latest repair pass and is stale. Re-export and review after all gaps and still-image animations are complete.
 - Resume by auditing the remaining timeline to the end, replacing the still-image holds with matching motion clips, verifying no black frames or sync drift, saving, and exporting a new MP4. Do not mark the project finished until the new export is reviewed.
+
+### Current repair status — 2026-12-08
+
+- Confirmed in the editor: a visual overlay track was added and silent Hoover Dam motion clips cover approximately 0:14–0:46; the 0:16 and 0:24 preview frames show the diversion canyon and outlet tunnel scenes.
+- The narration track stayed continuous during these insertions.
+- A later full pass was blocked because the editor's visible media panel was surfacing unrelated 3D stock videos and the Hoover-specific project list was not reliably accessible from the open timeline. Do not use those unrelated clips to fill gaps.
+- Remaining spans previously identified for review include approximately 0:53–0:54, 1:26–2:02, 2:17–2:36, 2:42–3:14, plus all later timeline sections through the CTA. Re-scrub these against the actual current timeline before placing anything; these are audit leads, not guaranteed exact gap boundaries.
+- No new export was made after these timeline edits. The existing Hoover Dam export remains the prior version; it must not be called the repaired final.
