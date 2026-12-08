@@ -95,10 +95,12 @@ Review the full timeline from beginning to end:
 - **Pacing:** Every shot changes with the idea; remove repeated or idle footage.
 - **Audio:** Full opening and ending narration, no clipping, music below voice, clean transitions.
 - **Captions:** Accurate, legible, and timed.
+- **Opening branding:** Inspect the first few seconds of the rendered file for default placeholders such as “YOUR LOGO”; replace these with the channel's approved branding or remove them.
 - **Ending:** Scrub to the final frame and verify it is the YouTube end card, not a Facebook or other platform outro.
 - **Runtime and frame:** Confirm 3–5 minutes and 16:9 landscape.
 - **Export:** Save the project, export **MP4, FullHD, High quality**, then verify VideoExpress reports the render complete before calling it final. A queued render is not a finished export.
 - If a correction is made after a render was queued, start a new export and label the earlier queued render obsolete.
+- Do not mark the project final if the opening placeholder or final CTA cannot be checked; record it as “render available, QC incomplete.”
 
 ## YouTube upload package
 
@@ -115,11 +117,11 @@ Prepare only after the final render and thumbnail are reviewed:
 ## Project-specific notes — How Are Underwater Tunnels Built?
 
 - This episode was assembled as a cinematic 3D construction explainer with a hook, problem, construction sequence, solution, and CTA.
-- VideoExpress project runtime reached approximately **3:03** in the saved timeline.
-- Generated visuals covered marine survey/trenching, element casting, towing/alignment, gasket joints, backfill, interior fit-out, safety testing, and the finished tunnel. Check each against the final narration and the chosen construction method before reusing.
-- The initial built-in outro was labeled and displayed Facebook branding. The corrected version uses a custom YouTube end card, uploaded to VideoExpress and placed at the timeline end.
-- Final timeline save was confirmed. Corrected MP4 export was accepted into VideoExpress’s background queue as **number 4**. This queue state is not proof of a completed export; retrieve and review the finished MP4 before delivering it.
-- A YouTube upload package still needs the final rendered video review and a separate custom thumbnail.
+- The latest VideoExpress output is listed in **My Videos** as “How Are Underwater Tunnels Built - Built to Run” (latest visible entry; output ID 840018). The entry confirms a rendered file is available, but not that its content has passed final quality review.
+- The latest preview showed a generic **“YOUR LOGO”** placeholder near the opening. The opening branding therefore needs correction or removal before this export can be treated as final.
+- The latest preview did not allow reliable verification of the final seconds. Confirm the custom YouTube end card is the last visible image and that no Facebook outro follows it.
+- **Current status: render available; final visual QC incomplete.** Do not describe the episode as fully finalized until the opening and ending are checked in the rendered file, corrections are made, and any corrected version is exported and reviewed.
+- A separate YouTube upload package and thumbnail have been prepared, but they should accompany only the final reviewed render.
 
 ## Reuse checklist for the next episode
 
@@ -129,6 +131,7 @@ Prepare only after the final render and thumbnail are reviewed:
 - [ ] Build the Videosly narration composition and confirm the completed runtime.
 - [ ] Generate distinct 3D cinematic shots in VideoExpress.
 - [ ] Align visuals, captions, narration, and music in the timeline.
+- [ ] Inspect the first seconds for placeholders or unintended branding.
 - [ ] Inspect final CTA branding and scrub the end.
 - [ ] Save, render FullHD MP4, and verify the completed file.
 - [ ] Make and review a separate YouTube thumbnail and upload package.
