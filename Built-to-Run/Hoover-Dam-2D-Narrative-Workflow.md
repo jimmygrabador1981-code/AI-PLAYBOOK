@@ -120,3 +120,12 @@ Never describe a queued render as a finished export. If the export cannot be ope
 - This is an in-progress repair, not a completed QC pass. Review every timeline interval end-to-end; visible overlays and sampled preview frames do not prove all gaps are closed or every still has sufficient motion.
 - Keep the continuous narration timing fixed. Check the narration track and sync during final playback.
 - The new edits have been saved, but no fresh export has been produced and reviewed. Re-export only after the full gap and still-motion audit; verify the rendered MP4 through its ending before marking the episode final.
+
+#### Latest gap check — 2026-12-08
+
+- Continued scrubbing the timeline and inserted additional silent Hoover visuals over detected black spans around 1:58, 4:04, and 6:40 without moving the narration timing.
+- At 6:40, the preview displayed the Hoover Dam aerial after the added clip. Around 7:24–8:17, the preview showed relevant Hoover imagery and the CTA appeared as the intended end card near 8:17–8:19.
+- Save confirmation was shown for the repair copy after these insertions.
+- Some sampled timeline seeks (including 4:04) continued to show black after one insertion; the editor preview may fail to decode or the clip may not be covering the exact frame. This remains a known unresolved point requiring direct playback or exported-frame verification.
+- The current timeline view showed the narration lane blank. Narration presence and sync are therefore **unverified** in this saved copy; confirm the actual audio before export.
+- Do not export or call this finished until the 4:04 point is resolved, the narration track is confirmed, the remaining timeline is scrubbed continuously, all stills are checked for motion, and a fresh export is reviewed end-to-end.
