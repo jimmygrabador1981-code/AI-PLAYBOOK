@@ -137,3 +137,13 @@ Never describe a queued render as a finished export. If the export cannot be ope
 - Rechecked 4:54–5:38. Relevant concrete water-control footage appeared at 4:54; additional top-layer Hoover footage covered 5:00–5:19, and an aerial overlay showed at 5:33 and 5:38.
 - The pattern indicates that a black frame may be a decoding delay or a higher layer covering lower-track footage; verify by starting playback and checking the topmost video track before inserting more clips.
 - The timeline was saved again successfully after these edits. End-to-end playback, narration presence/sync, all other gaps, and a fresh export remain unverified; do not mark this edit final until those checks pass.
+
+
+#### Parallel review and follow-up — 2026-12-08
+
+- Three parallel audits separated likely playback decode delays from unresolved black spans, reviewed narration uncertainty, and confirmed the workflow's unfinished/export-pending status.
+- The 4:04 and 8:31 black preview reports cleared after playback/decode; 8:31 visibly showed the Hoover reservoir with CTA. Do not classify a transient seek frame as a real gap until playback is checked.
+- At 3:12 playback showed the diversion tunnels. Around 3:20 a black preview was followed by a Hoover construction frame at 3:38 after adding top-track footage; the interval still needs start/middle/end playback verification.
+- Affected work was saved in VideoExpress. Track 2 still appears empty, so narration presence and sync remain unverified. Check the audio panel and listen during playback before export.
+- Keep the target at 7–8 minutes; verify the actual ending and CTA placement after the repair clips, since edits may extend timeline duration.
+- No full-length playback or fresh reviewed export has been completed. Continue interval-by-interval playback, repair only persistent black, verify narration and runtime, save, then export and watch the render through its ending.
