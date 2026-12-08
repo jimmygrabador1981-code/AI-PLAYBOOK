@@ -56,19 +56,28 @@ Create a scene list before generating images. Each row should state the narratio
 
 1. Set the project canvas to **Landscape 16:9** before adding media.
 2. Place the clean narration master at timeline zero.
-3. Match each still or animated clip to its narration beat. Use VideoExpress image-to-video for selected high-value moments; use original motion prompts with a clear action and one controlled camera path.
+3. Make every still image a motion shot: select the exact approved 16:9 artwork, generate a silent image-to-video clip from it, and match the clip to its narration beat. Use complementary camera moves for a long beat so the still does not remain frozen for most of the scene.
 4. Keep prompts visual-only: no dialogue, narration, music, or sound instructions. Preserve the Artistly reference composition, style, period details, and landscape framing.
-5. Vary camera language with purpose: slow push-in for a reveal, lateral track for scale, crane or aerial drift for geography, close insert for a mechanism. Avoid repeating the same pan on every shot.
+5. Give each shot one controlled, motivated camera path: slow push-in for a reveal, lateral track for scale, crane or aerial drift for geography, and a close insert for a mechanism. Avoid repeating the same pan on every shot.
 6. Use transitions to signal a real change in time, place, or explanation. Keep them brief and unobtrusive.
 7. Use explanatory labels, maps, diagrams, or a restrained CTA card only where they help the viewer. Keep essential text within safe margins and readable on mobile.
 8. Cover the full narration from the opening frame to the final spoken line. A timeline that looks populated near the end is not proof that every earlier section is covered.
+
+### Repairing blank spans without shifting narration
+
+- Scrub the timeline and mark every black interval with its start and end time. Check scene boundaries, not just a few broad sample points.
+- Place relevant silent motion clips on a separate visual track over each uncovered interval. This preserves the continuous narration timing and avoids rippling or shifting later scenes.
+- Match the fill shot to the line being spoken: tunnel/diversion for river routing, construction workers or concrete for the dam build, cooling-pipe cutaway for heat control, generators for power, transmission lines for distribution, and reservoir/aerials for the finished dam.
+- Do not stretch a short video until it freezes or loops visibly. Use another distinct shot or a new silent image-to-video clip to cover the remaining seconds.
+- After each insertion, scrub the start, middle, and end of the repaired interval. Wait once for preview decoding if a frame first appears black; if black remains, replace or reposition the clip.
+- If a text animation template renders on an opaque black background, treat it as a short full-frame end card only. Do not place it over an active scenic shot. Keep the spoken CTA audible and ensure the end card begins only in the final seconds.
 
 ## 5. QC pass: story, picture, sound, and export
 
 Review the actual timeline, not just the asset library.
 
 - **Hook:** verify the first spoken sentence is intact, begins cleanly, and is paired with the strongest relevant opening image.
-- **Coverage:** inspect opening, middle, ending, and any suspected gaps. Scrub the full timeline or play it end-to-end when available. Remove black gaps, frozen frames, accidental overlaps, and unrelated imagery.
+- **Coverage:** inspect opening, middle, ending, and every suspected gap. Scrub the full timeline or play it end-to-end when available. Remove black gaps, frozen frames, accidental overlaps, and unrelated imagery.
 - **Story:** verify every shot supports its narration cue and the historical sequence is understandable.
 - **Lighting and color:** check readable subjects, consistent exposure, natural contrast, and continuity between shots.
 - **Camera and motion:** check horizon stability, coherent motion direction, useful angle variety, no abrupt reframing, and no motion that contradicts the narration.
@@ -90,12 +99,14 @@ Track these states separately:
 7. Export complete and reviewed
 8. YouTube upload package ready
 
-Never describe a queued render as a finished export. If the export cannot be opened or reviewed, report that limitation and keep the project saved for continuation.
+Never describe a queued render as a finished export. If the export cannot be opened or reviewed, report that limitation and keep the project saved for continuation. Any timeline edit after an export requires a new export and review.
 
 ## Hoover Dam run note — 2026-12-08
 
-- Project: **Hoover Dam — The River They Had to Move | Built to Run**
-- Canvas: Landscape 16:9.
-- The timeline was saved after adding relevant reservoir, power transmission, and construction visuals and a closing “SUBSCRIBE TO BUILT TO RUN” CTA card.
-- Export requested as High quality, FullHD, MP4. VideoExpress showed the render at queue position 3. The render is therefore **queued**, not yet confirmed complete or reviewed.
-- Resume by checking My Videos for the Hoover Dam export, then review playback, narration, 16:9 framing, scene coverage, and final CTA before marking it complete.
+- Project: **Hoover Dam — The River They Had to Move | Built to Run**.
+- Canvas: Landscape 16:9; narration remains on one continuous track.
+- The user requested that all black gaps be covered with relevant animated clips and that the still images be animated.
+- Timeline review confirmed an early black span around 0:14–0:19 and identified additional gaps later in the cut. Relevant motion clips were placed on a separate visual track around the opening to preserve narration timing; a new 2D high-scaler image-to-video animation was generated.
+- The CTA template renders on a black background; keep it as a short intentional final card, not as an overlay across dam footage.
+- Previous High-quality FullHD MP4 export was queued before this latest repair pass and is stale. Re-export and review after all gaps and still-image animations are complete.
+- Resume by auditing the remaining timeline to the end, replacing the still-image holds with matching motion clips, verifying no black frames or sync drift, saving, and exporting a new MP4. Do not mark the project finished until the new export is reviewed.
