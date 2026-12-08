@@ -129,3 +129,11 @@ Never describe a queued render as a finished export. If the export cannot be ope
 - Some sampled timeline seeks (including 4:04) continued to show black after one insertion; the editor preview may fail to decode or the clip may not be covering the exact frame. This remains a known unresolved point requiring direct playback or exported-frame verification.
 - The current timeline view showed the narration lane blank. Narration presence and sync are therefore **unverified** in this saved copy; confirm the actual audio before export.
 - Do not export or call this finished until the 4:04 point is resolved, the narration track is confirmed, the remaining timeline is scrubbed continuously, all stills are checked for motion, and a fresh export is reviewed end-to-end.
+
+#### Continued gap audit — 2026-12-08
+
+- Rechecked the 3:12–3:29 span and added additional silent 2D concrete/dam visuals on the top visual track, where they can cover black clips or gaps on lower tracks.
+- Rechecked the 4:04–4:28 interval; after starting playback to let the editor decode, relevant Hoover Dam aerial and construction visuals appeared at 4:04, 4:09, 4:17, and 4:24. Added a top-layer visual bridge around 4:24.
+- Rechecked 4:54–5:38. Relevant concrete water-control footage appeared at 4:54; additional top-layer Hoover footage covered 5:00–5:19, and an aerial overlay showed at 5:33 and 5:38.
+- The pattern indicates that a black frame may be a decoding delay or a higher layer covering lower-track footage; verify by starting playback and checking the topmost video track before inserting more clips.
+- The timeline was saved again successfully after these edits. End-to-end playback, narration presence/sync, all other gaps, and a fresh export remain unverified; do not mark this edit final until those checks pass.
