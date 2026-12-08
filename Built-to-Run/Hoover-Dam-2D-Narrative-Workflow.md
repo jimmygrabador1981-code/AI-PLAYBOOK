@@ -113,8 +113,10 @@ Never describe a queued render as a finished export. If the export cannot be ope
 
 ### Current repair status — 2026-12-08
 
-- Confirmed in the editor: a visual overlay track was added and silent Hoover Dam motion clips cover approximately 0:14–0:46; the 0:16 and 0:24 preview frames show the diversion canyon and outlet tunnel scenes.
-- The narration track stayed continuous during these insertions.
-- A later full pass was blocked because the editor's visible media panel was surfacing unrelated 3D stock videos and the Hoover-specific project list was not reliably accessible from the open timeline. Do not use those unrelated clips to fill gaps.
-- Remaining spans previously identified for review include approximately 0:53–0:54, 1:26–2:02, 2:17–2:36, 2:42–3:14, plus all later timeline sections through the CTA. Re-scrub these against the actual current timeline before placing anything; these are audit leads, not guaranteed exact gap boundaries.
-- No new export was made after these timeline edits. The existing Hoover Dam export remains the prior version; it must not be called the repaired final.
+- Saved a repair copy in VideoExpress as **Hoover Dam — The River They Had to Move | Built to Run — Gap Repairs**.
+- Added silent Hoover-specific motion clips on a separate visual track at the opening, around 0:53 and 1:26, across the diversion/concrete/powerhouse middle, through later reservoir and transmission beats, and into the final scenic bridge before the CTA.
+- Preview checks displayed Hoover visuals at 3:56, 4:01, 4:35, 5:29, 6:37, and 8:06. The black CTA card appeared at 8:19 and remains only at the ending.
+- Media selected from the Hoover-specific 2D batch. Do not use the unrelated 3D underwater video assets or unrelated Artistly images in the shared media library.
+- This is an in-progress repair, not a completed QC pass. Review every timeline interval end-to-end; visible overlays and sampled preview frames do not prove all gaps are closed or every still has sufficient motion.
+- Keep the continuous narration timing fixed. Check the narration track and sync during final playback.
+- The new edits have been saved, but no fresh export has been produced and reviewed. Re-export only after the full gap and still-motion audit; verify the rendered MP4 through its ending before marking the episode final.
