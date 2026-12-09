@@ -147,3 +147,19 @@ Never describe a queued render as a finished export. If the export cannot be ope
 - Affected work was saved in VideoExpress. Track 2 still appears empty, so narration presence and sync remain unverified. Check the audio panel and listen during playback before export.
 - Keep the target at 7–8 minutes; verify the actual ending and CTA placement after the repair clips, since edits may extend timeline duration.
 - No full-length playback or fresh reviewed export has been completed. Continue interval-by-interval playback, repair only persistent black, verify narration and runtime, save, then export and watch the render through its ending.
+
+
+## Reusable 2D narrative production standard — added 2026-12-09
+
+Apply this standard to future Built to Run episodes and to the current Hoover Dam repair:
+
+- Keep the final composition in 16:9 landscape at 1920×1080 unless the episode brief explicitly changes it.
+- Generate every scene as purposeful animation. Still artwork is a reference/source for motion, not a substitute for a finished animated clip.
+- Use one consistent 2D documentary treatment, with locked visual references, period continuity, and no unrelated media.
+- Match each visual to the exact narration cue. Use varied motivated camera paths: push-in, lateral track, crane/aerial drift, overhead/map, and close detail.
+- Use deliberate lighting and exposure continuity. Check that subjects remain readable and that transitions do not create abrupt color or brightness changes.
+- Keep narration dominant. Remove unnecessary background noise and reduce music or clip audio so it never masks the voice.
+- Inspect the entire timeline for black frames, blank spans, frozen stills, repeated motion, cut-off narration, overlapping clips, and narration drift.
+- When a gap is found, add a relevant silent motion clip on the visual layer without shifting the narration. Verify the repaired interval at its beginning, middle, and end.
+- Do not call the episode complete until the timeline is saved, the fresh export is produced, and the exported MP4 is reviewed through the final CTA.
+
