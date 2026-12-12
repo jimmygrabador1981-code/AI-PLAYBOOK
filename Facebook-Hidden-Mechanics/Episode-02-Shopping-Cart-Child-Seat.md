@@ -5,7 +5,7 @@
 **Format:** 9:16 vertical, target 55 seconds  
 **Visual direction:** Warm, saturated 2D story cartoon; brick red, maroon, amber and teal; expressive, consistent mother and child; busy neighborhood market on a crowded shopping day. The style follows the user’s supplied viral-story references while keeping original characters and scenes.  
 **Narrator:** JIMMY LATEST VOICE (CloneVoice)  
-**Project status:** Episode assembled in VideoExpress. Seven vertical motion clips and the imported CloneVoice narration are arranged in the timeline; FullHD MP4 export has been submitted and is queued.
+**Project status:** Corrected edit assembled in VideoExpress. The stray generated “CTA” label in the ending was removed and replaced with a clean mother-and-child wave. The corrected High quality, FullHD MP4 export has been submitted and is queued.
 
 ## Story idea
 
@@ -60,4 +60,5 @@ Source checked: [U.S. Consumer Product Safety Commission — Children in Shoppin
 ## Production run notes
 
 - The user requested Artistly, CloneVoice and VideoExpress, with no Frameo. CloneVoice and VideoExpress were used. Artistly’s usable signed-in creation workspace was not available; scene art was generated within VideoExpress using the saved character reference. Do not describe those frames as Artistly output.
-- Rendered scene IDs: opening `a167d729-697e-4f31-b7fd-82dabe774dae`; market aisle `4d4a4fe2-893c-4fc4-9b19-70bdce00d509`; strap safety `ac23968e-79b6-44a1-aceb-c50ab61f52cb`; checkout `6c782fc5-ccdf-45af-b6f9-2107d286f364`; supervision `b8362f6a-1967-42e5-94e2-c02c67ac0be6`; basket safety `f8c71c0f-0ef8-47d6-be72-6b1629aa8dfd`; CTA `1756f29e-49da-48dc-8024-4a8cc1b5639b`.
+- Rendered scene IDs: opening `a167d729-697e-4f31-b7fd-82dabe774dae`; market aisle `4d4a4fe2-893c-4fc4-9b19-70bdce00d509`; strap safety `ac23968e-79b6-44a1-aceb-c50ab61f52cb`; checkout `6c782fc5-ccdf-45af-b6f9-2107d286f364`; supervision `b8362f6a-1967-42e5-94e2-c02c67ac0be6`; basket safety `f8c71c0f-0ef8-47d6-be72-6b1629aa8dfd`; earlier CTA `1756f29e-49da-48dc-8024-4a8cc1b5639b` (removed from timeline after QC); clean ending `bdb95b03-b7f5-43ea-aa67-2b0fab750b52`.
+- Final ending QC: previewed the corrected last segment at 00:00:54; it shows the mother and child waving in the market, without generated text. Project saved successfully and corrected export submitted; VideoExpress reported it at queue position 2. MP4 is not yet available in My Videos, so completion/render playback QC remains pending.
