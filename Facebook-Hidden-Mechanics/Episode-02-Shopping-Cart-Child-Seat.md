@@ -7,6 +7,12 @@
 **Narrator:** JIMMY LATEST VOICE (CloneVoice)  
 **Project status:** Redesigned cart-seat scene added and final render complete in VideoExpress. The child is clearly seated in the cart’s built-in red seat with the strap fastened, while the main basket stays for groceries. High quality, FullHD MP4, vertical 9:16, 00:56; playback checked at 00:17.
 
+## Facebook Reels upload description
+
+Why does a shopping cart have a child seat and strap? See how the strap helps hold a child in place—and why an adult still needs to stay close and watch. What everyday design should we explain next?
+
+#HiddenMechanics #EverydayDesign #FacebookReels
+
 ## Story idea
 
 A mother is doing her usual grocery chore in a busy market. Her young child rides in the shopping cart’s child seat. The episode explains what the seat and strap are for, then shows the safety limit: a strap helps hold a child in the seat but does not replace an attentive adult.
