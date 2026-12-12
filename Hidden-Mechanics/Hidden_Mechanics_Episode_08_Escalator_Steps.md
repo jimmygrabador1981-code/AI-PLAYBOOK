@@ -1,60 +1,54 @@
 # Hidden Mechanics Episode 08 — Why Escalator Steps Flatten
 
 ## Project status
-- Platform: Facebook Reels for the Hidden Mechanics Page
-- Format: vertical 9:16, under 60 seconds
-- Visual workflow: Artistly for reference and design; CloneVoice with Jimmy Latest Voice; VideoExpress for animation, edit, QC, and export
-- Style: warm, vibrant 2D story animation with bold outlines, soft cel shading, honey-gold light, coral and teal accents
-- Continuity: match the recurring family character reference and lock clothing, faces, and proportions across every scene
-- Publish: manual upload; no public-gallery sharing
+- Facebook Reels pilot closer: vertical 9:16, target 50–55 seconds.
+- Workflow: Artistly concept/reference, CloneVoice Jimmy Latest, VideoExpress animation, assembly, QC, and export.
+- Visual direction for remaining scenes: full-screen 2D stickman doodle storytelling, matching Episode 01. Use separate sequential shots, never a multi-scene storyboard grid.
+- Palette: warm honey-gold, coral red, teal, and deep maroon; high contrast white round heads and thick black outlines.
+- Upload manually; keep public-gallery sharing off.
 
 ## Episode goal
-A natural follow-up to Episode 01 on escalator brushes: explain why the steps become flat at the top and bottom landing.
+Follow Episode 01’s escalator-brush topic with the next visible design detail: why the moving steps become flat at the landing.
 
 ## Narration — simple English
 Ever notice escalator steps flatten just before you step off? That flat landing gives you a level surface to step onto. Each tread is connected to a moving chain. As the steps reach the top, small wheels underneath follow curved tracks. The tracks guide every step around hidden sprockets, turning the staircase into a flat platform. Near the edge, the step grooves meet the teeth of the comb plate, helping riders leave smoothly. Then the steps curve beneath the landing and rise again at the other end. So the steps are still linked and moving; the track simply guides them into a flat shape where people get on and off. And if you watched Episode One, you may remember the brushes at the sides. What other escalator detail have you noticed? Follow Hidden Mechanics for more everyday secrets!
 
-## Story beats and video prompts
+## Storyboard and camera plan
+| Beat | Full-screen visual | Camera and transition | Narration |
+|---|---|---|---|
+| Hook, 0–5s | Warm busy mall. A stickman notices the escalator steps flatten at the top and points from a safe spot. | Low angle, quick push-in to the flat step, whip-pan to curious face. | “Ever notice escalator steps flatten just before you step off?” |
+| Problem, 5–12s | Stickman stands behind the yellow safety line while riders step onto the flat landing. | Medium shot, gentle tilt from safety line to level landing; match cut. | “That flat landing gives you a level surface to step onto.” |
+| Mechanism, 12–24s | Simple cutaway: linked step treads, small rollers and curved tracks. A teal arrow traces the chain around the top sprocket. | Side-on tracking shot; clear, labeled shapes may be added as captions in edit. | “Each tread is connected to a moving chain. As the steps reach the top, small wheels underneath follow curved tracks.” |
+| Solution, 24–38s | Treads level out. Close-up shows the grooved step edge meeting comb-plate teeth; no body parts near machinery. | Macro insert, steady camera; coral highlight follows groove-tooth alignment. | “The tracks guide every step around hidden sprockets, turning the staircase into a flat platform. Near the edge, the step grooves meet the teeth of the comb plate, helping riders leave smoothly.” |
+| Loop, 38–47s | Side cutaway follows steps curving below and rising again at the far end. | Smooth follow-pan returns to the top landing. | “Then the steps curve beneath the landing and rise again at the other end. So the steps are still linked and moving; the track simply guides them into a flat shape where people get on and off.” |
+| CTA, 47–55s | Same stickman notices the familiar side brushes; warm end beat with Hidden Mechanics title. | Match cut to brushes, quick push-in, clean end card. | “And if you watched Episode One, you may remember the brushes at the sides. What other escalator detail have you noticed? Follow Hidden Mechanics for more everyday secrets!” |
 
-| Beat | Visual and camera | Narration |
-|---|---|---|
-| Hook, 0–5s | Low angle close-up: family approaches the escalator; a step visibly flattens as it reaches the landing. Fast push-in, tilt up to the daughter’s curious expression. | “Ever notice escalator steps flatten just before you step off?” |
-| Problem, 5–12s | The daughter points; show the family watching from behind the safety line. Quick cut to a close view of the stairs and level landing. | “That flat landing gives you a level surface to step onto.” |
-| Mechanism, 12–24s | Clean cutaway-style 2D diagram: linked treads and small wheels follow curved tracks around sprockets. Use a simple animated arrow and a moving chain. | “Each tread is connected to a moving chain. As the steps reach the top, small wheels underneath follow curved tracks.” |
-| Solution, 24–38s | Track guides treads into a level platform; close-up of step grooves meeting the comb plate teeth. Keep feet and loose clothing away from machinery. | “The tracks guide every step around hidden sprockets, turning the staircase into a flat platform. Near the edge, the step grooves meet the teeth of the comb plate, helping riders leave smoothly.” |
-| Loop and payoff, 38–49s | Side-view cutaway shows treads curve under the landing and rise again. Camera tracks the looping steps back to the family. | “Then the steps curve beneath the landing and rise again at the other end. So the steps are still linked and moving; the track simply guides them into a flat shape where people get on and off.” |
-| CTA, 49–56s | Return to family, warm light; daughter notices the familiar side brushes. End on a quick friendly push-in and branded end card. | “And if you watched Episode One, you may remember the brushes at the sides. What other escalator detail have you noticed? Follow Hidden Mechanics for more everyday secrets!” |
+## Stickman continuity lock
+- Recurring narrator/curious character: white round head, thick black outline, small black facial features, slim black limbs.
+- Father figure: cream torso, short dark hair mark.
+- Mother figure: teal torso, dark hair bun mark.
+- Daughter: mustard-yellow torso, brown ponytail mark and small yellow bow.
+- Younger boy: teal shirt, short dark hair mark, smaller height.
+- Keep face, head size, line weight, outfit blocks, proportions, and colors consistent across every shot.
+- The stick figures act inside the scene; do not use floating props or unrelated stock images.
+- One full-screen scene at a time. No contact sheets, split screens, or montage grids.
 
-## Character lock
-- Father: short dark hair, cream shirt.
-- Mother: brown hair in a bun, teal jacket.
-- Daughter: brown ponytail with yellow bow, mustard-yellow top.
-- Younger son: short dark hair, teal shirt.
-- Preserve face shapes, hair, outfit colors, age, and height relationships throughout.
-- Use one full-screen scene per shot. Do not combine the storyboard into a contact sheet.
+## Artistly / VideoExpress prompts
+**Artistly opening reference:** Vertical 9:16, warm full-screen 2D doodle stickman cartoon, thick black outlines, simple white circular heads and expressive minimal faces. Show the recurring color-coded stickman family in a busy modern mall beside an escalator; daughter in mustard yellow points at steps flattening at the landing while all stand safely behind the yellow line. Warm honey-gold lighting, coral and teal accents, maroon shadows, clear escalator geometry. No collage, no text, no one touching machinery.
 
-## Generation prompts
-### Artistly reference / opening image
-Vertical 9:16, warm polished 2D story cartoon, bold clean outlines, soft cel shading. The same recurring family: father with short dark hair and cream shirt; mother with brown hair in a bun and teal jacket; daughter with brown ponytail, yellow bow, and mustard-yellow top; younger son with short dark hair and teal shirt. The family stands safely beside an escalator landing in a bright city mall. A step is flattening level with the landing; daughter looks curious and points from a safe distance. Honey-gold light, coral and teal accents, friendly expressive faces. No open panels, no one touching machinery, no text, no collage.
+**Mechanism cutaway:** Vertical 9:16, full-screen 2D stickman explainer drawing of escalator steps connected in a loop. Show small rollers following curved side tracks around a sprocket, then leveling the tread near the top. Simple teal arrows, coral emphasis, dark maroon background, strong contrast and thick black outlines. Accurate step direction, no people near open machinery, no extra panels.
 
-### VideoExpress motion and camera
-- Hook: low-angle push-in on the moving steps, then a short tilt to the curious daughter.
-- Mechanism: clean side-view animated cutaway with a slow tracking camera, moving linked treads, rollers and curved tracks.
-- Comb plate: macro insert, steady camera, clear grooves and teeth, no body parts near the mechanism.
-- Transitions: short match cuts following the step direction; use a quick whip-pan only between the opening and mechanism explanation.
-- Lighting: warm honey-gold ambience, crisp highlights on metal, maintain readable contrast.
-- Music and SFX: light, upbeat percussion kept well below narration; subtle mechanical hum and soft transition whooshes.
+**Animation:** Low-angle push-in for the hook; smooth side tracking on the step loop; slow macro push for comb plate detail; match cuts following tread movement. Keep motion clean and readable, with warm light and no rapid camera shake.
 
-## Accuracy and quality control
-- Explain the visible transition: each tread stays connected to the step chain; guide tracks and rollers carry it around sprockets and level it at the landing.
-- The comb plate teeth mesh with grooves in the step edge at the landing. Avoid claiming this eliminates all risk or all gaps.
-- Keep the family behind the safety boundary and away from moving equipment.
-- Confirm the voice is Jimmy Latest, script is clear basic English, and final runtime is below 60 seconds.
-- Check character consistency, step direction, cutaway continuity, readable captions, and narration/music balance.
-- Inspect the complete render for black gaps, frozen frames, unintended aspect-ratio changes, and scene-to-scene clothing drift.
-- Export 1080×1920 MP4. Upload manually to Facebook Reels.
+## Quality control
+- Ensure the explainer is under 60 seconds and narration is audible above music.
+- Verify step motion, curved-track path, and comb-plate explanation.
+- Keep safety line and riders away from moving parts.
+- Lock stickman faces, outfit colors, head proportions, and thick outline weight.
+- Review every scene full-screen in sequence; check captions, black gaps, frozen frames, wrong orientation, and music balance.
+- Export 1080×1920 MP4; user uploads manually.
 
-## Facebook Reel upload text
-Why do escalator steps flatten before you step off? The answer is hidden in the tracks beneath them. This is a follow-up to our escalator-brushes episode. Follow Hidden Mechanics for more everyday design secrets.
+## Facebook Reels description
+Why do escalator steps flatten before you step off? Follow the step loop to see how rollers and curved tracks guide each tread into a level landing. A stickman-style follow-up to our escalator-brushes episode.
 
 #HiddenMechanics #Escalator #EverydayEngineering #HowItWorks #Reels
