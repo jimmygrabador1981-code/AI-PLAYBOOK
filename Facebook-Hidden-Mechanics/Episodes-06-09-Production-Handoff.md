@@ -39,6 +39,7 @@ This handoff records the current confirmed direction for Episodes 06–09. It do
 **Working title:** “Why elevators have mirrors”  
 **Angle:** A people-focused explanation of a familiar daily experience.  
 **Confirmed visual direction:** 2D stickman animation, consistent with Episode 08.  
+**Script and scene plan:** [Episode 09 — Why Elevators Have Mirrors](Episode-09-Elevator-Mirrors.md).  
 **Continuity/QC:** Redesign the reported blank-screen section. Keep the character and elevator environment active through the final beat; use the ending to complete the people-focused explanation and close the pilot with a clear CTA. No blank final 23 seconds, black frames, or unrelated visuals.
 
 ## Episode completion checklist
