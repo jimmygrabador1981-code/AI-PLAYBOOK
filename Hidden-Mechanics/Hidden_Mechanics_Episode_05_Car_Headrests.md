@@ -42,23 +42,24 @@ Use direct cuts or short dissolves between story beats. Keep each shot full-scre
 
 ## Production record
 
-- **CloneVoice:** JIMMY LATEST VOICE narration is complete; CloneVoice shows **00:59**.
+- **CloneVoice:** JIMMY LATEST VOICE narration is complete; the final voiceover is 00:59. The user manually uploaded the audio into VideoExpress.
 - **VideoExpress project:** Saved as **Hidden Mechanics Episode 05 — Car Headrests** in vertical 9:16.
 - **Timeline:** Five separate scenes are assembled in story order. The CloneVoice narration is on track 2 aligned at 0:00.
 - **First export:** A 1080 × 1920 high-quality MP4 named **Hidden Mechanics Episode 05 — Car Headrests** appears in My Videos. The player reports **00:58**.
-- **QC finding:** The preview confirms the opening and travel footage, but playback also showed blank-looking frames in the middle/later portion. Treat this export as a draft until that is resolved and checked.
-- **QC rerender:** A fresh export named **Hidden Mechanics Episode 05 — Car Headrests QC Rerender** was queued in VideoExpress after saving the project. Its completion and playback check are pending.
+- **QC finding:** Playback showed blank-looking frames in the middle/later portion. Treat the existing exports as drafts until the gap is resolved and a full playback check passes.
+- **QC rerender:** A fresh export named **Hidden Mechanics Episode 05 — Car Headrests QC Rerender** was created, but it also showed blank-looking frames in the middle/later portion.
+- **Replacement travel scene:** Generated a safer alternative with the children seated upright and buckled in separate fitted child seats. VideoExpress accepted the generation job; at the latest check it was still processing (14%). It has not yet been added to the timeline.
 - **Captions:** Not yet added; the caption control opened the separate VidSubtitle login page.
 - **Artistly:** Artistly was at its login page in this session, so Artistly image generation was not verified. The assembled scenes were generated in VideoExpress.
 - **Publish status:** Not uploaded to Facebook or YouTube.
 
 ## Remaining finish steps
 
-1. Wait for the QC rerender to appear in My Videos and confirm it plays from start to finish without blank frames.
-2. If blank frames remain, replace the affected video clips or shorten the picture sequence to match the generated clip durations, then export again.
-3. Add readable captions and confirm the head-restraint/seat-belt safety detail stays clear on a phone screen.
-4. Review voiceover level and scene transitions, then record the final measured duration and QC result here.
-5. Download the approved 1080 × 1920 MP4 before publishing manually.
+1. Let the safer replacement travel clip finish rendering and add it to the project timeline in place of the unsafe leaning/hugging shot.
+2. Inspect timeline coverage against the full voiceover. Resolve the black gap by extending or replacing affected video clips; ensure picture reaches the end of the narration.
+3. Save and export again. Play the full export from start to finish and confirm no blank frames or audio dropouts.
+4. Add readable captions and confirm the head-restraint and child-seat safety detail stays clear on a phone screen.
+5. Record the approved final file name and measured runtime here, then download the approved 1080 × 1920 MP4 for manual publishing.
 
 ## FB Reels caption
 
