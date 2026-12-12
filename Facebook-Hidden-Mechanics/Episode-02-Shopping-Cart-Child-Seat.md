@@ -2,10 +2,10 @@
 ## Why Shopping Carts Have a Child Seat and Strap
 
 **Platform:** Facebook Reels  
-**Format:** 9:16 vertical, target 55 seconds  
+**Format:** 9:16 vertical, 56 seconds (under one minute)  
 **Visual direction:** Warm, saturated 2D story cartoon; brick red, maroon, amber and teal; expressive, consistent mother and child; busy neighborhood market on a crowded shopping day. The style follows the user’s supplied viral-story references while keeping original characters and scenes.  
 **Narrator:** JIMMY LATEST VOICE (CloneVoice)  
-**Project status:** Corrected final render complete and playback-checked in VideoExpress. The stray generated “CTA” label in the ending was removed and replaced with a clean mother-and-child wave. High quality, FullHD MP4, vertical 9:16, 00:55.
+**Project status:** Redesigned cart-seat scene added and final render complete in VideoExpress. The child is clearly seated in the cart’s built-in red seat with the strap fastened, while the main basket stays for groceries. High quality, FullHD MP4, vertical 9:16, 00:56; playback checked at 00:17.
 
 ## Story idea
 
@@ -15,9 +15,9 @@ A mother is doing her usual grocery chore in a busy market. Her young child ride
 
 > Why does this shopping cart have a little seat and a strap? On a busy market day, Mom pushes her cart past shoppers and food stalls. Her child sits in the small seat. The strap helps hold the child in place while the cart moves. It can lower the chance of slipping or climbing out. But it cannot keep a child safe by itself. Mom must stay close and watch. The seat is for a child who can sit upright. Check the cart’s safety label and follow it. Keep bags inside the basket, away from the wheels. Never put a child in the main basket. At checkout, Mom lifts her child out before unloading groceries. The strap helps, but a watching adult matters most. What everyday design should we explain next? Tell us below.
 
-The voice render was created in CloneVoice with JIMMY LATEST VOICE. Audio ID: `01a268ba-189c-7302-892f-aba1dd73a343`. Status showed completed; CloneVoice listed the duration as 00:56. Trim/fit to the 55-second picture edit after importing.
+The voice render was created in CloneVoice with JIMMY LATEST VOICE. Audio ID: `01a268ba-189c-7302-892f-aba1dd73a343`. CloneVoice listed it at 00:56; the revised picture edit now runs 00:56.
 
-## Scene plan (55 sec)
+## Scene plan (56 sec)
 
 | Time | Story beat | Picture and camera | On-screen words |
 |---|---|---|---|
@@ -50,11 +50,11 @@ Source checked: [U.S. Consumer Product Safety Commission — Children in Shoppin
 - CloneVoice: generated narration with JIMMY LATEST VOICE; 56 seconds.
 - Storyboard: six-panel visual reference generated for the mother, child, cart and market scenes.
 - Artistly: its signed-in creation workspace was not available in this session; do not label the generated storyboard as an Artistly asset.
-- VideoExpress: project saved as **Hidden Mechanics Episode 02 — Shopping Cart Child Seat**. The 9:16 timeline contains seven generated clips in order: opening hook (10s), market aisle (6s), strap close-up (6s), checkout lift-out (6s), adult supervision (10s), no child in basket (10s), and CTA end card (7s). The 56s CloneVoice narration was imported through the CloneVoice integration and placed at timeline start. Timeline visuals and narration are assembled; rendered MP4 is still pending queue completion.
-- Export settings selected: FullHD, High quality, MP4. Export completed in VideoExpress My Videos as **Hidden Mechanics Episode 02 — Shopping Cart Child Seat**. Playback shows 00:55; checked the final scene at 00:51 and confirmed the clean mother-and-child market ending.
-- Visual QC: warm maroon/amber market with teal and orange accents; same mother/child/cart reference applied across generated scenes; no empty timeline gaps observed. Final runtime should be checked against the approximately 55s target.
+- VideoExpress: project saved as **Hidden Mechanics Episode 02 — Shopping Cart Child Seat**. The final 9:16 timeline has seven clips: opening hook (10s), market aisle (6s), redesigned cart-seat shot (7s), checkout lift-out (6s), adult supervision (10s), no child in basket (10s), and clean mother-and-child ending (7s). The 56s CloneVoice narration remains at timeline start.
+- Export settings: FullHD, High quality, MP4. The revised render is complete in VideoExpress My Videos as **Hidden Mechanics Episode 02 — Shopping Cart Child Seat** (output ID `848199`). Playback reads 00:56. Checked the revised cart shot at 00:17: the child is seated in the built-in cart seat, the mother is beside the handle, and the grocery basket is visible.
+- Visual QC: warm market colors with teal and orange accents; mother/child/cart are consistent enough across shots; no blank timeline gaps observed. Revised scene is visibly integrated into the timeline and the output stays under one minute.
 - No Frameo.
-- Final QC: check runtime under one minute, voice ending, child and mother consistency, strap shown on the child in the seat, busy market continuity, captions in safe areas, no misleading safety claim, no black gaps, and clean mobile playback.
+- Final QC: revised output is 00:56, vertical 9:16; revised scene playback checked at 00:17. It depicts the child in the built-in seat with the strap fastened, not in the main basket, consistent with the safety narration.
 
 
 ## Production run notes
