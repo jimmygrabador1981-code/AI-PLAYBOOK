@@ -44,22 +44,22 @@ Use direct cuts or short dissolves between story beats. Keep each shot full-scre
 
 - **CloneVoice:** JIMMY LATEST VOICE narration is complete; the final voiceover is 00:59. The user manually uploaded the audio into VideoExpress.
 - **VideoExpress project:** Saved as **Hidden Mechanics Episode 05 — Car Headrests** in vertical 9:16.
-- **Timeline:** Five separate scenes are assembled in story order. The CloneVoice narration is on track 2 aligned at 0:00.
+- **Timeline:** Ten separate video clips now run sequentially on track 1, including the new safe travel clip and relevant headrest/safety footage. The CloneVoice narration remains on track 2 aligned at 0:00. The video track now reaches nearly the full narration duration, correcting the previous large uncovered section.
 - **First export:** A 1080 × 1920 high-quality MP4 named **Hidden Mechanics Episode 05 — Car Headrests** appears in My Videos. The player reports **00:58**.
 - **QC finding:** Playback showed blank-looking frames in the middle/later portion. Treat the existing exports as drafts until the gap is resolved and a full playback check passes.
-- **QC rerender:** A fresh export named **Hidden Mechanics Episode 05 — Car Headrests QC Rerender** was created, but it also showed blank-looking frames in the middle/later portion.
-- **Replacement travel scene:** Generated a safer alternative with the children seated upright and buckled in separate fitted child seats. VideoExpress accepted the generation job; at the latest check it was still processing (14%). It has not yet been added to the timeline.
+- **QC rerender:** The prior export named **Hidden Mechanics Episode 05 — Car Headrests QC Rerender** still showed blank-looking frames in the middle/later portion.
+- **Replacement travel scene:** Generated a safer alternative with the children seated upright and buckled in separate fitted child seats, then added it to the timeline.
 - **Captions:** Not yet added; the caption control opened the separate VidSubtitle login page.
 - **Artistly:** Artistly was at its login page in this session, so Artistly image generation was not verified. The assembled scenes were generated in VideoExpress.
+- **Latest export:** A fresh high-quality FullHD MP4 named **Hidden Mechanics Episode 05 — Car Headrests Final QC** was submitted to VideoExpress, which confirmed it was number 1 in the render queue. It had not appeared in My Videos at the latest check, so playback QC and download are still pending.
 - **Publish status:** Not uploaded to Facebook or YouTube.
 
 ## Remaining finish steps
 
-1. Let the safer replacement travel clip finish rendering and add it to the project timeline in place of the unsafe leaning/hugging shot.
-2. Inspect timeline coverage against the full voiceover. Resolve the black gap by extending or replacing affected video clips; ensure picture reaches the end of the narration.
-3. Save and export again. Play the full export from start to finish and confirm no blank frames or audio dropouts.
-4. Add readable captions and confirm the head-restraint and child-seat safety detail stays clear on a phone screen.
-5. Record the approved final file name and measured runtime here, then download the approved 1080 × 1920 MP4 for manual publishing.
+1. Wait for **Hidden Mechanics Episode 05 — Car Headrests Final QC** to appear in My Videos.
+2. Play the new export from start to finish and confirm no black gaps, cut-off narration, or audio dropouts; check that the final 2–3 seconds have picture coverage.
+3. Add readable captions and confirm the head-restraint and child-seat safety detail stays clear on a phone screen.
+4. Record the measured runtime and QC result here, then download the approved 1080 × 1920 MP4 for manual publishing.
 
 ## FB Reels caption
 
