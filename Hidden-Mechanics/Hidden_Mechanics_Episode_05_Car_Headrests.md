@@ -42,22 +42,23 @@ Use direct cuts or short dissolves between story beats. Keep each shot full-scre
 
 ## Production record
 
-- **CloneVoice:** Final narration generated with JIMMY LATEST VOICE; duration shown in CloneVoice: **00:59**.
-- **VideoExpress project:** Saved as **Hidden Mechanics Episode 05 — Car Headrests**.
-- **Canvas:** Vertical 9:16.
-- **Timeline:** Five separate generated full-screen scenes assembled in story order; timeline length is approximately one minute.
-- **Narration transfer:** The final CloneVoice audio is present in CloneVoice, but is not yet on the VideoExpress timeline. The linked “My CloneVoice.ai Audio” folder did not show the new Episode 05 asset during this session. Do not treat the current timeline as a final narrated render.
-- **Artistly:** The Artistly browser tab was at its login page, so Artistly generation could not be verified in this session. The VideoExpress AI generator was used for the assembled shots.
-- **Export / QC:** Final export and playback QC remain pending until the narration is imported. Before publishing, check the opening hook in the first two seconds, verify the restraint placement and child-seat belts, confirm subtitle legibility, balance narration over any ambience, and ensure the CTA remains visible long enough to read.
+- **CloneVoice:** JIMMY LATEST VOICE narration is complete; CloneVoice shows **00:59**.
+- **VideoExpress project:** Saved as **Hidden Mechanics Episode 05 — Car Headrests** in vertical 9:16.
+- **Timeline:** Five separate scenes are assembled in story order. The CloneVoice narration is on track 2 aligned at 0:00.
+- **First export:** A 1080 × 1920 high-quality MP4 named **Hidden Mechanics Episode 05 — Car Headrests** appears in My Videos. The player reports **00:58**.
+- **QC finding:** The preview confirms the opening and travel footage, but playback also showed blank-looking frames in the middle/later portion. Treat this export as a draft until that is resolved and checked.
+- **QC rerender:** A fresh export named **Hidden Mechanics Episode 05 — Car Headrests QC Rerender** was queued in VideoExpress after saving the project. Its completion and playback check are pending.
+- **Captions:** Not yet added; the caption control opened the separate VidSubtitle login page.
+- **Artistly:** Artistly was at its login page in this session, so Artistly image generation was not verified. The assembled scenes were generated in VideoExpress.
+- **Publish status:** Not uploaded to Facebook or YouTube.
 
-## Next production steps
+## Remaining finish steps
 
-1. Import the 59-second CloneVoice narration into the VideoExpress project.
-2. Align the voiceover to the five scenes; trim scene durations to match spoken beats and keep the total near 55–59 seconds.
-3. Add captions and restrained background music/road ambience below the narration.
-4. Review the complete edit for factual clarity, character continuity, crop-safe framing, transitions, and any blank or frozen frames.
-5. Export a 1080 × 1920 MP4 and play it back from start to finish.
-6. Replace this production record’s pending status with the export filename, measured duration, and QC result.
+1. Wait for the QC rerender to appear in My Videos and confirm it plays from start to finish without blank frames.
+2. If blank frames remain, replace the affected video clips or shorten the picture sequence to match the generated clip durations, then export again.
+3. Add readable captions and confirm the head-restraint/seat-belt safety detail stays clear on a phone screen.
+4. Review voiceover level and scene transitions, then record the final measured duration and QC result here.
+5. Download the approved 1080 × 1920 MP4 before publishing manually.
 
 ## FB Reels caption
 
