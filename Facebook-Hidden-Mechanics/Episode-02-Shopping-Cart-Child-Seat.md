@@ -5,7 +5,7 @@
 **Format:** 9:16 vertical, target 55 seconds  
 **Visual direction:** Warm, saturated 2D story cartoon; brick red, maroon, amber and teal; expressive, consistent mother and child; busy neighborhood market on a crowded shopping day. The style follows the user’s supplied viral-story references while keeping original characters and scenes.  
 **Narrator:** JIMMY LATEST VOICE (CloneVoice)  
-**Project status:** Narration generated and storyboard art generated. VideoExpress assembly/export remains to be completed.
+**Project status:** Episode assembled in VideoExpress. Seven vertical motion clips and the imported CloneVoice narration are arranged in the timeline; FullHD MP4 export has been submitted and is queued.
 
 ## Story idea
 
@@ -50,6 +50,14 @@ Source checked: [U.S. Consumer Product Safety Commission — Children in Shoppin
 - CloneVoice: generated narration with JIMMY LATEST VOICE; 56 seconds.
 - Storyboard: six-panel visual reference generated for the mother, child, cart and market scenes.
 - Artistly: its signed-in creation workspace was not available in this session; do not label the generated storyboard as an Artistly asset.
-- VideoExpress: start a separate 9:16 project for Episode 02. Use the storyboard as the scene reference, create or import six scene clips, add captions and motion, then align the CloneVoice audio.
+- VideoExpress: project saved as **Hidden Mechanics Episode 02 — Shopping Cart Child Seat**. The 9:16 timeline contains seven generated clips in order: opening hook (10s), market aisle (6s), strap close-up (6s), checkout lift-out (6s), adult supervision (10s), no child in basket (10s), and CTA end card (7s). The 56s CloneVoice narration was imported through the CloneVoice integration and placed at timeline start. Timeline visuals and narration are assembled; rendered MP4 is still pending queue completion.
+- Export settings selected: FullHD, High quality, MP4. Export request is queued in VideoExpress. Confirm final duration and watch the exported file before publishing.
+- Visual QC: warm maroon/amber market with teal and orange accents; same mother/child/cart reference applied across generated scenes; no empty timeline gaps observed. Final runtime should be checked against the approximately 55s target.
 - No Frameo.
 - Final QC: check runtime under one minute, voice ending, child and mother consistency, strap shown on the child in the seat, busy market continuity, captions in safe areas, no misleading safety claim, no black gaps, and clean mobile playback.
+
+
+## Production run notes
+
+- The user requested Artistly, CloneVoice and VideoExpress, with no Frameo. CloneVoice and VideoExpress were used. Artistly’s usable signed-in creation workspace was not available; scene art was generated within VideoExpress using the saved character reference. Do not describe those frames as Artistly output.
+- Rendered scene IDs: opening `a167d729-697e-4f31-b7fd-82dabe774dae`; market aisle `4d4a4fe2-893c-4fc4-9b19-70bdce00d509`; strap safety `ac23968e-79b6-44a1-aceb-c50ab61f52cb`; checkout `6c782fc5-ccdf-45af-b6f9-2107d286f364`; supervision `b8362f6a-1967-42e5-94e2-c02c67ac0be6`; basket safety `f8c71c0f-0ef8-47d6-be72-6b1629aa8dfd`; CTA `1756f29e-49da-48dc-8024-4a8cc1b5639b`.
