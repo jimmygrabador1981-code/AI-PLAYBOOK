@@ -6,7 +6,7 @@
 **Story style:** Sequential 2D doodle cartoon, one shot at a time. Match Episode 01’s quick stickman pacing and bold black outlines with Episode 02’s saturated maroon, amber, teal, orange, and blue palette. Never show a contact sheet or multi-panel grid as the video frame.  
 **Narrator:** JIMMY LATEST VOICE (CloneVoice)  
 **Frameo:** Not used  
-**Project status (2026-12-12):** Finished and QC’d. Final master is 00:53.08, vertical 1080×1920 (9:16), H.264 video with AAC narration. Seven separate VideoExpress story clips are assembled in order with the completed CloneVoice narration. The 3×3 image is reference art only and does not appear in the video.
+**Project status (2026-12-12):** Final master rendered and QC’d at 00:53.08, vertical 1080×1920 (9:16), H.264 video with AAC narration. Seven separate VideoExpress story clips are assembled in order with the completed CloneVoice narration. The master is saved separately; it is not listed in VideoExpress My Videos because it was assembled and rendered outside the VideoExpress timeline. The 3×3 image is reference art only and does not appear in the video.
 
 ## Short Facebook Reels description
 
@@ -65,6 +65,7 @@ Sources:
 - VideoExpress: generated seven independent 1080×1920 vertical animated clips for the passenger hook, airplane climb, pane reveal, airflow path, pressure load, inner-pane backup, and closing spot-the-hole CTA.
 - Artistly was not used for a production asset in this run. The reference contact sheet was generated separately; do not attribute it to Artistly.
 - Final assembly: the seven VideoExpress clips were downloaded from My AI Videos and combined with the CloneVoice MP3 in a local FFmpeg pass. Added one yellow, black-outlined caption per beat and used no BGM. This final MP4 is a rendered master; the edit is not saved as a native VideoExpress timeline project.
+- VideoExpress My Videos: checked after rendering; Episode 03 is not present there. My Videos lists exports made by VideoExpress, and the current Import Media panel offered integrations/recorders but no direct MP4 import to My Videos. Creating a native VideoExpress export requires placing media on the editor timeline and exporting from that project.
 
 ## Final render and QC
 
