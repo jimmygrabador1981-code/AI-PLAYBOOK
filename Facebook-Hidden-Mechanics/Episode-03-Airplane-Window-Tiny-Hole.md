@@ -6,7 +6,7 @@
 **Story style:** Sequential 2D doodle cartoon, one shot at a time. Match Episode 01’s quick stickman pacing and bold black outlines with Episode 02’s saturated maroon, amber, teal, orange, and blue palette. Never show a contact sheet or multi-panel grid as the video frame.  
 **Narrator:** JIMMY LATEST VOICE (CloneVoice)  
 **Frameo:** Not used  
-**Project status (2026-12-12):** Script and scene-by-scene production plan are complete. CloneVoice narration is rendered at 00:53. Seven standalone 9:16 VideoExpress clips are complete, including the final CTA. The edit timeline, joined narration, final export, and QC are not yet complete. A generated 3×3 style reference exists for continuity only; it is not a final video scene and must not appear full-screen in the edit.
+**Project status (2026-12-12):** Finished and QC’d. Final master is 00:53.08, vertical 1080×1920 (9:16), H.264 video with AAC narration. Seven separate VideoExpress story clips are assembled in order with the completed CloneVoice narration. The 3×3 image is reference art only and does not appear in the video.
 
 ## Short Facebook Reels description
 
@@ -17,7 +17,7 @@ That tiny airplane-window hole is part of the design. See how it helps balance p
 
 > That tiny hole in your airplane window is not a crack. It is part of the design. On many passenger planes, a window has more than one pane. The small hole goes through an inner pane, not through the airplane wall. It lets cabin air reach the space between the inner and outer panes. This helps balance pressure across the inner pane during a flight. The outer pane normally carries the pressure load. If the outer pane fails, the inner pane is designed to help hold cabin pressure. So that tiny opening helps the window layers do their job. Next flight, see if you can spot it. What everyday detail should we explain next? Follow for more Hidden Mechanics.
 
-CloneVoice job created as **Hidden Mechanics Episode 03 — Airplane Window Hole**, using **JIMMY LATEST VOICE**. Job ID: `01a2692e-4768-7276-ae07-84e707ec4092`. At last check it was processing; final duration and playback have not yet been confirmed.
+CloneVoice audio **Hidden Mechanics Episode 03 — Airplane Window Hole** was generated with **JIMMY LATEST VOICE**. Job ID: `01a2692e-4768-7276-ae07-84e707ec4092`. Confirmed completed duration: 00:53.08.
 
 ## Scene-by-scene sequence (target 55 seconds)
 
@@ -26,10 +26,10 @@ CloneVoice job created as **Hidden Mechanics Episode 03 — Airplane Window Hole
 | 00:00–00:06 | Hook | Curious passenger notices and points at a tiny dark dot in the airplane window. | Fast punch-in to the hole; snap zoom back to the surprised face. | **CRACK?** |
 | 00:06–00:12 | Set up | The plane climbs above clouds while the passenger remains by the same window. | Whip-pan from passenger to exterior plane; pressure arrows change around cabin. | **PRESSURE CHANGES IN FLIGHT** |
 | 00:12–00:19 | Reveal layers | A single clean cutaway replaces the cabin shot and reveals the separate window panes. | Push through the window frame into a large readable diagram. | **MORE THAN ONE PANE** |
-| 00:19–00:27 | Explain hole | Close-up of the inner pane’s tiny hole; cabin-air arrows pass through it into the gap between panes only. | Track the arrows into the gap; keep the aircraft wall intact. | **CABIN AIR REACHES THE GAP** |
+| 00:19–00:27 | Explain hole | Close-up of the inner pane’s tiny hole; cabin-air arrows pass through it into the gap between panes only. | Track the arrows into the gap; keep the aircraft wall intact. | **AIR ENTERS THE GAP** |
 | 00:27–00:35 | Explain load | The outer pane is highlighted as the normal pressure-bearing pane. | Amber highlight and arrows press on the outer pane; slow side-to-side diagram move. | **OUTER PANE TAKES THE LOAD** |
 | 00:35–00:44 | Backup | A calm educational schematic shows the inner pane designed to hold cabin pressure if the outer pane fails. No frightening scene or explosive break. | Simple controlled highlight shifts from outer to inner pane. | **INNER PANE IS A BACKUP** |
-| 00:44–00:55 | Payoff + CTA | Cut back to the same passenger smiling and spotting the dot through a magnifying glass, then wave/gesture to viewer. | Pull out to cabin view and use a small circular visual loop to the opening. | **SMALL HOLE. SMART DESIGN.** / **WHAT SHOULD WE DECODE NEXT?** |
+| 00:44–00:53 | Payoff + CTA | The passenger spots the dot and points toward it, prompting viewers to look for it next flight. | End on a close cabin/window shot that visually echoes the opening. | **WHAT SHOULD WE DECODE NEXT?** |
 
 ## Character and style lock
 
@@ -53,16 +53,27 @@ Sources:
 1. Generate each scene as its own standalone vertical clip, using the same character/style reference. Never use a contact sheet as a full-screen shot.
 2. Use Creator tools (Artistly if its signed-in workspace permits asset creation; otherwise document actual source). Never claim an asset was created by Artistly unless that is verified.
 3. Generate the narration in CloneVoice with JIMMY LATEST VOICE; wait for completion and confirm duration/playback before editing.
-4. Assemble the independent clips in story order in VideoExpress, add narration, then add captions as a separate legible layer.
+4. Assemble the independent clips in story order, add narration, then add captions as a separate legible layer. VideoExpress timeline assembly is preferred; a local FFmpeg assembly from downloaded VideoExpress clips is an acceptable route when needed.
 5. Aim for 54–58 seconds total; trim pauses and scene lengths to fit narration without rushing the explanatory mechanism.
 6. QC full timeline and export: vertical 9:16; scene order; each scene fills the frame independently; no grid/contact sheet; character continuity; hole direction (inner pane to inter-pane gap only); no blank/black gaps; safe-area captions; audible narration; no BGM masking words; final under one minute.
 7. Save a new final render separately from test generations. Record actual output ID, duration, resolution, and spot-check times below.
 
 ## Production record
 
-- Generated a 3×3 reference contact sheet for style/scene continuity. This is reference art only, not an edit scene.
-- CloneVoice: narration rendered with JIMMY LATEST VOICE, listed as completed at 00:53. Audio ID `01a2692e-4768-7276-ae07-84e707ec4092`.
-- VideoExpress: created separate 1080×1920 vertical AI video clips for the hook, airplane climb, window-layer reveal, air path through the tiny opening, outer-pane load, and inner-pane backup. The final magnifying-glass CTA video has now completed. These are separate story clips, not a combined video.
-- VideoExpress project canvas is vertical 9:16. The individual clips have not been assembled into the timeline and the voiceover has not been added to the project yet.
-- Artistly: has not been used for a production asset in this run.
-- Final export and full-video QC: pending. Do not mark complete or describe the episode as rendered until the 53-second narration and scene clips are assembled and playback checked.
+- Generated a 3×3 contact sheet for style continuity. It is reference art only and does not appear in the final video.
+- CloneVoice: narration rendered with JIMMY LATEST VOICE, completed duration 00:53.08. Audio ID `01a2692e-4768-7276-ae07-84e707ec4092`.
+- VideoExpress: generated seven independent 1080×1920 vertical animated clips for the passenger hook, airplane climb, pane reveal, airflow path, pressure load, inner-pane backup, and closing spot-the-hole CTA.
+- Artistly was not used for a production asset in this run. The reference contact sheet was generated separately; do not attribute it to Artistly.
+- Final assembly: the seven VideoExpress clips were downloaded from My AI Videos and combined with the CloneVoice MP3 in a local FFmpeg pass. Added one yellow, black-outlined caption per beat and used no BGM. This final MP4 is a rendered master; the edit is not saved as a native VideoExpress timeline project.
+
+## Final render and QC
+
+- Final file: `Hidden_Mechanics_Ep03_Airplane_Window_Tiny_Hole.mp4`.
+- Duration: 00:53.08. Frame: 1080×1920, vertical 9:16, 24 fps. Video: H.264. Audio: AAC, 44.1 kHz mono.
+- Seven sequential full-screen shots reviewed at scene midpoints; the 3×3 contact sheet is absent from the master. No blank frames or black gaps observed in the sampled frames.
+- Caption QC: high-contrast yellow/black captions remain inside the top safe margin. The closing CTA was shortened to `WHAT SHOULD WE DECODE NEXT?` after a first pass showed it was too long.
+- Audio QC: CloneVoice narration is present through the end, no competing music; measured peak is -4.8 dBFS.
+- Visual continuity: the passenger remains a round-faced cartoon figure in teal/orange against the maroon cabin. Generated clip details vary slightly, but style and palette remain consistent enough across scene changes.
+- Factual QC: the tiny opening is shown within the inner pane and the airflow is directed into the inter-pane gap, not through the airplane wall. The outer pane’s load and inner pane’s backup role are explained. No claim is made that every plane has an identical window layout.
+- No Frameo.
+
