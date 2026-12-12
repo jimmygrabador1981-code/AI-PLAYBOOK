@@ -6,7 +6,7 @@
 **Story style:** Sequential 2D doodle cartoon, one shot at a time. Match Episode 01’s quick stickman pacing and bold black outlines with Episode 02’s saturated maroon, amber, teal, orange, and blue palette. Never show a contact sheet or multi-panel grid as the video frame.  
 **Narrator:** JIMMY LATEST VOICE (CloneVoice)  
 **Frameo:** Not used  
-**Project status:** Script and scene-by-scene production plan are complete. CloneVoice job submitted and processing. A generated 3×3 style reference exists for continuity only; it is not a final video scene and must not appear full-screen in the edit. VideoExpress timeline/render remains to be completed and QC’d.
+**Project status (2026-12-12):** Script and scene-by-scene production plan are complete. CloneVoice narration is rendered at 00:53. Six standalone 9:16 VideoExpress clips are complete; the final CTA clip is still processing. The edit timeline, joined narration, final export, and QC are not yet complete. A generated 3×3 style reference exists for continuity only; it is not a final video scene and must not appear full-screen in the edit.
 
 ## Short Facebook Reels description
 
@@ -61,7 +61,8 @@ Sources:
 ## Production record
 
 - Generated a 3×3 reference contact sheet for style/scene continuity. This is reference art only, not an edit scene.
-- CloneVoice: job submitted with the selected cloned series voice. Status was processing at last check.
-- VideoExpress: new vertical 9:16 project opened. Separate clips, assembly, and final render are not yet confirmed.
+- CloneVoice: narration rendered with JIMMY LATEST VOICE, listed as completed at 00:53. Audio ID `01a2692e-4768-7276-ae07-84e707ec4092`.
+- VideoExpress: created separate 1080×1920 vertical AI video clips for the hook, airplane climb, window-layer reveal, air path through the tiny opening, outer-pane load, and inner-pane backup. The final magnifying-glass CTA video was still at 20% during the last check. These are separate story clips, not a combined video.
+- VideoExpress project canvas is vertical 9:16. The individual clips have not been assembled into the timeline and the voiceover has not been added to the project yet.
 - Artistly: has not been used for a production asset in this run.
-- Final video/QC: pending. Do not mark complete or describe as rendered until verified.
+- Final export and full-video QC: pending. Do not mark complete or describe the episode as rendered until the 53-second narration and scene clips are assembled and playback checked.
