@@ -124,3 +124,15 @@ Hashtags — #HiddenMechanics #MiniatureWorld #AlamMoBa #PinoyReels #Paliwanag #
 Cover — BAKIT MAY BILOG NA KABLE?
 
 Publishing remains manual.
+
+
+## Episode 03 — Bakit May Nakalaylay na Hawakan sa Jeep?
+
+- Setting — Busy Filipino jeepney terminal in warm morning light, with workers, student, vendor and street animals.
+- Voice — Paolo Navarro, Tagalog, one continuous narration.
+- Visuals — Original low-poly miniature. Show a modern jeepney interior, a securely held strap, and standing passengers only where permitted.
+- Explanation — Inertia makes the body tend to maintain its prior motion as the jeep accelerates or brakes. The strap provides support for balance.
+- Motion — Generate image-to-video clips for the terminal, interior and strap close-up. Add animated keyword labels and directional arrows showing relative body motion during acceleration and braking. The arrows are a simplified schematic.
+- Editing — Four VideoExpress clips were assembled locally with cropped interior shots for the two examples. Generated clip audio was excluded. Text and arrows were added during the final edit.
+- QC — Final master `Hidden_Mechanics_EP03.mp4` runs 38 seconds at 1080 × 1920. Full-file black detection found no black intervals at the tested threshold. Audio measured -20.2 dB mean and -2.7 dB peak.
+- Handoff — Save the MP4, cover and Facebook caption package. Publishing remains manual.
