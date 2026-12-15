@@ -136,3 +136,15 @@ Publishing remains manual.
 - Editing — Four VideoExpress clips were assembled locally with cropped interior shots for the two examples. Generated clip audio was excluded. Text and arrows were added during the final edit.
 - QC — Final master `Hidden_Mechanics_EP03.mp4` runs 38 seconds at 1080 × 1920. Full-file black detection found no black intervals at the tested threshold. Audio measured -20.2 dB mean and -2.7 dB peak.
 - Handoff — Save the MP4, cover and Facebook caption package. Publishing remains manual.
+
+
+## Episode 03 — Final animated hand repair
+
+- The standing passenger with the red bag had a stray hand behind his head. The first repair used camera movement on a still image, which left the character motionless.
+- Remove the stray hand from the source artwork. Crop the corrected image to 9:16 without baked-in text, then use VideoExpress Image to Video.
+- Generate separate shots for natural passenger sway, acceleration and braking. Keep the passenger's own hands anatomically consistent and prohibit extra limbs in the motion prompt.
+- Inspect frames throughout each generated clip for stray hands, face drift and bag deformation. The three replacement clips were retimed to 5, 6 and 6 seconds and assembled with the remaining shots.
+- Preserve the single Paolo Navarro Tagalog narration, animated labels and directional arrows. Exclude generated clip audio.
+- Use `Hidden_Mechanics_EP03_Animated.mp4` as the final master. It is 38 seconds at 1080 × 1920. The full-file black-frame scan found no black intervals at the tested threshold. Audio measured -20.2 dB mean and -2.7 dB peak.
+- Visually verify character movement in the exported video. A zoom or pan on a still image is only a temporary fallback and must be disclosed as such.
+- Facebook publishing remains manual.
