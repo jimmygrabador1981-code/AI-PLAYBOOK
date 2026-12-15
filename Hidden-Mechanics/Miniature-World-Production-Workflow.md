@@ -55,3 +55,34 @@ Hashtags: #HiddenMechanics #MiniatureWorld #BarangayScience #Paliwanag #PinoyRee
 
 ## Next episode
 Reuse the visual guide and production sequence. Change the topic, setting details and shot plan while keeping the same visual identity.
+
+
+## Episode 01 — Final repair and Facebook handoff
+
+- The VideoExpress export contained a black section from approximately 30.24–36.28 seconds. The closing source clip returned a 404 when opened.
+- The repaired master is `Hidden_Mechanics_EP01_REPAIRED_30-36s.mp4`. It runs 36.34 seconds at 1080 × 1920 with the single Tagalog narration track.
+- The closing section uses a gentle camera zoom on the original Artistly scene 07. Pedestrians in that section are part of the illustration; they do not walk independently.
+- The repaired export passed a full-file black-frame scan. The final 6.3 seconds also passed a per-frame luminance check. Use the repaired master for Facebook.
+- Keep the original export for reference. If a fully animated ending is desired, regenerate scene 07 with Image to Video and verify the source plays before replacing the repair.
+
+### Facebook copy
+
+**Title** — Bakit Ang Gulo ng mga Kable sa Poste? ⚡
+
+**Caption** — Napansin mo ba ang mga kable sa poste malapit sa palengke? Bakit parang isang malaking buhol? 🤔
+
+Alamin kung paano nadaragdagan ang mga linya ng kuryente at internet sa ating barangay!
+
+Anong pang-araw-araw na bagay ang gusto mong ipaliwanag namin sa susunod? 👇
+
+**Hashtags** — #HiddenMechanics #MiniatureWorld #AlamMoBa #PinoyReels #Paliwanag #ScienceTok
+
+**Cover text** — BAKIT ANG DAMING KABLE? ⚡
+
+## Export checks for future episodes
+
+1. Open each generated clip and confirm it plays through its end before assembly.
+2. Export, then inspect the actual MP4 from start to finish, especially the last 10 seconds.
+3. Run a black-frame scan on the exported file using FFmpeg, for example `ffmpeg -i final.mp4 -vf "blackdetect=d=0.04:pix_th=0.10" -an -f null -`.
+4. Verify duration, dimensions and audio with ffprobe. Check the narration ends cleanly and there are no unintended gaps.
+5. If a source clip is unavailable, use a gentle camera move on the matching original illustration as a temporary repair. Scan and visually inspect the new export again.
