@@ -86,3 +86,41 @@ Anong pang-araw-araw na bagay ang gusto mong ipaliwanag namin sa susunod? 👇
 3. Run a black-frame scan on the exported file using FFmpeg, for example `ffmpeg -i final.mp4 -vf "blackdetect=d=0.04:pix_th=0.10" -an -f null -`.
 4. Verify duration, dimensions and audio with ffprobe. Check the narration ends cleanly and there are no unintended gaps.
 5. If a source clip is unavailable, use a gentle camera move on the matching original illustration as a temporary repair. Scan and visually inspect the new export again.
+
+
+## Episode 02 — Bakit May Bilog na Kable sa Poste?
+
+### Direction
+Filipino market miniature, 9:16, warm daylight, teal and terracotta. Retain the mustard-shirt pedestrian and teal-shirt vendor. Add a tan aspin, orange tabby and green-and-cream tricycle as background activity.
+
+### Narration
+Voice selected in CloneVoice — Paolo Navarro, Tagalog. Generate a new single audio file for each episode.
+
+Napansin mo ba ’yung bilog na kable sa poste? Bakit kaya may nakapulupot na parang lubid? Sa ilang linya ng internet, may sinasadyang itirang ekstrang haba ng fiber cable. Kapag kailangang ayusin o pagdugtongin ang linya, magagamit ng mga technician ang ekstrang kable. Kaya minsan, ang bilog na nakikita mo ay nakalaang reserba para sa maintenance. Huwag itong hawakan. Delikado ang mga kable sa poste. Anong iba pang misteryo sa barangay ang gusto mong malaman?
+
+### Shot sequence
+| Shot | Direction |
+| --- | --- |
+| 01 | Push toward the cable coil above the market |
+| 02 | Track the pedestrian and dog |
+| 03 | Gentle orbit around the pole |
+| 04 | Close-up of the loop |
+| 05 | Close-up of the cable reserve |
+| 06 | Track the tricycle and cat |
+| 07 | Pull back to the market for the CTA |
+
+### Editing and quality control
+Generate each shot from the approved image using image-to-video. Download completed clips individually if the editor export leaves gaps. In this episode the final cut was assembled locally from the seven VideoExpress clips and a single CloneVoice track, with short Filipino labels. Generated clip audio was excluded.
+
+The final master `Hidden_Mechanics_EP02.mp4` is 38 seconds at 1080 × 1920. A full-file FFmpeg blackdetect scan reported no black intervals at the tested threshold. Audio volume measured approximately -20 dB mean and -2.2 dB peak. Inspect visual continuity and the ending after every export. Keep final and source assets separately.
+
+### Facebook package
+Title — Bakit May Bilog na Kable sa Poste? 🤔
+
+Caption — Napansin mo rin ba ang bilog na kable sa poste malapit sa palengke? Sa ilang linya ng internet, may ekstrang fiber cable na nakapulupot para magamit kapag kailangang ayusin ang linya. Huwag hawakan ang mga kable sa poste. Delikado ang mga ito. Anong ibang misteryo sa barangay ang gusto mong malaman? 👇
+
+Hashtags — #HiddenMechanics #MiniatureWorld #AlamMoBa #PinoyReels #Paliwanag #BarangayScience
+
+Cover — BAKIT MAY BILOG NA KABLE?
+
+Publishing remains manual.
