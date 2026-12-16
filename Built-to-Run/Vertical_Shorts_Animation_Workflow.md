@@ -20,3 +20,6 @@ Store the video ID, media ID, scene time map, edit ID and export URL with each j
 
 ## Yangtze example
 The 42.3-second draft used eight scenes and Owen narration. A procedural clip was made from extracted frames with cutter rotation, slurry particles and subtle camera movement. These are 2.5D effects and may have cropped framing or distortion. More complex machinery movement needs dedicated image-to-video generation and review. The uploaded clip is silent. The Videosly draft retains the original narration.
+
+## Verified handoff correction
+The combined clip with start/end selections produced repeated footage in the Yangtze export. Upload each scene as its own MP4 instead. Replace each scene with its own media ID and omit start/end. Check the rendered file at every scene boundary. The prototype outputs clip0.mp4, clip1.mp4 and so on alongside the combined preview. Upload those individual files. This correction is essential for the tested workflow.
