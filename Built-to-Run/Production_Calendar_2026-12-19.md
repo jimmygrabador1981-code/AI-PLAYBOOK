@@ -1,9 +1,9 @@
 # Built to Run production calendar — 19 December 2026
 
-Times Asia/Riyadh. Planned slots only. No YouTube upload or schedule has been created for these drafts. Existing Dec 17–18 posts remain unchanged. Verify Studio availability before booking.
+Times Asia/Riyadh. Both videos uploaded and scheduled in YouTube Studio. Existing Dec 17–18 posts remain unchanged.
 
 ## Noon — How Does a Tower Crane Climb a Skyscraper?
-Status — research and script draft; pending production, visual QC and Studio upload.
+Status — scheduled for 19 December at 12:00 PM KSA. https://youtube.com/shorts/uLeGnG1Sw8U
 Sources: https://www.liebherr.com/en-gb/tower-cranes/technologies/tower-systems-5222681 and https://www.liebherr.com/en-ae/n/tower-cranes/skyscraper-construction-in-singapore-world-first-for-liebherr-luffing-jib-cranes-26919-4788229
 Independent corroboration: https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1435 and https://www.amroseassociates.com/innovatove-tower-crane-internal-climbing-system/ confirm structural support and hydraulic internal climbing principles. Singapore figures are manufacturer-reported.
 
@@ -15,7 +15,7 @@ Visual plan: citywide height reveal, shaft cutaway, hydraulic lift diagram, secu
 Voice and captions: rotate from previous episode; clear male documentary voice and readable highlighted keywords if available.
 
 ## 6 PM — How Do Engineers Spin a Suspension Bridge Cable?
-Status — research and script draft; pending production, visual QC and Studio upload.
+Status — scheduled for 19 December at 6:00 PM KSA. https://youtube.com/shorts/DwHCzgOfbUU
 Sources: https://www.ihi.co.jp/iis/en/technology/airspining/index.html and https://www.ihi.co.jp/iis/en/technology/airspining/method/index.html and https://www.mdpi.com/2076-3417/13/5/3106
 Independent review compares air spinning with prefabricated parallel wire strands.
 
@@ -30,4 +30,4 @@ Voice and captions: different suitable male voice and caption preset from the no
 Verify source claims and pronunciation, originality against recent uploads, hook/problem/solution/CTA, animation and audio, captions, full export and 90-second maximum. Publish only after passing QC. Use YouTube Studio for scheduling. Log actual video IDs and scheduled times after verification. If a slot is missed, use the next free slot.
 
 ## Production checkpoint
-Both approved drafts were created. Tower crane video ID 6t5mYjxHPdep and suspension cable video ID lDwrF9N9vMag. Last observed MP4 states were rendering and queued respectively. Both defaulted to Dexter narration and Morph captions. Caption changes failed because the Videosly connector reports CONNECTION_OUT_OF_DATE. Reconnect Videosly and start a new chat before continuing. Voice rotation, caption rotation, full visual QC and Studio scheduling remain outstanding. No YouTube schedule was created for these drafts.
+Both approved drafts were animated using VideoExpress image-to-video and assembled locally with their narration. Crane used Dexter and fading captions. Bridge used Owen and pop captions. Original moving diagrams were added for crane lifting and supports and the bridge method comparison. Video duration is 61.6 seconds and 59.7 seconds respectively. Black detection found no intervals of 0.3 seconds or longer. Audio peak levels were -5.6 dB and -4.8 dB respectively. The visual review found some camera-only shots and illustrative geometry. Studio confirmed both schedules. The bridge passed YouTube checks at scheduling. Crane checks were still running when scheduled, so verify the final checks before release. AI disclosure and Education category were set for both.
