@@ -47,3 +47,6 @@ Up to two quality uploads per day at noon and 6 PM Asia/Riyadh. Target 60–90 s
 4. Map each factual claim in the script, captions and storyboard to its supporting source. Check that the animation demonstrates the real mechanism and does not imply unverified details.
 5. After rendering, compare narration, on-screen text, diagrams, title and description against the research notes. Repair errors before scheduling. Record research status and unresolved issues in the dated GitHub log.
 6. Use viewer-interest evidence as a topic signal and record dates and observed metrics. Treat popularity predictions as estimates. Review sources again for time-sensitive claims before publication.
+
+## Episode independence
+Each video must stand alone and deliver a distinct educational experience. Before scripting, compare the proposed episode against recent published, scheduled and in-progress videos. Record its unique question, mechanism, example, takeaway and visual demonstration. Avoid reworded scripts, reused scene sequences and near-identical explanations. If related topics overlap, choose a substantially different mechanism or hold the episode for revision. Keep recognizable branding while varying story structure, shot design, pacing and labels to fit the subject. Repeat the comparison at final QC and log the decision.
