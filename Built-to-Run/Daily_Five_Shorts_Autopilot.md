@@ -39,3 +39,11 @@ YouTube permits AI-assisted creation subject to its policies. Avoid mass-produce
 
 ## Operating settings
 Up to two quality uploads per day at noon and 6 PM Asia/Riyadh. Target 60–90 seconds, maximum 90 seconds. These are editorial defaults and can be changed on the user's instruction. The daily automation must read this workflow and the animation workflow before each run. No credential storage in GitHub. Log any access or verification limitations.
+
+## Research and fact-checking stage
+1. Before scripting, define the engineering question and research the actual project, mechanism and constraints. Prefer project owners, engineering agencies, technical papers and official documentation.
+2. Cross-check important claims, figures, dates, units and causal explanations against a second independent reliable source where available. Record links, publication dates, relevant evidence and any disagreement. Never invent a citation or treat AI output as evidence.
+3. Separate verified facts from interpretation and illustration. If evidence conflicts or a claim cannot be verified, qualify it accurately, omit it or hold the episode for further research. Label illustrative reconstructions where appropriate.
+4. Map each factual claim in the script, captions and storyboard to its supporting source. Check that the animation demonstrates the real mechanism and does not imply unverified details.
+5. After rendering, compare narration, on-screen text, diagrams, title and description against the research notes. Repair errors before scheduling. Record research status and unresolved issues in the dated GitHub log.
+6. Use viewer-interest evidence as a topic signal and record dates and observed metrics. Treat popularity predictions as estimates. Review sources again for time-sensitive claims before publication.
