@@ -1,7 +1,7 @@
 # Built to Run — Vertical Shorts Animation Workflow
 
 ## Format
-Produce 30–60 second 9:16 engineering shorts. Use a factual hook, a clear problem, a visual explanation and a short follow prompt. Verify claims against project or engineering sources.
+Produce 60–90 second 9:16 engineering Shorts when the explanation warrants it. Keep the existing 90-second maximum. Use a factual hook, a clear problem, a visual explanation and a brief relevant follow prompt. Verify claims against primary project or engineering sources. Follow Daily_Five_Shorts_Autopilot.md for the current growth strategy and YouTube Studio publishing route.
 
 ## Production sequence
 1. Write and approve the narration and timed scene list. Keep a single consistent narrator.
@@ -23,3 +23,7 @@ The 42.3-second draft used eight scenes and Owen narration. A procedural clip wa
 
 ## Verified handoff correction
 The combined clip with start/end selections produced repeated footage in the Yangtze export. Upload each scene as its own MP4 instead. Replace each scene with its own media ID and omit start/end. Check the rendered file at every scene boundary. The prototype outputs clip0.mp4, clip1.mp4 and so on alongside the combined preview. Upload those individual files. This correction is essential for the tested workflow.
+
+## Distinctiveness review
+Before rendering, compare the script and storyboard with recent published and scheduled episodes. Require a distinct technical question, project-specific details and an original visual explanation. Let the mechanism determine scene count, timing and transitions. Use close-ups, cutaways, comparisons or labeled diagrams where they clarify the process. Hold shots long enough to understand the explanation. Avoid recycled footage and repeated narration.
+After rendering, watch the full export for accurate motion, geometry, audio, captions, black frames and pacing. Hold and repair weak or repetitive work. Publish through YouTube Studio under the current workflow. Review weekly analytics and record lessons for the next batch.
