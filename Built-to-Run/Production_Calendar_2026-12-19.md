@@ -5,7 +5,7 @@ Times Asia/Riyadh. Planned slots only. No YouTube upload or schedule has been cr
 ## Noon — How Does a Tower Crane Climb a Skyscraper?
 Status — research and script draft; pending production, visual QC and Studio upload.
 Sources: https://www.liebherr.com/en-gb/tower-cranes/technologies/tower-systems-5222681 and https://www.liebherr.com/en-ae/n/tower-cranes/skyscraper-construction-in-singapore-world-first-for-liebherr-luffing-jib-cranes-26919-4788229
-The second source is also Liebherr. Seek independent corroboration before publication if available.
+Independent corroboration: https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1435 and https://www.amroseassociates.com/innovatove-tower-crane-internal-climbing-system/ confirm structural support and hydraulic internal climbing principles. Singapore figures are manufacturer-reported.
 
 Narration draft, 9:16, target 60–75 seconds with paced diagrams
 
