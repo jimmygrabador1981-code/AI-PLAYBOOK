@@ -1,0 +1,35 @@
+# Hidden Mechanics: Miniature World — Production & Facebook Publishing Workflow
+
+## Reusable brief
+Create original 35–40 second vertical 9:16 Filipino educational reels about the hidden mechanics of everyday objects. Use familiar Philippine settings, warm daylight, stylized low-poly 3D dioramas, consistent characters and natural movement. Include pedestrians, vehicles or animals only where relevant. Use Paulo from CloneVoice Library exclusively for Filipino narration. Keep the tone warm, lively and nostalgic.
+
+## Production
+1. Pick a relatable question with a visually demonstrable answer. Verify the mechanism and avoid overgeneralization.
+2. Write a short hook, explanation, everyday payoff and question CTA. Time the script against the narration.
+3. Generate consistent scene images in Artistly. Plan close-ups of the mechanism and wider establishing shots. Check hands, faces, object contact and continuity.
+4. Generate a single master Paulo narration track in CloneVoice. Confirm it matches this episode.
+5. In VideoExpress use image-to-video for each scene, preserving the source composition. Request visible object movement, natural pedestrian motion and gentle camera tracking. Avoid image regeneration and still-only sequences.
+6. Assemble clips in order. Mute clip audio and use the master narration. Add readable animated text and arrows where they explain the mechanism. Use subtle warm color grading and quiet music if appropriate.
+7. Review the entire export before publishing. Check for black frames, frozen scenes, unrelated images, extra limbs, floating objects, old narration, abrupt cuts and clipped audio. Repair failures and export again. Target 1080 × 1920 MP4.
+
+## Facebook publishing
+1. Verify the active Page is Hidden Mechanics.
+2. From the managed Page, select Reel and choose the finished MP4. Wait for upload and preview.
+3. Enter a Filipino question-led caption with a short explanation and relevant hashtags.
+4. Select Next, enable Add AI label and confirm it is checked. Keep audience Public. Avoid enabling extra sharing destinations unless requested.
+5. Select Post only for episodes authorized for publication. Wait for the successful public-sharing confirmation before starting the next upload.
+6. Record episode, filename, caption, label status and publication confirmation. If the result is uncertain, inspect Page posts before retrying to prevent duplicates. Save the post link when available.
+
+## Published batch — 2026-12-16
+Facebook confirmed “Your Post is successfully shared with EVERYONE” for each of the following. AI label was enabled in the publishing flow.
+
+| Episode | Topic | File |
+|---|---|---|
+| 04 | Shopping Cart | Hidden_Mechanics_Miniature_EP04_Shopping_Cart.mp4 |
+| 05 | Rice Cooker | Hidden_Mechanics_Miniature_EP05_Rice_Cooker.mp4 |
+| 06 | Tape Measure | Hidden_Mechanics_Miniature_EP06_Tape_Measure.mp4 |
+| 07 | Zipper | Hidden_Mechanics_Miniature_EP07_Zipper.mp4 |
+| 08 | Seat Belt | Hidden_Mechanics_Miniature_EP08_Seat_Belt.mp4 |
+
+## Daily automation notes
+Use this sequence for future authorized episodes. Publish sequentially with a success check after each reel. Require a working authenticated Page session and an available AI-label switch. If upload, labeling or publication fails, preserve the MP4 and caption, record the failure and stop that upload for review. Do not assume the scheduled task alone proves publication. Never use Videosly for this series. Keep Paulo as the only narration voice.
