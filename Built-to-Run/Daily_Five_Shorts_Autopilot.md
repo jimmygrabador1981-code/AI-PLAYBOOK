@@ -50,3 +50,10 @@ Up to two quality uploads per day at noon and 6 PM Asia/Riyadh. Target 60–90 s
 
 ## Episode independence
 Each video must stand alone and deliver a distinct educational experience. Before scripting, compare the proposed episode against recent published, scheduled and in-progress videos. Record its unique question, mechanism, example, takeaway and visual demonstration. Avoid reworded scripts, reused scene sequences and near-identical explanations. If related topics overlap, choose a substantially different mechanism or hold the episode for revision. Keep recognizable branding while varying story structure, shot design, pacing and labels to fit the subject. Repeat the comparison at final QC and log the decision.
+
+## Required story elements
+- Hook — Open with a striking result or specific engineering question. Match the first visual to the promise.
+- Problem — Explain the obstacle and why it matters with a concrete example.
+- Solution — Demonstrate how engineers solve it, step by step, including the mechanism and outcome. Allow sufficient time for the explanation.
+- CTA — Close with a short relevant invitation to comment or subscribe, ideally tied to the episode's takeaway.
+Check all four elements in the script and final export. Integrate them naturally with varied wording, shots and timing. Repair missing or generic elements before publishing.
