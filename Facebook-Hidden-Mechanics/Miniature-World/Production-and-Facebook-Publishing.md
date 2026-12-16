@@ -6,11 +6,11 @@ Create original 35–40 second vertical 9:16 Filipino educational reels about th
 ## Production
 1. Pick a relatable question with a visually demonstrable answer. Verify the mechanism and avoid overgeneralization.
 2. Write a short hook, explanation, everyday payoff and question CTA. Time the script against the narration.
-3. Generate consistent scene images in Artistly. Plan close-ups of the mechanism and wider establishing shots. Check hands, faces, object contact and continuity.
+3. Generate consistent scene images in Artistly. Plan close-ups of the mechanism and wider establishing shots. Check hands, faces, object contact and continuity. Generate clean scenes without the on-screen “HIDDEN MECHANICS / EP04” banner or any series/episode number badge. Keep episode numbers in filenames and publishing records only.
 4. Generate a single master Paulo narration track in CloneVoice. Confirm it matches this episode.
 5. In VideoExpress use image-to-video for each scene, preserving the source composition. Request visible object movement, natural pedestrian motion and gentle camera tracking. Avoid image regeneration and still-only sequences.
-6. Assemble clips in order. Mute clip audio and use the master narration. Add readable animated text and arrows where they explain the mechanism. Use subtle warm color grading and quiet music if appropriate.
-7. Review the entire export before publishing. Check for black frames, frozen scenes, unrelated images, extra limbs, floating objects, old narration, abrupt cuts and clipped audio. Repair failures and export again. Target 1080 × 1920 MP4.
+6. Assemble clips in order. Mute clip audio and use the master narration. Add readable animated text and arrows where they explain the mechanism. Do not overlay a series title, episode-number banner, or recurring branding strip. Start directly with the visual hook. Use subtle warm color grading and quiet music if appropriate.
+7. Review the entire export before publishing. Check for black frames, frozen scenes, unrelated images, extra limbs, floating objects, old narration, abrupt cuts, clipped audio and any unwanted series or episode banner. Repair failures and export again. Target 1080 × 1920 MP4.
 
 ## Facebook publishing
 1. Verify the active Page is Hidden Mechanics.
