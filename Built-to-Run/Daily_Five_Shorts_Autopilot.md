@@ -28,3 +28,14 @@ Grow Built to Run with original, useful engineering explanations. Produce and pu
 
 ## Policy check
 YouTube permits AI-assisted creation subject to its policies. Avoid mass-produced repetitive content, misleading metadata and untransformed reused footage. No daily volume guarantees eligibility. Review https://support.google.com/youtube/answer/1311392 and https://support.google.com/youtube/answer/2801973 when policies change.
+
+## Required quality checks before publication
+- Editorial: state the question, the specific mechanism and why it matters. Verify numbers and claims against primary sources. Explain cause and effect with enough detail to answer the hook. Avoid filler to reach a runtime.
+- Visual plan: make a shot list with narration, purpose, framing, motion and labels for each scene. Show the result early, then reveal the mechanism step by step. Use project-specific designs and accurate proportions. Vary framing and pacing where useful.
+- Production: keep narration intelligible above music. Allow pauses for diagrams. Ensure labels remain readable on a phone and within the vertical safe area. Review the whole exported video for frozen or black frames, visual drift, repeated footage, mismatched audio and abrupt cuts.
+- Originality: compare against recent uploads and the queue. Hold a video if its explanation or visuals substantially repeat an earlier episode. Rework it with a distinct question and original demonstration.
+- Publication: record pass, repair or hold with reasons. Publish only passing exports. Use accurate titles and thumbnails. Check disclosure and audience settings. A missed slot is acceptable.
+- Feedback: at weekly review record the best and weakest openings and retention dips, compare like-for-like windows, and select one test for the next batch. Track results without promising growth.
+
+## Operating settings
+Up to two quality uploads per day at noon and 6 PM Asia/Riyadh. Target 60–90 seconds, maximum 90 seconds. These are editorial defaults and can be changed on the user's instruction. The daily automation must read this workflow and the animation workflow before each run. No credential storage in GitHub. Log any access or verification limitations.
