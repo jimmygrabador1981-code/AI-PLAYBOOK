@@ -17,7 +17,7 @@ Create original 35–40 second vertical 9:16 Filipino educational reels about th
 2. From the managed Page, select Reel and choose the finished MP4. Wait for upload and preview.
 3. Enter a Filipino question-led caption with a short explanation and relevant hashtags.
 4. Select Next, enable Add AI label and confirm it is checked. Keep audience Public. Avoid enabling extra sharing destinations unless requested.
-5. Select Post only for episodes authorized for publication. Wait for the successful public-sharing confirmation before starting the next upload.
+5. Wait until the actual video preview loads and Facebook displays “Your reel is safe to publish!” before selecting Next. Select Post only for authorized episodes. Wait for the public-sharing confirmation, then open Content Library → Published and verify the episode caption appears with Published status. A previous toast can persist, so it is insufficient by itself. Also check the Page’s Your reels grid. Do not start the next upload until the current episode is verified. If records are delayed, check again before retrying.
 6. Record episode, filename, caption, label status and publication confirmation. If the result is uncertain, inspect Page posts before retrying to prevent duplicates. Save the post link when available.
 
 ## Published batch — 2026-12-16
@@ -32,4 +32,4 @@ Facebook confirmed “Your Post is successfully shared with EVERYONE” for each
 | 08 | Seat Belt | Hidden_Mechanics_Miniature_EP08_Seat_Belt.mp4 |
 
 ## Daily automation notes
-Use this sequence for future authorized episodes. Publish sequentially with a success check after each reel. Require a working authenticated Page session and an available AI-label switch. If upload, labeling or publication fails, preserve the MP4 and caption, record the failure and stop that upload for review. Do not assume the scheduled task alone proves publication. Never use Videosly for this series. Keep Paulo as the only narration voice.
+Use this sequence for future authorized episodes. Publish sequentially with a success check after each reel. Require a working authenticated Page session and an available AI-label switch. If upload, labeling or publication fails, preserve the MP4 and caption, record the failure and stop that upload for review. Do not assume a scheduled task, a toast, or a closed composer proves publication. Verify each caption in Content Library → Published and the Page reels grid; report any unverified episode. Never use Videosly for this series. Keep Paulo as the only narration voice.
