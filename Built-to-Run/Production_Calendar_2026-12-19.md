@@ -28,3 +28,6 @@ Voice and captions: different suitable male voice and caption preset from the no
 
 ## Release checklist
 Verify source claims and pronunciation, originality against recent uploads, hook/problem/solution/CTA, animation and audio, captions, full export and 90-second maximum. Publish only after passing QC. Use YouTube Studio for scheduling. Log actual video IDs and scheduled times after verification. If a slot is missed, use the next free slot.
+
+## Production checkpoint
+Both approved drafts were created. Tower crane video ID 6t5mYjxHPdep and suspension cable video ID lDwrF9N9vMag. Last observed MP4 states were rendering and queued respectively. Both defaulted to Dexter narration and Morph captions. Caption changes failed because the Videosly connector reports CONNECTION_OUT_OF_DATE. Reconnect Videosly and start a new chat before continuing. Voice rotation, caption rotation, full visual QC and Studio scheduling remain outstanding. No YouTube schedule was created for these drafts.
