@@ -57,3 +57,6 @@ Each video must stand alone and deliver a distinct educational experience. Befor
 - Solution — Demonstrate how engineers solve it, step by step, including the mechanism and outcome. Allow sufficient time for the explanation.
 - CTA — Close with a short relevant invitation to comment or subscribe, ideally tied to the episode's takeaway.
 Check all four elements in the script and final export. Integrate them naturally with varied wording, shots and timing. Repair missing or generic elements before publishing.
+
+## Narration voice rotation
+Choose a different narration voice for each new episode, using the available Videosly voice library. Keep the established male documentary voice preference. Select for clarity, natural pacing, pronunciation and fit with the engineering story. Preview a sample when available. Avoid repeating the immediately previous voice; rotate a pool of suitable voices and expand it as needed. Keep one consistent voice within each episode. Record the voice name and ID in the dated log. If no suitable alternative is available, flag the limitation before reusing a voice. Voice rotation supports variety alongside original scripts and visuals.
