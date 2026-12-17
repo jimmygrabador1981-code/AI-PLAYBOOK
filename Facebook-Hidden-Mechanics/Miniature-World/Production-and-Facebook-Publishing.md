@@ -110,3 +110,11 @@ The Hidden Mechanics dashboard showed Affiliate partnerships under Your programs
 - For extension cords, verify applicable safety certification and ratings for the target market. Avoid unsupported safety or performance claims. Do not imply hands-on testing from an animated demonstration.
 - Prepare a proposed caption and link for review before modifying any existing published Reel. Do not re-upload a duplicate to add a link. If editing or tagging is unsupported, use a permitted top-level comment only when the link and disclosure are verified and the user authorizes the specific publication.
 - Track results for each pilot and retain educational value. Never fabricate an affiliate URL or commission rate.
+
+## Product-first research pilot
+
+- Research five candidate products relevant to everyday Hidden Mechanics explanations. Check the partner catalog first when accessible. Public marketplace listings are demand clues only and do not establish affiliate eligibility.
+- Rank candidates by verified demand signals, eligible commission terms, seller credibility, availability, explanatory value and novelty versus published episodes. Record source dates and distinguish sold counts from current sales velocity.
+- Start by investigating electric kettles, digital kitchen scales and rechargeable flashlights. Tape measures and rice cookers already have episodes, so check existing tags before creating related material. Revisit the shortlist as evidence changes.
+- Select the strongest educational mechanism. Avoid repeating a previous explanation just to promote a product. Keep product promotion selective, initially test one affiliate Reel per five educational Reels.
+- Verify partner eligibility, exact model, destination, tracking link, commission terms, stock and required disclosures. Never invent commission figures or make unsupported claims. If verification fails, keep the episode educational without a link.
