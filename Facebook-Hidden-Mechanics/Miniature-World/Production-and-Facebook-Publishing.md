@@ -103,3 +103,10 @@ The Hidden Mechanics dashboard showed Affiliate partnerships under Your programs
 - If eligibility, link attribution or disclosure cannot be verified, publish the otherwise approved educational Reel without an affiliate link. Log the blocker and never attach an unverified link.
 - Record episode ID, product, partner, verified link, disclosure and publication ID in the private production record. Track clicks, conversions, commissions and audience retention where available. Review affiliate versus non-affiliate results weekly and reduce promotion if trust or retention suffers.
 - Meta guidance https://business-auth.facebook.com/business/learn/lessons/facebook-affiliate-partnerships
+
+### Affiliate pilot for existing episodes
+- User reports tape measures and electric extension cords are available in the partner affiliate program. Prioritize checking these two existing episodes for eligible product matches. Verify the exact listing, availability, destination, attribution and commission terms in the connected program.
+- Check whether Facebook permits adding a product tag to the existing Reel and whether the preview shows the correct product and required paid partnership disclosure. Disclose possible commission clearly in the caption. Keep AI disclosure separate.
+- For extension cords, verify applicable safety certification and ratings for the target market. Avoid unsupported safety or performance claims. Do not imply hands-on testing from an animated demonstration.
+- Prepare a proposed caption and link for review before modifying any existing published Reel. Do not re-upload a duplicate to add a link. If editing or tagging is unsupported, use a permitted top-level comment only when the link and disclosure are verified and the user authorizes the specific publication.
+- Track results for each pilot and retain educational value. Never fabricate an affiliate URL or commission rate.
