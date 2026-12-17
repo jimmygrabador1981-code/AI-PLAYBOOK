@@ -81,3 +81,12 @@ Meta prioritizes original creative contributions and may reduce distribution or 
 - Meta monetization metrics https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/
 - Meta AI disclosure guidance https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/
 - Meta Business Suite planning https://business-auth.facebook.com/business/learn/lessons/introduction-meta-business-suite
+
+
+## Cinematography and storytelling requirements
+
+- Plan each shot around the mechanism. Use a wide elevated establishing shot for place, medium tracking for character action, macro close-ups or overhead cutaways for working parts, and a reveal or comparison to resolve the question. Choose angles for clarity and vary shot order. Use smooth motivated moves, preserve screen direction and avoid disorienting or gratuitous motion.
+- Light with warm nostalgic daylight, soft directional shadows, balanced fill and clear separation between foreground and background. Match light direction, exposure and color across shots. Preserve readable detail in the mechanism and captions. Use a warm practical light where the setting calls for it. Avoid blown highlights, crushed shadows and abrupt grading changes.
+- Open with a specific visual hook in the first 1–2 seconds. Establish the everyday problem or question, show the cause and the mechanism or solution in action, then explain the practical payoff. Keep claims accurate and avoid forcing a problem when a curiosity question works better.
+- End with a relevant spoken and on-screen Filipino CTA, such as a genuine question about the viewer's experience. Leave enough moving footage and time for the full CTA to be heard and read. Avoid generic engagement bait.
+- Write the shot list with timestamps, framing, camera movement, lighting, action, narration, caption or diagram, and transition for each shot. During full playback verify the hook, explanation and CTA all survive the export, along with consistent lighting and intentional camera movement. Repair failures before publication.
