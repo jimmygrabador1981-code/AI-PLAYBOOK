@@ -51,3 +51,33 @@ Use this sequence for future authorized episodes. Publish sequentially with a su
 - Use animated Filipino captions in EP11 and all future episodes. Rotate among kinetic word emphasis, sequential diagram labels, animated dialogue captions, and subtle documentary lower thirds. Choose a treatment suited to each mechanism and avoid repeating the previous episode's treatment when practical.
 - Time entrances and highlights to the actual master narration. Keep captions readable on a phone, inside safe margins, with strong contrast and no flashing effects. Preserve the final spoken and on-screen CTA.
 - Rotate verified available Tagalog voices. EP09 used Angelo Bautista, EP10 Daniel Aquino, and EP11 selected Paolo Reyes. Log the actual voice and caption treatment in each publishing record. Use Paulo (Paolo Navarro) as the fallback when an alternative is unavailable.
+
+
+## Originality and publishing safeguards
+
+Meta prioritizes original creative contributions and may reduce distribution or monetization for unoriginal or spammy content. Posting frequency alone does not establish a violation, and eligibility cannot be guaranteed.
+
+- Produce an original explanation, script, scene plan and mechanism-specific animation for every episode. Do not reuse another creator's footage, scripts, exact compositions or voice identity without appropriate rights. Keep source and asset provenance.
+- Compare each candidate against published and queued episodes by mechanism, script, visual sequence and source assets. Hold duplicates and cosmetic-only variants for rewriting. Use a previous topic only if the new episode adds a materially different explanation and demonstration.
+- Keep the recognizable Miniature World art direction while varying the actual story, setting where relevant, explanatory sequence, visual demonstration and camera language. Rotate approved voices and caption treatments for clarity. Cosmetic rotation alone does not establish originality.
+- Start with an engaging visual and deliver the promised answer. Show cause and effect, include a practical takeaway and a relevant closing question. Avoid padding, frozen scenes, misleading hooks, unrelated captions, excessive hashtags and engagement bait.
+- Verify factual claims against credible sources. Review the entire export for continuous meaningful motion, audio synchronization, scene continuity, readable captions, full CTA and rights to music and voices. Check no black gaps or old audio. Hold failed exports for repair.
+- Enable and verify applicable AI disclosure in the Facebook preview. Preserve the approved caption and publish only to Hidden Mechanics. Check published and scheduled posts before publishing. Record the public post ID and confirm publication in Content Library and the Page reels grid. If a result is uncertain, check before retrying.
+- Keep AI disclosure and originality checks independent. A label does not guarantee recommendation or monetization eligibility.
+
+## Daily queue and publishing pace
+
+- Current automation produces or selects one fresh episode per daily run. Maintain a quality-first target of up to 3–5 distinct Reels per day only when fully reviewed inventory and authorized production capacity exist. Never fill a quota with duplicates or weak episodes. Five is a planning target, not a Meta limit.
+- Do not automatically expand to 10 daily or publish five in a burst. Queue approved episodes in separate slots using an authorized scheduling interface when it supports verified AI disclosure. Suggested Philippines test slots are 7 AM, 10 AM, 1 PM, 6 PM and 8:30 PM. KSA is five hours behind. Adjust using actual audience insights.
+- If scheduling or label verification is unavailable, retain finished episodes in the queue for a later authorized run. Never claim a queued item is published. Do not post all at once to clear a backlog. Avoid duplicate scheduled or published IDs.
+- Maintain a queue record with episode ID, topic, source links, file, script, voice, visual treatment, caption, QC result, intended slot, status and public post ID. Use planned, producing, needs repair, ready, scheduled and published statuses. Only mark published after verification.
+- Review after seven days at comparable post ages. Track watch time, completion where available, shares and follows per 1,000 views, non-follower reach, qualified views and earnings where available, and Page recommendation and monetization notices. Compare against the baseline before increasing volume. If retention or reach falls materially, or a policy warning appears, hold expansion and review content and account status. These are internal decision rules, not Meta thresholds.
+- Log failures and avoid paid production expansion without existing approval. Do not use Videosly or Frameo. Preserve the last successful post IDs and report actual outcomes.
+
+## Reference guidance
+
+- Meta originality guidance https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/
+- Meta spam guidance https://about.fb.com/news/2025/04/cracking-down-spammy-content-facebook/
+- Meta monetization metrics https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/
+- Meta AI disclosure guidance https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/
+- Meta Business Suite planning https://business-auth.facebook.com/business/learn/lessons/introduction-meta-business-suite
