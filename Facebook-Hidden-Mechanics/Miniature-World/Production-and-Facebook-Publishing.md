@@ -118,3 +118,8 @@ The Hidden Mechanics dashboard showed Affiliate partnerships under Your programs
 - Start by investigating electric kettles, digital kitchen scales and rechargeable flashlights. Tape measures and rice cookers already have episodes, so check existing tags before creating related material. Revisit the shortlist as evidence changes.
 - Select the strongest educational mechanism. Avoid repeating a previous explanation just to promote a product. Keep product promotion selective, initially test one affiliate Reel per five educational Reels.
 - Verify partner eligibility, exact model, destination, tracking link, commission terms, stock and required disclosures. Never invent commission figures or make unsupported claims. If verification fails, keep the episode educational without a link.
+
+## Shopee-first affiliate priority
+- The user chooses Shopee first. Hold Amazon integration until requested.
+- Check actual Shopee eligibility and connected account in Facebook's mobile Affiliate Partnerships interface. Confirm the exact product, valid tracking, availability, commission terms and required disclosures before tagging.
+- Prioritize relevant Filipino household tools and mechanisms. Use one main verified product tag per Reel as an editorial preference. Publish educational content without a link if eligibility cannot be verified.
