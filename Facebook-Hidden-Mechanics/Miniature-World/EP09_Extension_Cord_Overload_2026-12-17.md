@@ -1,6 +1,6 @@
 # EP09 — Bakit Umiinit ang Extension Cord? (Rendered; publishing hold)
 
-Date: 2026-12-17. Status: FINAL MP4 RENDERED; technical visual/audio checks completed; listening QC and Facebook release gates outstanding. Audience: Filipino adults/families; vertical 9:16, target 42–50 seconds. NO Videosly.
+Date: 2026-12-17. Status: FINAL MP4 RENDERED AND PUBLISHED. See actual production log below. Audience: Filipino adults/families; vertical 9:16, target 42–50 seconds. NO Videosly.
 
 ## Daily five topic candidates (editorial opportunity shortlist, NOT verified Facebook viral view ranking)
 1. **Overloaded extension cords** — timely Dec holiday electrical fire warning; striking cutaway visualization, practical household relevance. SELECTED. Sources: https://www.gmanetwork.com/news/topstories/nation/1011976/bfp-avoid-substandard-istmas-lights-as-fire-risks-up-in-december/story/ (Dec 8, 2026); https://pia.gov.ph/features/bfp-reminds-public-fire-safety-begins-at-home/ (Nov 19, 2026).
@@ -58,6 +58,6 @@ No automatic publication until a *real* final 1080x1920 MP4 has been exported an
 - MP4: 1080×1920, H.264/AAC, 24 fps, 39.30 seconds, 23,768,103 bytes. Full decode succeeded, 943 video frames; no intervals reported by blackdetect (0.12s threshold) or freezedetect (0.5s threshold). Sampled frames visually checked. Audio mean -16.7 dB, peak -1.3 dB; audio clarity/pronunciation needs direct listening because audio input unavailable in this session.
 - Caption design: animated title and subtitles, cutaway labels, safety annotations, final CTA. No audible music added to keep narration clear.
 - Library: [Hidden_Mechanics_Miniature_World_EP09_Final.mp4](https://chatgpt.com/library?file_id=libfile_fde3_f-b03d6c996da88191ac2018a44d667ec0_51e3e89d2f7c8191ac777acba64cf763&account_id=personal).
-- Facebook: **NOT PUBLISHED.** Sign-in wall encountered, no authenticated Page duplicate check, no AI disclosure preview verification, no draft created and no post ID. Await listening QC and authenticated Facebook Page composer before publication.
+- Facebook: **PUBLISHED** on Hidden Mechanics, Public audience, AI content label verified in the composer and on the published reel. [View reel](https://www.facebook.com/reel/1876120213423229). Reel ID 1876120213423229. Facebook confirmed successful sharing and the reel viewer displayed the matching caption, Page name, Public and AI content labels. Page content review found no matching recent reel before upload. Story sharing was disabled. Direct listening QC was unavailable in the production session.
 - Topic research shortlist is an editorial ranking, not verified same-day Facebook top-five views. Do not mark it as actual viral rank.
 - Safety source: BFP Fire Safety for General Public, Module 3 Subject 6, https://www.bfp.gov.ph/wp-content/uploads/2024/08/Volume-4-Fire-Safety-for-General-Public.pdf and BFP Fire Safety for Teenagers, https://bfp.gov.ph/wp-content/uploads/2024/08/Volume-2-Fire-Safety-for-Teenagers.pdf.
