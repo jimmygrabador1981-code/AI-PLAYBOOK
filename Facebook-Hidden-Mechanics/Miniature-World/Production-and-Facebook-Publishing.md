@@ -90,3 +90,16 @@ Meta prioritizes original creative contributions and may reduce distribution or 
 - Open with a specific visual hook in the first 1–2 seconds. Establish the everyday problem or question, show the cause and the mechanism or solution in action, then explain the practical payoff. Keep claims accurate and avoid forcing a problem when a curiosity question works better.
 - End with a relevant spoken and on-screen Filipino CTA, such as a genuine question about the viewer's experience. Leave enough moving footage and time for the full CTA to be heard and read. Avoid generic engagement bait.
 - Write the shot list with timestamps, framing, camera movement, lighting, action, narration, caption or diagram, and transition for each shot. During full playback verify the hook, explanation and CTA all survive the export, along with consistent lighting and intentional camera movement. Repair failures before publication.
+
+## Optional affiliate integration
+
+The Hidden Mechanics dashboard showed Affiliate partnerships under Your programs on 2026-12-17. A connected marketplace, approved products, commission rates and payout terms were not verified. Check live availability and partner terms before using any link.
+
+- Choose the educational question first. Consider a product only when it directly helps explain the mechanism and is relevant to viewers. Examples include a tape measure for its sliding hook or a rice cooker for its thermostat. Most episodes can remain link-free.
+- Use only verified eligible products and authorized affiliate links or native product tags from a connected partner. Check product availability, destination, region, commission terms and link attribution. Never invent links, prices, claims or personal-use testimonials.
+- Meta says an affiliate banner can appear when the tagged product matches the content, is available and the Reel exceeds 10 seconds. Prefer the native product-link composer if available. Eligible URLs in captions or top-level comments may auto-detect in the Facebook app. Verify the actual preview and partner terms.
+- Clearly disclose the commission near the recommendation, for example “Affiliate link: maaaring kumita kami ng komisyon kapag bumili ka.” Enable the applicable paid partnership disclosure and tag the business partner when required. Keep AI disclosure enabled separately.
+- Preserve the hook, problem, explanation, solution and CTA. Avoid unrelated product links, excessive promotions, unverified performance claims and implying a real hands-on test from a simulated scene. Use a subtle relevant product mention only when helpful.
+- If eligibility, link attribution or disclosure cannot be verified, publish the otherwise approved educational Reel without an affiliate link. Log the blocker and never attach an unverified link.
+- Record episode ID, product, partner, verified link, disclosure and publication ID in the private production record. Track clicks, conversions, commissions and audience retention where available. Review affiliate versus non-affiliate results weekly and reduce promotion if trust or retention suffers.
+- Meta guidance https://business-auth.facebook.com/business/learn/lessons/facebook-affiliate-partnerships
