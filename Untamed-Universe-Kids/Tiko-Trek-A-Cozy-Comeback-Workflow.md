@@ -92,3 +92,8 @@ For every new episode, specify:
 - Audience: set **Made for Kids** if the episode is directed to children, as this one is.
 - Suggested title: **Tiko Is Sick… So His Friends Bring a Little Sunshine! | Kids Story Song**
 - Use a custom 16:9 thumbnail; keep the composition bright and uncluttered, with Tiko and distinct friends clearly visible.
+
+
+## Channel-wide standard
+
+Before production or upload, apply [Character and Upload Standard](Character-and-Upload-Standard.md). It governs character continuity, originality, child safety, rights, audience settings and release checks for all new videos.
