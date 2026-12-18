@@ -79,3 +79,7 @@ Audience — Made for Kids. Check the verified channel ID UCLjKZ8DIPpvV7SqDSmjF3
 ### Opening repair
 - Replaced the first 4.17-second shot after the reported opening issue. Tiko now has open eyes and a closed-mouth expression looking at the drawing. The existing song and remaining edit were retained.
 - Export: Tiko_and_the_Broken_Crayon_Opening_Fixed.mp4. Sampled the repaired opening and checked for black frames. No upload performed.
+
+### Caption revision
+- Added readable, burned-in English lyric captions to the opening-fixed music story. Export: Tiko_and_the_Broken_Crayon_Captioned.mp4. Editable subtitles: Tiko_Broken_Crayon_Lyrics.srt.
+- Caption timing follows the 12 visual beats approximately. Verify against the sung performance before publishing.
