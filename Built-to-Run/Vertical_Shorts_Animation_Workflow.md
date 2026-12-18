@@ -30,3 +30,9 @@ After rendering, watch the full export for accurate motion, geometry, audio, cap
 
 ## Verified December 2026 local assembly route
 VideoExpress image-to-video jobs can be submitted from its Media Library using the original vertical scene images. Respect its concurrent render limit and wait for jobs to finish. Download the individual rendered clips. When the Videosly edit connector is unavailable, assemble the clips locally in scene order with the approved narration and music from the Videosly quick render. Remove any clip audio. Add readable timed captions and original labeled motion diagrams for key mechanisms. Use FFmpeg to normalize vertical dimensions and check scene boundaries, runtime, black frames and audio levels. Keep a distinct voice and caption style for each episode. Verify the final export in Studio before scheduling. Record this fallback and any remaining visual limitations in the dated log.
+
+
+## Additional creative style reference
+
+- Reference: https://www.youtube.com/shorts/qU8tAoXheec
+- Review when accessible and adapt general visual presentation, animation, framing, pacing, storytelling and caption techniques to original engineering episodes. Do not copy footage, scripts or distinctive assets. If inaccessible, log the limitation and continue the existing workflow. This is a style reference only; all existing production and release gates remain unchanged.
