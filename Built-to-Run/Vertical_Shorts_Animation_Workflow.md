@@ -36,3 +36,16 @@ VideoExpress image-to-video jobs can be submitted from its Media Library using t
 
 - Reference: https://www.youtube.com/shorts/qU8tAoXheec
 - Review when accessible and adapt general visual presentation, animation, framing, pacing, storytelling and caption techniques to original engineering episodes. Do not copy footage, scripts or distinctive assets. If inaccessible, log the limitation and continue the existing workflow. This is a style reference only; all existing production and release gates remain unchanged.
+
+
+## Documentary engineering visual treatment (December 18, 2026)
+
+Use the real-world stakes and engineered-response story option documented in Daily_Five_Shorts_Autopilot.md. The user-selected reference is https://www.youtube.com/shorts/qU8tAoXheec; its title and description were verified, but playback was unavailable, so the following is the original Built to Run production design. Refine any reference-specific visual assumptions only after actual playback inspection.
+
+- Open with an immediately recognizable problem/result image and meaningful motion. Move from the situation at real-world scale to the hidden mechanism, show how the components work together and return to an outcome shot. Change shot lengths and composition to suit each engineering question.
+- Use original site-specific wide shots, purposeful cross-sections, close-up views and labeled motion diagrams. Preserve important geometry and component placement across shots. For flow systems, show the direction of fluid and stages of operation; for structures, show load, motion and support paths; for machinery, show the actual working parts. Show a credible scale reference where appropriate.
+- For every scene, write the source-image prompt, animation action, camera framing, narration timing and label purpose. Animate from the original image in VideoExpress with stable geometry, physically meaningful movement and silent scene audio. Add original procedural diagrams where necessary to make mechanism behavior unambiguous. Use the existing per-scene clip replacement/local assembly route and rotate caption presets and male documentary voices.
+- Keep text concise and clear within the Shorts safe area. Use numbers, arrows and labels only when they teach or clarify verified claims. Give diagrams enough reading time. Use smooth, purposeful cuts and transitions, natural documentary pacing and controlled background music.
+- Final QC checks: hook matches first moving image, physical mechanism is visible (camera motion alone fails), step sequence is technically coherent, important numbers/labels match verified evidence, payoff resolves the opening question, and CTA is present. Inspect full 9:16 export for timing, geometry drift, unrelated or repeated scenes, audio clarity, captions and black frames. Repair or hold failures. Use original assets and no Frameo.
+
+The target remains 60–90 seconds, maximum 90 seconds. This is a recurring approach to vary with each episode, while preserving all previously documented animation, research and publishing gates.
