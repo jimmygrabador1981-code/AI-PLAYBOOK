@@ -1,7 +1,7 @@
 # Tiko and the Broken Crayon
 ## Production package · Untamed Universe Kids
 
-Status — Script and shot plan ready. Character reference verification, audio, images, animation, export and upload remain pending. No publication authorized by this package.
+Status — Finished private export, 40.55 seconds, 1080 × 1920. Publication has not been authorized or performed. Review the continuity notes before release.
 
 ### Format and story
 9:16, 1080 × 1920, target 52 seconds. Original everyday story about frustration and finding another way to draw. A broken crayon becomes useful for making a wide patch of color. Single indoor art table, afternoon, warm window light. Tiko is the established character from “Tiko Trek — A Cozy Comeback.” Retrieve and verify the original approved reference before generating any character scenes. Record its actual location and version here when found. No redesign. One friend, Mina, has a distinct face and hairstyle, with a simple green top.
@@ -57,4 +57,9 @@ Audience — Made for Kids. Check the verified channel ID UCLjKZ8DIPpvV7SqDSmjF3
 - [ ] Publish only under an approved publishing workflow or explicit episode authorization. Record video ID and URL after verification.
 
 ### Production log
-Reference, audio, images, animation, final export and publication — pending.
+- Tiko reference verified from the approved “Tiko Trek — A Cozy Comeback” export. Artistly generated eight scene images and VideoExpress generated eight motion clips. Mina has a distinct design.
+- CloneVoice narration used Tahlia Bennett. The recording was paced to 40.55 seconds. A quiet, locally composed instrumental bed and a soft snap were added.
+- Editable VideoExpress project saved. Final export was assembled from the downloaded motion clips with local timing and audio mixing. H.264 video, AAC audio, 24 fps.
+- Automated black-frame and freeze detection found no flagged intervals. Frame sampling confirmed the shots, but some Tiko compositions repeat and crayon colors/drawing details vary between shots. Review continuity and listen to the full export before publishing. Full listening review was unavailable here.
+- Final files in private saved files: Tiko_and_the_Broken_Crayon_Final.mp4 and Tiko_Broken_Crayon_Cover.jpg.
+- No YouTube upload or publication performed. Verify Made for Kids, disclosure settings and channel identity in Studio before release. Compare with the current upload queue for plot overlap.
