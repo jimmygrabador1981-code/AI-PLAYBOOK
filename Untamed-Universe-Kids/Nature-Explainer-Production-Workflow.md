@@ -138,3 +138,8 @@ The creator uploads manually and checks the thumbnail, title, description, audie
 - **Description:** Could a wood frog survive a frozen winter? Learn how glucose helps protect its cells as ice forms, and how it becomes active again when spring returns. This 16:9 illustrated nature explainer runs about 1:34.
 - **Sources:** The two PubMed studies listed above and the full-text study.
 - **Pilot status:** Posted manually, confirmed by creator on December 10, 2026.
+
+
+## Channel-wide standard
+
+Before production or upload, apply [Character and Upload Standard](Character-and-Upload-Standard.md). It governs character continuity, originality, child safety, rights, audience settings and release checks for all new videos.
