@@ -63,3 +63,9 @@ Audience — Made for Kids. Check the verified channel ID UCLjKZ8DIPpvV7SqDSmjF3
 - Automated black-frame and freeze detection found no flagged intervals. Frame sampling confirmed the shots, but some Tiko compositions repeat and crayon colors/drawing details vary between shots. Review continuity and listen to the full export before publishing. Full listening review was unavailable here.
 - Final files in private saved files: Tiko_and_the_Broken_Crayon_Final.mp4 and Tiko_Broken_Crayon_Cover.jpg.
 - No YouTube upload or publication performed. Verify Made for Kids, disclosure settings and channel identity in Studio before release. Compare with the current upload queue for plot overlap.
+
+### Repair revision
+- User reported a black screen from 32 seconds. Rebuilt the final two shots from the original motion clips and re-encoded with continuous 24 fps timestamps.
+- Added a newly synthesized original instrumental score and soft snap, mixed beneath narration. No third-party music samples were used.
+- Repaired export: Tiko_and_the_Broken_Crayon_Repaired.mp4, 40.55 seconds, 1080 × 1920. Decoded ending frames were visually checked. Black detection reported no intervals. Audio peak measured -2 dBFS.
+- No publication performed. Full listening review and visual continuity review remain recommended.
