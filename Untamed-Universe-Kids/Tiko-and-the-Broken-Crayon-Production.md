@@ -75,3 +75,7 @@ Audience — Made for Kids. Check the verified channel ID UCLjKZ8DIPpvV7SqDSmjF3
 - Replaced spoken narration and the separate instrumental with the complete song. Edited 12 visual beats around the lyric narrative, holding facial expressions while hands and object shots move. This is a narrated music montage, without phoneme-level lip synchronization.
 - Export: Tiko_and_the_Broken_Crayon_Music_Story.mp4, 1080 × 1920, 24 fps, 50.25 seconds. Audio: Tiko_Broken_Crayon_Story_Song.mp3.
 - Sampled visuals and checked frame continuity and audio levels. Exact lyric-to-shot timing and full listening review remain unverified. Confirm the service's applicable usage rights before publishing. Nothing published.
+
+### Opening repair
+- Replaced the first 4.17-second shot after the reported opening issue. Tiko now has open eyes and a closed-mouth expression looking at the drawing. The existing song and remaining edit were retained.
+- Export: Tiko_and_the_Broken_Crayon_Opening_Fixed.mp4. Sampled the repaired opening and checked for black frames. No upload performed.
