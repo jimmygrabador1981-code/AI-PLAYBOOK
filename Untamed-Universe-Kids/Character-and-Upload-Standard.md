@@ -52,3 +52,18 @@ Originality and safety checks support compliance. YouTube determines monetizatio
 - Track engaged views, stayed-to-watch, retention and subscribers gained in Studio. Review comparable periods weekly. Shorts Feed watch time does not count toward the 4,000 qualified public watch-hour threshold. For that separate goal, propose original public long-form stories if the user requests them.
 - Check current eligibility at https://support.google.com/youtube/answer/72851 and Shorts classification at https://support.google.com/youtube/answer/15424877. Verify Made for Kids settings and use spoken participation prompts. Never promise monetization or subscriber growth.
 - This standard supersedes older landscape and Videosly defaults in the linked episode workflows for new 40–60 second videos.
+
+## Originality and authenticity release checks
+
+Every episode must pass these checks before publishing. Hold for revision when any check fails.
+
+1. Compare the idea, script, melody, scene order, visual assets and ending with recent published and queued Shorts. Reject episodes that only swap names, colors, objects or lyrics in the same story template.
+2. Give the episode a specific creative choice, a recognizable child-sized problem and an earned resolution. Let Tiko make a believable decision, including mistakes and feelings. Read dialogue aloud for natural phrasing.
+3. For nursery rhymes, review original lyrics, melody and arrangement for rights and meaningful variation. Repetition within a song can help learning; avoid recycling the same song with superficial substitutions across uploads.
+4. Review the full animation at phone size. Check expressions, distinct faces, hands and prop contact, movement continuity, lighting, safe framing and synchronized sound. Repair visual glitches, frozen filler, black frames and robotic delivery.
+5. Check educational accuracy, child safety, licenses, truthful titles and covers, Made for Kids settings and any applicable synthetic-content disclosure. Avoid exaggerated claims, misleading thumbnails and engagement bait.
+6. Record the episode's distinctive contribution, reference assets, voice and music rights, QC result and final video ID. If originality or rights cannot be verified, keep it in repair. Never publish just to meet a quota.
+
+## Sustainable cadence
+
+Start with one 40–60 second vertical Short on each weekday, up to five per week. This is a planning target, not a minimum. Keep weekends for review or rest. Batch preparation where useful while preserving individual story decisions. Review after two weeks using engaged views, stayed-to-watch, retention and subscribers gained. Increase frequency only if quality and production capacity hold. Reduce it when quality suffers.
