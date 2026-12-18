@@ -73,3 +73,8 @@ Five Forest Friends, kids nursery rhyme, forest animals song, woodland friends s
 - Thumbnail communicates the episode in a glance.
 - Select the audience setting that accurately reflects the intended audience.
 
+
+
+## Channel-wide standard
+
+Before production or upload, apply [Character and Upload Standard](Character-and-Upload-Standard.md). It governs character continuity, originality, child safety, rights, audience settings and release checks for all new videos.
