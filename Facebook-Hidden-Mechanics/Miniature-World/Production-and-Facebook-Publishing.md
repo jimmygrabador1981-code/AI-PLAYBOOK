@@ -142,3 +142,13 @@ When a Reel was published without its intended affiliate link, inspect the exist
 
 ### Daily run checklist
 Read this workflow and the current episode and photo records. Research five candidates, select a distinct mechanism, produce and fully review the Reel, check the photo task and queue, publish only verified ready items to Hidden Mechanics, and record actual outcomes. Use separate publishing slots when scheduling is available. Keep failures in Needs repair and report blockers. Never use Videosly or Frameo for this workflow.
+
+
+## Weekly performance trigger — 2026-12-18
+
+Monitor the Hidden Mechanics Page's live Professional Dashboard → Status (https://www.facebook.com/professional_dashboard/status/). Read the current week, time remaining, actual targets and counts for public posts, Reels, photo posts, followers and interactions. These targets change by week. On Dec 18 the dashboard showed 22 public posts, 10 Reels, 10 new followers and 12 photo posts complete; interactions were 58/300. Treat these as a dated snapshot only.
+
+- Check the dashboard in the daily production run and via the separate hourly performance watch. Record the observed time, week/reset, target, actual, remaining, percentage and previous observation. Calculate remaining daily pace from time left and flag goals at risk. Use the dashboard's own definition of interactions.
+- Alert when a goal completes, a new week starts, a meaningful change occurs (at least 25 interactions or 10 percentage points of a goal since the last reported snapshot), an unfinished goal is at risk in the final 48 hours, or a policy/monetization warning appears. Include counts, remaining, time left, feasible actions and the dashboard link. Suppress identical alerts and report an access failure once until access recovers. Never present a missing metric as zero.
+- For interaction shortfalls, inspect recent post insights at comparable ages. Prioritize original Reels and informative photos with useful questions, strong hooks and relevant CTAs. Prepare thoughtful replies to genuine comments for the user to review. Continue authorized quality-checked publishing at the normal pace. Do not buy interactions, use engagement groups, spam, fabricate activity, or pressure viewers. Never promise a target will be reached.
+- Use observed performance to adjust topics, timing and captions within the approved workflow. No automatic volume increase based solely on a quota. Keep a dated private progress log and use the previous report to deduplicate alerts. If the dashboard cannot be read, report the blocker and retain the last verified snapshot as historical.
