@@ -1,0 +1,22 @@
+# Everyday Dollar Lab — Narration Voice Log
+
+Track actual voice choices and audio QC for each finance episode. Keep one continuous original narration master, separate from music and silent VideoExpress clips.
+
+| Episode | Voice | Delivery / language | Audio settings | Status |
+|---|---|---|---|---|
+| 01 | Unverified | US finance pilot | Separate voice file existed in workspace | Historical, voice name unverified |
+| 02 | Phineas | US English, explanatory | Music target 6%; captions on | Recorded in animation handoff |
+| 03 | Clara | US English, storytelling / cozy | Clean Slate music, quiet; captions on | Rendered; reported unwanted audio at 00:22, repair unverified |
+| 04 | To select | Professional US English, clear and conversational | Separate master narration, quiet licensed music | Proposed; no recording confirmed |
+
+## Selection and rotation
+- Review the last three episodes. Choose a suitable available voice with a different delivery where it serves the story. Record the exact library voice name and ID if exposed.
+- Sample the voice for clarity, natural pacing and correct pronunciation of dollars, APR and percentages. Avoid impersonating real people without permission.
+- Generate one continuous master narration from the approved script. Save the original MP3/WAV, script, voice name, settings and duration before editing. Retain scene timing markers.
+- In VideoExpress generate silent clips. Verify each file has no audio stream or is fully muted. Keep narration and music on separate editor tracks.
+- Listen to the final export from beginning to end, especially scene boundaries and 00:22. Check for duplicate speech, clipping, silence and unwanted source sound. Hold publishing until verified.
+
+## New episode record
+Episode | Voice / ID | Provider | Language / tone | Rate / pronunciation | Master file / duration | Music / level | Clip silence verified | Final audio QC / status
+
+See [Style Log](Everyday_Dollar_Lab_Video_Style_Log.md).
