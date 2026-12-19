@@ -45,3 +45,16 @@ Standalone US-English personal-finance vertical videos for Everyday Dollar Lab. 
 
 ## Required style and voice tracking
 Before production consult the [Video Style Log](Everyday_Dollar_Lab_Video_Style_Log.md) and [Narration Voice Log](Everyday_Dollar_Lab_Narration_Voice_Log.md). Record proposed choices, then update with the actual export and QC results. Select a distinct treatment and suitable voice based on the lesson and recent episodes. Keep original narration as a separate master file and verify every VideoExpress clip is silent.
+
+## Episode 04 and updated vertical handoff — December 20, 2026
+
+Published “You Paid in Full… Why Did Your Credit Score Drop?” on [YouTube](https://www.youtube.com/watch?v=vGjuxACGrXk). Videosly project [LFcXpNkwaLIt](https://app.videosly.ai/composer/LFcXpNkwaLIt), 7 scenes, approximately 46 seconds in the editor. Public status confirmed by Videosly. Lorelei US English, Comic art, Josty captions at 78%, New Horizons music at 8%, AI disclosure enabled.
+
+- Verify credit-score claims with current US primary sources. Explain that utilization can affect scores and reporting dates vary. Pay at least the required amount by the due date and avoid encouraging interest-bearing balances. Label examples as hypothetical.
+- Generate text-free art with space for captions. Check character identity and visual continuity before animation. If images contain pseudo-text, repair the art or crop only after checking the composition. Add accurate editable labels separately.
+- Animate each scene in VideoExpress Image to Video using its matching source and a specific object or character action. Download individual clips. Verify no audio streams with ffprobe and check actual movement. Episode 04 used seven silent 1080 × 1920 clips, with the lower pseudo-text area removed and white space reserved for captions.
+- Upload each clip to Videosly and replace its matching scene using the uploaded library media ID. Set volume to 0 and camera motion to none. Check each operation result. Short clips may loop; review the loop seam and prefer longer or additional purposeful shots when repetition looks unnatural.
+- Preserve approved narration and timed captions. Keep music separate and quiet, around 6–8% as a starting point. Save the original narration master where export is supported. If Videosly cannot export it separately, document the limitation and use a supported narration generator for future masters.
+- Render only after edits apply. Review the actual exported video end to end, especially around 00:22 and scene boundaries. Check narration, music, visual motion, text, black frames and disclaimer. A completed render alone does not establish audio QC.
+- After authorized publishing, verify public status and save the YouTube URL. Episode 04 was confirmed published. Independent full-export audio QC and a separate downloadable narration master were not confirmed, so do not treat those as verified.
+- Log actual style and voice choices in the two tracking files. Reference video T5It-HJngtY was inaccessible for reliable playback, so its exact style remains unverified.
