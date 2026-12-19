@@ -1,0 +1,44 @@
+# Everyday Dollar Lab — Finance Vertical Shorts Workflow
+
+## Scope
+Standalone US-English personal-finance vertical videos for Everyday Dollar Lab. Target 30–60 seconds, 9:16 portrait (1080 × 1920). Keep long-form landscape production in its own workflow. Each episode must teach one useful, independently understandable lesson.
+
+## 1. Research and selection
+- Find current questions and timely money problems using recent search and reputable primary sources (CFPB, FTC, Federal Reserve, IRS or relevant official agencies). Record source URLs, dates, jurisdiction and the precise claims supported.
+- Rank candidates by audience relevance, visual hook, practical value, evidence and overlap with past episodes. Viral potential is a hypothesis, never a guarantee.
+- Check calculations independently. Mark hypothetical examples, explain assumptions and avoid personalized financial recommendations. Verify rates, fees, tax rules and dates before scripting.
+
+## 2. Write the short
+- Open immediately with a relatable problem or surprising question. Show a concrete example, explain the mechanism, then give one actionable check.
+- End with a brief natural CTA and a readable disclaimer such as “For education and entertainment only. This isn’t financial advice.” Keep it audible without crowding the ending.
+- Use original explanations, varied structures and specific examples. Rotate narration voices and caption treatments when suitable. Avoid repetitive scripts, identical hooks, recycled footage and template-only changes.
+- Read aloud for pacing. Fit the actual narration to the target duration; never stretch a short script with dead air.
+
+## 3. Visual direction
+- Use original flat 2D editorial cartoons on white with clean outlines, navy/teal accents and restrained highlights. Mr. Ledger 2D is the recurring silver-haired educator with navy glasses, navy blazer and teal tie. Use the approved character reference when he appears.
+- Vary compositions and supporting characters by story. Show the financial action with useful diagrams, objects and timelines. Reserve safe space for captions and interface overlays.
+- Generate matching text-free scene art. Add precise numbers and labels as editable overlays; check arithmetic, readability and spelling. Avoid fabricated logos or copying another creator’s character.
+- Reference videos may guide pacing and general visual language. Make the character and artwork original.
+
+## 4. Production
+1. In Videosly, assemble the approved narration, timed captions, quiet licensed background music and matching scene stills. Select a professional US-English voice suited to the episode. Keep a copy of the exact script and voice settings.
+2. Export or retain the original stills. In VideoExpress use Image to Video with each matching still as the first frame. Request meaningful subtle motion, preserve composition and character, and request silent clips. Camera moves alone do not count as character or object animation.
+3. Check each clip for distortion, inconsistent faces, floating objects and unwanted speech or sound. Mute source clip audio before assembly. Replace only the matching still in Videosly, keeping the narration and caption timing.
+4. If independent clip muting fails, export the visual video and original narration separately where supported. In an editor, mute or remove the video’s entire audio track, place the original narration at its matching start time, and add the licensed music at a low level. Preserve video and captions. Obtain the original narration rather than extracting it from a mixed soundtrack. If separate tracks cannot be exported, retain source assets and rebuild the edit with those assets.
+5. If using multiple parts, render each separately, verify matching resolution/frame rate and audio levels, then join in order without gaps. Export one final portrait MP4.
+
+## 5. Quality gate
+- Watch the entire exported file with sound. Specifically check around 00:22 and every scene boundary for unexpected audio, duplicate narration, clipping, silence or abrupt changes.
+- Verify narration is intelligible throughout, music stays below speech, and no source clip audio remains. Check the beginning and ending, duration, portrait dimensions, captions, safe margins, disclaimer and CTA.
+- Confirm motion is genuine and relevant, every scene matches its narration, no black frames or frozen stretches, and numbers agree with the script.
+- Inspect the final export itself after every correction. If audio or visuals cannot be verified, mark the episode NEEDS REPAIR and hold publication.
+
+## 6. Publish and learn
+- Prepare a distinct title, description, source links, disclaimer and relevant hashtags. Use a unique readable thumbnail where supported.
+- Publish only after the user has authorized the specific post and the final QC passes. Record the final file, episode ID, source links, voice, visual style and status.
+- Review retention, viewed versus swiped away, comments and engagement when available. Use findings to improve the next standalone lesson.
+
+## Repair notes
+- Videosly source replacement can fail with a 404. Check each operation result and do not assume a successful batch means every scene changed.
+- A completed render can still contain unwanted audio. Verify the newly exported file; editor settings alone do not establish a clean mix.
+- Episode 03 “Your Holiday Credit Card Bill Is Here… What Now?” had a reported issue near 00:22. The attempted mute applied to scenes 1–3 and failed for 4–7. A new render completed, but the audio repair remains unverified. Keep it unpublished until the final sound check passes.
