@@ -1,0 +1,55 @@
+name: Assemble Everyday Dollar Lab
+on:
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: Successful producer workflow run containing both authorized MP4s
+        required: true
+        type: string
+      artifact_name:
+        description: Artifact with part1.mp4 and part2.mp4 at its root
+        required: false
+        type: string
+        default: edl-export-parts
+  workflow_call:
+    inputs:
+      source_run_id:
+        required: true
+        type: string
+      artifact_name:
+        required: false
+        type: string
+        default: edl-export-parts
+permissions:
+  actions: read
+  contents: read
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate producer run ID
+        env:
+          SOURCE_RUN_ID: ${{ inputs.source_run_id }}
+        run: '[[ "$SOURCE_RUN_ID" =~ ^[0-9]+$ ]]'
+      - name: Retrieve authorized input artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ inputs.artifact_name }}
+          run-id: ${{ inputs.source_run_id }}
+          github-token: ${{ github.token }}
+          path: inputs
+      - name: Assemble and inspect streams
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          mkdir -p output
+          python3 Everyday-Dollar-Lab/assemble.py inputs/part1.mp4 inputs/part2.mp4 output/Everyday_Dollar_Lab_E02.mp4 | tee output/media-report.json
+          test -s output/Everyday_Dollar_Lab_E02.mp4
+      - name: Save assembled video
+        uses: actions/upload-artifact@v4
+        with:
+          name: edl-episode-final
+          path: output/
+          if-no-files-found: error
+          retention-days: 14
