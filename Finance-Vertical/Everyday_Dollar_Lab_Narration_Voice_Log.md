@@ -7,7 +7,7 @@ Track actual voice choices and audio QC for each finance episode. Keep one conti
 | 01 | Unverified | US finance pilot | Separate voice file existed in workspace | Historical, voice name unverified |
 | 02 | Phineas | US English, explanatory | Music target 6%; captions on | Recorded in animation handoff |
 | 03 | Clara | US English, storytelling / cozy | Clean Slate music, quiet; captions on | Rendered; reported unwanted audio at 00:22, repair unverified |
-| 04 | To select | Professional US English, clear and conversational | Separate master narration, quiet licensed music | Proposed; no recording confirmed |
+| 04 | Lorelei | US English, professional | New Horizons 8%, Josty captions | Videosly narration 0:46; separate master file unconfirmed; 7 source clips verified silent; published, final audio audition unconfirmed |
 
 ## Selection and rotation
 - Review the last three episodes. Choose a suitable available voice with a different delivery where it serves the story. Record the exact library voice name and ID if exposed.
