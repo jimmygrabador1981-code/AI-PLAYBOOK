@@ -42,3 +42,6 @@ Standalone US-English personal-finance vertical videos for Everyday Dollar Lab. 
 - Videosly source replacement can fail with a 404. Check each operation result and do not assume a successful batch means every scene changed.
 - A completed render can still contain unwanted audio. Verify the newly exported file; editor settings alone do not establish a clean mix.
 - Episode 03 “Your Holiday Credit Card Bill Is Here… What Now?” had a reported issue near 00:22. The attempted mute applied to scenes 1–3 and failed for 4–7. A new render completed, but the audio repair remains unverified. Keep it unpublished until the final sound check passes.
+
+## Required style and voice tracking
+Before production consult the [Video Style Log](Everyday_Dollar_Lab_Video_Style_Log.md) and [Narration Voice Log](Everyday_Dollar_Lab_Narration_Voice_Log.md). Record proposed choices, then update with the actual export and QC results. Select a distinct treatment and suitable voice based on the lesson and recent episodes. Keep original narration as a separate master file and verify every VideoExpress clip is silent.
