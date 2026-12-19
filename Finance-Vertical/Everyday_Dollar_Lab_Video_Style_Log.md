@@ -7,7 +7,7 @@ Record every finance short before production and update after export. Track actu
 | 01 | Free trial cost | Long-form pilot, 16:9 | Cartoon whiteboard version produced | Whiteboard drawing and text | Historical reference only |
 | 02 | Four Payments, One Payday Problem | Long-form, 16:9 | Mr. Ledger flat 2D editorial cartoon, white background, navy/teal | Silent scene animation, editable numbers | Historical reference only |
 | 03 | Your Holiday Credit Card Bill Is Here… What Now? | Vertical, 9:16 | Round cream-headed cartoon, teal shirt, white background | VideoExpress clips, timed captions | Rendered; audio issue near 00:22, unpublished pending QC |
-| 04 | Paid in Full… Why Did Your Credit Score Drop? | Vertical, 9:16 | Proposed original animated finance explainer with credit timeline and score meter | Proposed moving numbers, varied framing and captions | Script proposed; style reference https://www.youtube.com/watch?v=T5It-HJngtY could not be viewed reliably; exact style unverified |
+| 04 | You Paid in Full… Why Did Your Credit Score Drop? | Vertical, 9:16, ~46s editor timeline | Comic, white background, navy/coral accents; credit meter and timeline | 7 silent Image-to-Video clips, Josty captions; camera motion off | [Published](https://www.youtube.com/watch?v=vGjuxACGrXk); original reference playback unverified, full export QC not independently confirmed |
 
 ## Before each episode
 1. Review prior rows and source assets. Choose a distinct visual concept, composition, pacing, motion and caption treatment appropriate to the lesson.
