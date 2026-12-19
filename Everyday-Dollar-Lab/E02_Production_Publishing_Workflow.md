@@ -32,5 +32,5 @@ Episode 02 used a selective cutaway approach: 13 short VideoExpress clips were p
 
 - Title: Buy Now, Pay Later: Four Small Payments, One Payday Problem
 - Video: https://youtu.be/9bhmvHfs6eE
-- Public release was submitted in Studio. SD processing and checks were pending at the time of submission; verify visibility after processing.
+- Verified Public and Published in YouTube Studio after SD processing. Checks were still running at the initial verification.
 - No custom thumbnail was uploaded in this publishing pass.
