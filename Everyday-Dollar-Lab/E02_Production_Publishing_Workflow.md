@@ -7,6 +7,26 @@
 - Keep Mr. Ledger consistent as a silver-haired 2D cartoon presenter with navy glasses, navy blazer and teal tie. White background, restrained navy/teal accents, readable captions.
 - Start with a relatable hook, explain the problem, show a worked example, discuss trade-offs, give an actionable check and end with a CTA. Verify claims and calculations against primary sources. Keep source dates and limitations in the script.
 
+## Narrator and visual rotation for future episodes
+
+Choose a pairing after researching the topic and outlining the explanation. The entries below are reusable options, not a fixed sequence. Verify the actual voice name, availability and license in Videosly or CloneVoice before selecting it. Record the chosen voice ID and provider in the episode log.
+
+| Narrator profile | Visual treatment | Best use |
+| --- | --- | --- |
+| Warm, mature male, measured US English | Animated whiteboard with hand-drawn calculations | Explain a rule or formula |
+| Clear, friendly female, conversational US English | 2D cartoon mini-story with distinct characters and settings | Show a household decision |
+| Professional male around 50, steady and curious | Overhead ledger with animated receipts and totals | Unpack fees or cash flow |
+| Calm, analytical female, precise delivery | Split-screen comparisons with moving bars and labels | Compare two options |
+| Engaging, slightly brisk male, US English | Day-in-the-life scenes with an animated timeline | Trace a payday or monthly budget |
+| Warm, mature female, thoughtful delivery | Illustrated case study with animated diagrams | Explore trade-offs and uncertainty |
+
+- Avoid the same narrator and primary visual treatment in consecutive episodes where suitable alternatives exist. Keep a rolling log of the last six pairings and choose for clarity and fit first. If a preferred voice is unavailable, audition a comparable licensed voice and record the substitution.
+- Use one narrator consistently within an episode. Mr. Ledger remains the recognizable channel guide, with consistent design whenever shown. Give supporting characters, locations, props, composition and motion a purpose specific to the story. He need not appear in every scene.
+- Each episode must make sense independently. Introduce its question, define terms, build a fresh worked example, explain limitations and finish with an actionable takeaway. Avoid recycled scripts, examples, scene sequences and generic conclusions.
+- Vary caption treatment and thumbnails to fit the explanation while keeping text legible and channel branding recognizable. Plan one original thumbnail per episode. Use actual object or character movement where it teaches the concept. Camera motion alone does not count as character animation.
+- Before publishing, compare the script, storyboard and rendered video with recent episodes. Check that the lesson and examples differ materially, animation matches narration, and captions, calculations and disclosures are accurate. Rotation alone does not establish originality or guarantee YouTube monetization.
+- Log each episode's topic, source notes, voice ID, primary visual treatment, caption style, thumbnail concept and QC result before publishing.
+
 ## Production
 
 1. Research the topic, write and review the narration and storyboard. Keep scene IDs, narration, source notes and planned time ranges together.
@@ -25,7 +45,7 @@ Episode 02 used a selective cutaway approach: 13 short VideoExpress clips were p
 
 1. Confirm the destination is the Everyday Dollar Lab YouTube channel.
 2. Upload the single final MP4 in YouTube Studio when Videosly cannot post the external assembly. Do not publish the two source parts separately.
-3. Add a clear title, description, disclaimer, relevant keywords and a custom thumbnail if available. Set the audience accurately, review checks and disclosures, and select Public when authorized.
+3. Add a clear title, description, disclaimer, relevant keywords and the episode's original custom thumbnail when upload access permits. Record any thumbnail upload blocker. Set the audience accurately, review checks and disclosures, and select Public when authorized.
 4. Verify the visibility in Studio after processing. A submitted upload can remain pending until SD processing completes. Record the video URL and avoid duplicate uploads.
 
 ## Episode 02 record
