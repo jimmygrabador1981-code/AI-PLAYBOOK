@@ -1,0 +1,22 @@
+# Everyday Dollar Lab — Vertical Video Style Log
+
+Record every finance short before production and update after export. Track actual choices separately from proposed ones. Keep the channel recognizable while varying the storytelling and visual treatment.
+
+| Episode | Topic | Format | Visual treatment | Motion / captions | Status |
+|---|---|---|---|---|---|
+| 01 | Free trial cost | Long-form pilot, 16:9 | Cartoon whiteboard version produced | Whiteboard drawing and text | Historical reference only |
+| 02 | Four Payments, One Payday Problem | Long-form, 16:9 | Mr. Ledger flat 2D editorial cartoon, white background, navy/teal | Silent scene animation, editable numbers | Historical reference only |
+| 03 | Your Holiday Credit Card Bill Is Here… What Now? | Vertical, 9:16 | Round cream-headed cartoon, teal shirt, white background | VideoExpress clips, timed captions | Rendered; audio issue near 00:22, unpublished pending QC |
+| 04 | Paid in Full… Why Did Your Credit Score Drop? | Vertical, 9:16 | Proposed original animated finance explainer with credit timeline and score meter | Proposed moving numbers, varied framing and captions | Script proposed; style reference https://www.youtube.com/watch?v=T5It-HJngtY could not be viewed reliably; exact style unverified |
+
+## Before each episode
+1. Review prior rows and source assets. Choose a distinct visual concept, composition, pacing, motion and caption treatment appropriate to the lesson.
+2. Record the reference link and what was actually observed. Do not claim to match an unviewed reference. Create original artwork.
+3. Rotate visual approaches as appropriate: whiteboard drawing, flat editorial cartoon, object-led diagrams, split-screen comparisons or animated timelines. Avoid treating rotation alone as originality.
+4. Check meaningful object or character motion, scene-to-narration relevance, legible text and safe margins. Camera movement alone is insufficient.
+5. Update the row with actual exported style, file location, QC result and publication status. Record any repeated elements and why they were necessary.
+
+## New episode record
+Episode / topic | Format / duration | Reference and observations | Art style / palette | Motion / captions | Difference from recent episodes | Export / QC / status
+
+Use alongside [Narration Voice Log](Everyday_Dollar_Lab_Narration_Voice_Log.md) and [Vertical Workflow](Everyday_Dollar_Lab_Vertical_Workflow.md).
