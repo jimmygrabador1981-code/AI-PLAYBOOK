@@ -55,3 +55,6 @@ The target remains 60–90 seconds, maximum 90 seconds. This is a recurring appr
 Apply the growth review in Daily_Five_Shorts_Autopilot.md. Design each opening around a specific moving result or problem. Plan the causal sequence before setting scene lengths. Aim for 60–70 seconds when the explanation fits, with a hard maximum of 90 seconds. Give diagrams enough time to read.
 
 Check labels at phone size, contrast and safe-area placement. Use verified metric and US units together where helpful. Inspect the full export for a matching opening promise, accurate moving mechanism, resolved payoff and relevant spoken/on-screen CTA. Record hook type, runtime, voice and caption IDs, and test variable in the episode log. Compare retention and stayed-to-watch at matched ages where available. Repair or hold failures.
+
+## Long-form companion production
+For the twice-weekly 4–6-minute documentaries in the main workflow, use 16:9 framing and a separately researched storyboard. Plan original wide views, close-ups, cutaways and moving diagrams around the explanation. Review the entire export for factual accuracy, physical motion, geometry, narration, caption readability, black frames and CTA. Record QC and preserve the Studio schedule. The daily two-Short cap remains unchanged.
