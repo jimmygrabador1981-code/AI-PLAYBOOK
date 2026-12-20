@@ -1,6 +1,6 @@
 # Recovery queue — Jeepney differential (2026-12-20, Asia/Riyadh)
 
-**Status: PLANNED — not published.** Recover the failed Dec 19 daily run. One Reel maximum on Dec 20, including manual recovery; scheduled run must inspect this record and Page history before retrying. Do not assign a permanent episode number until queue reconciliation. No production assets generated or uploads confirmed in this recovery yet. Artistly presented its sign-in page; resume once authorized access is restored. Do not create duplicate assets or post on another Page.
+**Status: NARRATION RENDERED — visuals held pending Artistly sign-in; not published.** Recover the failed Dec 19 daily run. One Reel maximum on Dec 20, including manual recovery; scheduled run must inspect this record and Page history before retrying. Do not assign a permanent episode number until queue reconciliation. Master narration rendered; no visual exports or uploads confirmed yet. Artistly presented its sign-in page; resume once authorized access is restored. VideoExpress All Access is signed in; checked saved projects and found no matching differential project. Existing older affiliate-pilot projects are separate and must not be blindly republished. Do not create duplicate assets or post on another Page.
 
 ## Observed performance and topic decision
 Hidden Mechanics Page was verified in the signed-in Facebook UI. Dec 13–20 view leaders: jeepney hand strap 5,817; float valve 687; insulated delivery bag 350; stuck keypad 339; refrigerator pressure 299. The jeepney Reel (Dec 15) had 5,206 viewers, 28 engagements, 6 net follows, 18h43m watch time, 13 seconds average watch time, 3,523 three-second views. [Insight link](https://www.facebook.com/content/insights/?content_id=UzpfSTEwMDA5MTE0ODA3NDYzMDoxMTA4Njg1NzkyMTc5NjgwOjExMDg2ODU3OTIxNzk2ODA%3D&entry_point=ProdashCometContentLibraryTable&ref=content_library). Earlier unrelated fantasy posts with numerical lifetime values: Verdant Serpent 7,988; Cyberpunk Cat 6,376 (Nov 27). Some lifetime metrics missing; no definitive ranking for missing-value rows. Raw views aren't age-normalized; shares/completion unavailable in this check. The commuter topic family is the leading observed *current-niche* opportunity; avoid duplicating hand-strap explanation.
@@ -45,7 +45,7 @@ Kapag lumiliko ang jeep, mas mahaba ang landas ng gulong sa labas kaysa sa loob.
 - [x] Dated candidate research and initial script, scenes, caption
 - [ ] Final duplicate/reconciliation check
 - [ ] Artistly original images
-- [ ] Verified CloneVoice master track
+- [x] CloneVoice system Tagalog voice Daniel Aquino (rotated previously used voice; Warm emotion, 1.0×, completed 36s). [Master audio](https://app.clonevoice.ai/audio/01a29200-f9fa-7005-9e6b-0e6d38eccf74/preview), ID 01a29200-f9fa-7005-9e6b-0e6d38eccf74. Full listening/QC still required. Do not regenerate automatically.
 - [ ] VideoExpress image-to-video exports and assembly
 - [ ] Full visual/audio QC: no gaps, accurate motion, 9:16, caption sync, warm continuity, spoken/on-screen CTA
 - [ ] Verify identity, duplicates, Public, AI info label preview
