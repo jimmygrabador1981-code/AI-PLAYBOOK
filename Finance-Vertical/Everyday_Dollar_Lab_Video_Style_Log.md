@@ -9,6 +9,8 @@ Record every finance short before production and update after export. Track actu
 | 03 | Your Holiday Credit Card Bill Is Here… What Now? | Vertical, 9:16 | Round cream-headed cartoon, teal shirt, white background | VideoExpress clips, timed captions | Rendered; audio issue near 00:22, unpublished pending QC |
 | 04 | You Paid in Full… Why Did Your Credit Score Drop? | Vertical, 9:16, ~46s editor timeline | Comic, white background, navy/coral accents; credit meter and timeline | 7 silent Image-to-Video clips, Josty captions; camera motion off | [Published](https://www.youtube.com/watch?v=vGjuxACGrXk); original reference playback unverified, full export QC not independently confirmed |
 
+| 05 | Why Is Your Paycheck Smaller Than Your Salary? | Vertical 9:16, ~55s | 2D Storybook, white studio, saved MR LEDGER 2D character | 7 matching silent VideoExpress clips; Basin captions | Render completed; [Videosly project](https://app.videosly.ai/composer/6pKVmD0u2p0V); reference playback unavailable, final export audition unverified |
+
 ## Before each episode
 1. Review prior rows and source assets. Choose a distinct visual concept, composition, pacing, motion and caption treatment appropriate to the lesson.
 2. Record the reference link and what was actually observed. Do not claim to match an unviewed reference. Create original artwork.
