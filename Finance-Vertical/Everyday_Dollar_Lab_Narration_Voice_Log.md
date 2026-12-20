@@ -9,6 +9,8 @@ Track actual voice choices and audio QC for each finance episode. Keep one conti
 | 03 | Clara | US English, storytelling / cozy | Clean Slate music, quiet; captions on | Rendered; reported unwanted audio at 00:22, repair unverified |
 | 04 | Lorelei | US English, professional | New Horizons 8%, Josty captions | Videosly narration 0:46; separate master file unconfirmed; 7 source clips verified silent; published, final audio audition unconfirmed |
 
+| 05 | Owen | US English, documentary / informative | First Light Rising 6%, Basin captions | Videosly narration ~0:58 editor display; standalone master unconfirmed; 7 source clips verified silent; export completed, final audition unverified |
+
 ## Selection and rotation
 - Review the last three episodes. Choose a suitable available voice with a different delivery where it serves the story. Record the exact library voice name and ID if exposed.
 - Sample the voice for clarity, natural pacing and correct pronunciation of dollars, APR and percentages. Avoid impersonating real people without permission.
