@@ -61,7 +61,7 @@ Published “You Paid in Full… Why Did Your Credit Score Drop?” on [YouTube]
 
 ## Episode 05 — Paycheck withholding
 
-- [Videosly project](https://app.videosly.ai/composer/6pKVmD0u2p0V), ~54.7 seconds in the project, 9:16. Export completed. Publication has not been requested or performed.
+- [Videosly project](https://app.videosly.ai/composer/6pKVmD0u2p0V), ~54.7 seconds in the project, 9:16. Export completed. Public YouTube publication confirmed at [Episode 05](https://www.youtube.com/watch?v=ZWuAlo3t28c).
 - Research: [IRS withholding](https://www.irs.gov/individuals/employees/tax-withholding) and [IRS estimator FAQs](https://www.irs.gov/individuals/tax-withholding-estimator-faqs). US federal employee withholding; refunds and penalties depend on circumstances.
 - Lock the saved Videosly character MR LEDGER 2D (GFK3uAquAOeb, @mr-ledger-2d). Reuse the same reference for every presenter shot. Review face, hair, navy glasses and blazer, teal tie and proportions across scenes. Scene poses may vary. Generative output can still drift, so inspect the actual frames.
 - Seven VideoExpress image-to-video clips were downloaded and checked for video-only streams at 1080 × 1920. Motion was spot checked in scenes 4 and 6. Each matching clip was inserted at volume 0 with camera motion off. All replacement operations applied.
