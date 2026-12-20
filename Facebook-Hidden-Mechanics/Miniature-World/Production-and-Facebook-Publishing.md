@@ -161,3 +161,20 @@ Monitor the Hidden Mechanics Page's live Professional Dashboard → Status (http
 - Research five distinct, timely questions, emphasizing the winning topic family. A related episode must explain a **different** mechanism using original scripts, scenes and demonstrations, not cosmetic variants. Record evidence and verify mechanisms before production. Never equate a candidate shortlist with a measured external viral ranking.
 - The Dec 20 live review identified the jeepney hand-strap explainer as the current niche leader (see Recovery-2026-12-20-Jeepney-Differential.md). Test Philippine commuter and everyday transport mechanics first, then reassess actual performance. Do not pivot to unrelated legacy fantasy solely because raw lifetime counts are higher.
 - If production tools/authentication fail, save the exact queue stage, any usable assets and a dated blocker. Continue independent research where possible, and hold publication until full export QC, duplicate verification, AI info preview and Page identity checks pass. Never claim publication without a confirmed post ID.
+
+
+## Shopee three-Reel pilot reconciliation — 2026-12-20
+
+Live Hidden Mechanics Content Library (Published, Reels only, Nov 20–Dec 20) and individual post insights were checked on Dec 20. All three original Dec 17–18 pilot videos were already public and displayed “2 days ago” (approximately Dec 18). Their captions visibly contained clickable Shopee short links and commission disclosures; the public post previews each displayed AI content. The seven photo posts were separate and do not count toward this Reel pilot.
+
+| Pilot item | Facebook post ID | Duration | Views as checked Dec 20 | Verified post status |
+|---|---|---:|---:|---|
+| Digital kitchen scale / pandesal | 1111421078572818 | 29s | 241 | Published, Public, AI content, Shopee caption link, written commission disclosure |
+| Solar Christmas lights / energy storage | 1111440745237518 | 32s | 13 | Published, Public, AI content, Shopee caption link, written commission disclosure |
+| Rechargeable fan / battery-to-motor mechanism | 1111445801903679 | 30s | 14 | Published, Public, AI content, Shopee caption link, written commission disclosure |
+
+**Publication status: 3/3 complete; no pilot video should be regenerated or re-uploaded.** The public captions and links are verified as present, not as proof of current product availability, native product banners, paid-partnership label when required, affiliate-account attribution, sales, or commissions. Those items were not independently verified in the partner dashboard today. Do not mark the commercial attribution audit complete until the connected Shopee partner interface confirms them. Do not modify any existing post without explicit authorization.
+
+For each future affiliate pilot, keep separate stages for production QC, publication and ID verification, visible link and written disclosure, applicable AI/paid-partnership labels, partner attribution and post-publication performance. Count Reels separately from photos and distinguish educational-only publication from verified affiliate completion. Reconcile the live Reel-only Published list, Scheduled, Drafts and private record before restarting any queued item. Record public post IDs and date; do not treat an old production plan or preview as evidence that an episode is still pending. If a caption link already exists, verify its destination/attribution through the partner interface before considering changes; never duplicate an upload.
+
+Maintain one quality-first new Reel per daily run at 10:38 KSA, and the initial one-in-five educational-Reel affiliate test rather than automatically tagging all content or producing another three-Reel batch. Within the affiliate pilot, the kitchen scale leads by observed views; research distinct household/kitchen/bakery mechanisms, compare comparable post ages and retention, and only tag verified relevant products. This finding is separate from the broader Page's transport-topic momentum. Track clicks, conversions and commissions only from verified partner reports; missing data is not zero.
