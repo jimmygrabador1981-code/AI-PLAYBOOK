@@ -71,5 +71,8 @@ Published “You Paid in Full… Why Did Your Credit Score Drop?” on [YouTube]
 ## Episode 06 — Saver’s Match
 - Approved 9:16 short with Maya Vale, a flat 2D character in a 3D miniature studio. The per-project `@maya` reference preserves the design across generated images; a persistent library character has not been registered. Keep Mr. Ledger’s existing reference untouched.
 - Generated ten original stills and Natalie narration in [Videosly](https://app.videosly.ai/composer/JhfiDQzWxoNG). Downloaded stills, created matching image-to-video clips in Video Express, and replaced all ten stills at volume 0 with camera motion off. Clips are 4.04s; longer slots loop. Review loops for unnatural resets.
-- Export completed at 55.47s, 1088 × 1920. Sampled frames and audio signal checked. Full listening and motion review remain unconfirmed. Saved `Everyday_Dollar_Lab_Ep06.mp4`; publishing awaits approval of post wording.
+- Export completed at 55.47s, 1088 × 1920. Sampled frames and audio signal checked. Full listening and motion review remain unconfirmed. Saved `Everyday_Dollar_Lab_Ep06.mp4`; published to YouTube at https://www.youtube.com/watch?v=BpVXprmpQ4A.
 - Research: [IRS Saver’s Match](https://www.irs.gov/credits-deductions/savers-match).
+
+## Long-form publishing cadence
+- Everyday Dollar Lab long-form landscape videos are planned for every other day. Keep Shorts on their separate cadence. Start date and posting hour remain unspecified; no recurring schedule has been activated.
