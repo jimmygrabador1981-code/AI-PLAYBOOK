@@ -49,3 +49,9 @@ Use the real-world stakes and engineered-response story option documented in Dai
 - Final QC checks: hook matches first moving image, physical mechanism is visible (camera motion alone fails), step sequence is technically coherent, important numbers/labels match verified evidence, payoff resolves the opening question, and CTA is present. Inspect full 9:16 export for timing, geometry drift, unrelated or repeated scenes, audio clarity, captions and black frames. Repair or hold failures. Use original assets and no Frameo.
 
 The target remains 60–90 seconds, maximum 90 seconds. This is a recurring approach to vary with each episode, while preserving all previously documented animation, research and publishing gates.
+
+## Growth experiments and mobile clarity — December 20, 2026
+
+Apply the growth review in Daily_Five_Shorts_Autopilot.md. Design each opening around a specific moving result or problem. Plan the causal sequence before setting scene lengths. Aim for 60–70 seconds when the explanation fits, with a hard maximum of 90 seconds. Give diagrams enough time to read.
+
+Check labels at phone size, contrast and safe-area placement. Use verified metric and US units together where helpful. Inspect the full export for a matching opening promise, accurate moving mechanism, resolved payoff and relevant spoken/on-screen CTA. Record hook type, runtime, voice and caption IDs, and test variable in the episode log. Compare retention and stayed-to-watch at matched ages where available. Repair or hold failures.
