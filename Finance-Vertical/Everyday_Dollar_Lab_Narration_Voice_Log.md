@@ -24,3 +24,7 @@ Episode | Voice / ID | Provider | Language / tone | Rate / pronunciation | Maste
 See [Style Log](Everyday_Dollar_Lab_Video_Style_Log.md).
 
 | 06 | Natalie (eng-natalie-female) | Videosly, US English, warm | Approved script, narration generated in project | Standalone master unconfirmed | New Horizons 10%, Josty captions | Silent clips pending | [Project](https://app.videosly.ai/composer/JhfiDQzWxoNG); final audio QC pending |
+
+### Episode 06 — export verification
+- Natalie, `eng-natalie-female`, US English. New Horizons at 10%, Josty captions. Ten source clips verified video-only; export has AAC audio, mean −22.3 dB and peak −4.5 dB, no silence of 0.7 seconds or longer detected at −45 dB. Full listening QC and standalone narration master unconfirmed.
+- Export saved as `Everyday_Dollar_Lab_Ep06.mp4`. [Project](https://app.videosly.ai/composer/JhfiDQzWxoNG).
