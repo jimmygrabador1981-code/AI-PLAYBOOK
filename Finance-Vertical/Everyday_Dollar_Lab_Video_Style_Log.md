@@ -24,3 +24,8 @@ Episode / topic | Format / duration | Reference and observations | Art style / p
 Use alongside [Narration Voice Log](Everyday_Dollar_Lab_Narration_Voice_Log.md) and [Vertical Workflow](Everyday_Dollar_Lab_Vertical_Workflow.md).
 
 | 06 | 2027 Saver’s Match | Vertical 9:16; target 45–60s | Original Maya Vale, flat 2D editorial character in modeled 3D miniature studio; ivory/teal/mustard | Josty captions; meaningful object motion planned, silent image-to-video clips pending | New character and dimensional setting; Mr. Ledger unchanged | [Videosly project](https://app.videosly.ai/composer/JhfiDQzWxoNG); generating, character and motion QC pending |
+
+### Episode 06 — export verification
+- Maya Vale: original per-project reference `@maya`, flat ink outlines, curly bob, mustard jacket and teal earrings in dimensional studio. This reference is not a separately registered Videosly character.
+- Ten matching Video Express image-to-video clips, 1080 × 1920, 4.04 seconds each, verified video-only streams. All inserted at volume 0 with camera motion off. Longer picture slots loop the clips.
+- Export `Everyday_Dollar_Lab_Ep06.mp4`, 55.47 seconds, 1088 × 1920. Sampled frames show consistent design and changes in pose. Full motion review remains advisable. [Project](https://app.videosly.ai/composer/JhfiDQzWxoNG). Not published.
