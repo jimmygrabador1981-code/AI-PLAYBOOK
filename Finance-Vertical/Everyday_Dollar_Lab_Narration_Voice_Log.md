@@ -22,3 +22,5 @@ Track actual voice choices and audio QC for each finance episode. Keep one conti
 Episode | Voice / ID | Provider | Language / tone | Rate / pronunciation | Master file / duration | Music / level | Clip silence verified | Final audio QC / status
 
 See [Style Log](Everyday_Dollar_Lab_Video_Style_Log.md).
+
+| 06 | Natalie (eng-natalie-female) | Videosly, US English, warm | Approved script, narration generated in project | Standalone master unconfirmed | New Horizons 10%, Josty captions | Silent clips pending | [Project](https://app.videosly.ai/composer/JhfiDQzWxoNG); final audio QC pending |
