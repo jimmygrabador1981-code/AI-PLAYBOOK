@@ -58,3 +58,12 @@ Published “You Paid in Full… Why Did Your Credit Score Drop?” on [YouTube]
 - Render only after edits apply. Review the actual exported video end to end, especially around 00:22 and scene boundaries. Check narration, music, visual motion, text, black frames and disclaimer. A completed render alone does not establish audio QC.
 - After authorized publishing, verify public status and save the YouTube URL. Episode 04 was confirmed published. Independent full-export audio QC and a separate downloadable narration master were not confirmed, so do not treat those as verified.
 - Log actual style and voice choices in the two tracking files. Reference video T5It-HJngtY was inaccessible for reliable playback, so its exact style remains unverified.
+
+## Episode 05 — Paycheck withholding
+
+- [Videosly project](https://app.videosly.ai/composer/6pKVmD0u2p0V), ~54.7 seconds in the project, 9:16. Export completed. Publication has not been requested or performed.
+- Research: [IRS withholding](https://www.irs.gov/individuals/employees/tax-withholding) and [IRS estimator FAQs](https://www.irs.gov/individuals/tax-withholding-estimator-faqs). US federal employee withholding; refunds and penalties depend on circumstances.
+- Lock the saved Videosly character MR LEDGER 2D (GFK3uAquAOeb, @mr-ledger-2d). Reuse the same reference for every presenter shot. Review face, hair, navy glasses and blazer, teal tie and proportions across scenes. Scene poses may vary. Generative output can still drift, so inspect the actual frames.
+- Seven VideoExpress image-to-video clips were downloaded and checked for video-only streams at 1080 × 1920. Motion was spot checked in scenes 4 and 6. Each matching clip was inserted at volume 0 with camera motion off. All replacement operations applied.
+- Narrator Owen, Basin captions, First Light Rising at 6%. Preserve the separate narration track. A standalone narration master was not exported. The rendered MP4 could not be independently auditioned in this session. Review the full export for repeated loops, speech clarity, music balance and character drift before publishing.
+- The user supplied https://www.youtube.com/watch?v=UiwqSQfsoFE as a reference. Its title was visible, but playback remained loading. Exact visual style was not verified. The episode uses an original 2D Storybook treatment.
