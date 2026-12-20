@@ -22,3 +22,5 @@ Record every finance short before production and update after export. Track actu
 Episode / topic | Format / duration | Reference and observations | Art style / palette | Motion / captions | Difference from recent episodes | Export / QC / status
 
 Use alongside [Narration Voice Log](Everyday_Dollar_Lab_Narration_Voice_Log.md) and [Vertical Workflow](Everyday_Dollar_Lab_Vertical_Workflow.md).
+
+| 06 | 2027 Saver’s Match | Vertical 9:16; target 45–60s | Original Maya Vale, flat 2D editorial character in modeled 3D miniature studio; ivory/teal/mustard | Josty captions; meaningful object motion planned, silent image-to-video clips pending | New character and dimensional setting; Mr. Ledger unchanged | [Videosly project](https://app.videosly.ai/composer/JhfiDQzWxoNG); generating, character and motion QC pending |
