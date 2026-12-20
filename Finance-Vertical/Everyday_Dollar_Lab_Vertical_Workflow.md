@@ -67,3 +67,9 @@ Published “You Paid in Full… Why Did Your Credit Score Drop?” on [YouTube]
 - Seven VideoExpress image-to-video clips were downloaded and checked for video-only streams at 1080 × 1920. Motion was spot checked in scenes 4 and 6. Each matching clip was inserted at volume 0 with camera motion off. All replacement operations applied.
 - Narrator Owen, Basin captions, First Light Rising at 6%. Preserve the separate narration track. A standalone narration master was not exported. The rendered MP4 could not be independently auditioned in this session. Review the full export for repeated loops, speech clarity, music balance and character drift before publishing.
 - The user supplied https://www.youtube.com/watch?v=UiwqSQfsoFE as a reference. Its title was visible, but playback remained loading. Exact visual style was not verified. The episode uses an original 2D Storybook treatment.
+
+## Episode 06 — Saver’s Match
+- Approved 9:16 short with Maya Vale, a flat 2D character in a 3D miniature studio. The per-project `@maya` reference preserves the design across generated images; a persistent library character has not been registered. Keep Mr. Ledger’s existing reference untouched.
+- Generated ten original stills and Natalie narration in [Videosly](https://app.videosly.ai/composer/JhfiDQzWxoNG). Downloaded stills, created matching image-to-video clips in Video Express, and replaced all ten stills at volume 0 with camera motion off. Clips are 4.04s; longer slots loop. Review loops for unnatural resets.
+- Export completed at 55.47s, 1088 × 1920. Sampled frames and audio signal checked. Full listening and motion review remain unconfirmed. Saved `Everyday_Dollar_Lab_Ep06.mp4`; publishing awaits approval of post wording.
+- Research: [IRS Saver’s Match](https://www.irs.gov/credits-deductions/savers-match).
