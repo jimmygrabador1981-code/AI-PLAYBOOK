@@ -31,3 +31,6 @@ Proposed shots, adjust to actual audio
 - 01a29708-eb03-72ed-9662-c7e687ea6bfc, private, A.I Illustrator 2d Flat, 9:16. Cartoon colors improved, but character proportions and flat background miss the reference. HOLD.
 
 No accepted keyframe, narration, motion export, photo post or new Facebook publication in this run. Next attempt should use an original character reference with simple outlined proportions and an equally illustrated dimensional environment. Verify against style before animating. Recheck duplicate mechanisms and live queue. Log voice rights and actual voice, then review full export, AI label and public ID if published. No affiliate tag verified.
+
+## User clarification — character design
+The user specifically flagged the person in the rejected image. Prioritize the reference's oversized round head, small simple facial features, compact torso and thin black stick-like arms and legs. Avoid conventional cartoon children with large eyes, detailed hair, normal-width limbs or bulky clothing. Make an original character sheet with front, side and three-quarter views, and check matching proportions before generating scene frames. Hold any character drift. The illustrated background must still meet the existing 2.5D visual lock.
