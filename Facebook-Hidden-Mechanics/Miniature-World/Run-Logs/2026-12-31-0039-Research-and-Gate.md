@@ -1,0 +1,26 @@
+# Hidden Mechanics Miniature World — 2026-12-31 00:39 Asia/Riyadh
+
+## Workflow and records
+Read the current Production-and-Facebook-Publishing.md workflow, the 2.5D suspension-damping review record, and the 2026-12-30 23:38 research/gate log before this run. The suspension-damping pilot remains PUBLISHED / VERIFIED: Reel https://www.facebook.com/reel/2235758670340641, Reel ID 2235758670340641, Page post ID 1115558764825716. Never regenerate or repost it.
+
+The 23:38 log's fire-extinguisher concept was already selected as a candidate; it is not presented as a new discovery in this run. Archive comparison recorded in that log includes EP04 shopping cart, EP05 rice cooker, EP06 tape measure, EP07 zipper, EP08 seat belt, EP09 extension-cord overload, EP10–EP11, EP12 insulated delivery bag, EP13 puto bumbong, suspension damping, tire tread, jeepney differential, and prior muffler research. No smoke-alarm sensing mechanism appears in those reviewed records.
+
+## Five current Filipino signals (dated)
+1. **Home fire detection / smoke-alarm sensing — fresh candidate.** Philippine reporting on Dec 30, 2026 records elevated fire and fireworks safety concern: PIA/BFP holiday electrical and fire precautions (https://pia.gov.ph/news/make-new-year-bright-not-risky-bfp-reminds-filipinos-to-celebrate-safely/), and GMA's Dec 30 report on fireworks-related incidents (https://www.gmanetwork.com/news/topstories/nation/1014111/doh-records-1-fireworks-related-death-185-injuries-ahead-of-new-year-s-eve/story/?amp=). Verified mechanism: NIST explains smoke alarms detect airborne particles; ionization designs detect reduced ion current, while photoelectric designs detect light scattered by smoke (https://www.nist.gov/how-do-you-measure-it/how-do-smoke-detectors-work). NFPA independently describes photoelectric light scattering and dual-sensor options (https://www.nfpa.org/en/news-blogs-and-articles/blogs/2023/03/06/what-kind-of-smoke-alarm-smoke-detector-should-i-buy). Candidate story: compare a simplified photoelectric chamber cutaway with smoke particles scattering a light beam onto a sensor; avoid implying every alarm uses the same sensor. Keep practical safety message: install/test alarms according to manufacturer/local guidance; evacuate and call 911, never delay escape to investigate.
+2. **Fire extinguisher suppression** — Dec 30 BFP safety reminder (same PIA link above); mechanism independently supported by the official BFP general-public guide and Poison Control's explanation of dry-chemical powder coating fuel/interfering with combustion, already recorded in the prior log. Previously selected candidate; not fresh this run.
+3. **Firecracker/pyrotechnic risk and designated zones** — PNA, Dec 30 (https://www.pna.gov.ph/article/pnp-pushes-designated-firecracker-zones-for-safer-new-year-revelry); this is a safety context, not a suitable mechanical demonstration.
+4. **Torotot as safer celebration alternative** — GMA, Dec 29 (https://www.gmanetwork.com/news/topstories/nation/1013987/pnp-urges-public-to-use-safer-alternatives-to-firecrackers-for-new-year-revelry/story/); possible sound/vibration explanation, but overlaps celebratory sound and is less compelling than the smoke sensor.
+5. **Easterlies and New Year weather** — PAGASA special outlook Dec 30, 2026–Jan 1, 2027 (https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/piias/news/6b320162610b7_SPECIAL%20WEATHER%20OUTLOOK%20FOR%20RIZAL%20DAY%20-%20NEW%20YEAR%202027%20-%20PAGASA%20Weather%20Forecasting%20Section.pdf); accurate meteorology possible, but not an everyday-object mechanism.
+
+No measured same-day viral ranking is claimed; these are dated freshness signals.
+
+## Selection and production gate
+Fresh research candidate: **“Paano nalalaman ng smoke alarm na may usok?”** This is distinct from the reviewed episode mechanisms and supports an original macro cutaway, light-beam scatter animation, and alarm response. Explain that photoelectric and ionization sensors differ; do not conflate their mechanisms.
+
+No production was started. The live Hidden Mechanics Page identity, weekly Reel/photo targets, current published/scheduled/draft inventory, slot occupancy, policy notices and insights could not be verified in an authenticated Meta Page session or supported Facebook connector. Artistly, CloneVoice and VideoExpress session availability were also not established in this run. Therefore no assets, narration, export, photo post, affiliate tag, scheduling or Facebook publication was attempted. Missing data is not zero. Do not infer inventory coverage or shortfall. Resume only after live queue and weekly target checks pass.
+
+## Affiliate and performance
+No Shopee partner catalog, verified connected partner, eligible product, authorized tracking URL, terms or disclosure was available. No affiliate tag. Tape-measure and extension-cord attribution audit remains pending in the authorized mobile partner interface. Current Reel insights and seven-day retention/share/follow metrics were not accessible; missing, not zero.
+
+## Result
+Research shortlist updated; smoke-alarm sensing is the fresh candidate. Production and publishing held by live Page/queue and production-tool verification gate. No new public ID or photo post. Suspension pilot remains verified and must not be re-uploaded.
